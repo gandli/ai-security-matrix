@@ -8,8 +8,8 @@
 | **Stars** | 1.2k |
 | **Last updated** | today |
 | **Licence** | BSD-2 |
-| **Maintainers** | 10 |
-| **Size** | 846,107 lines · 1975 |
+| **Maintainers** | 11 |
+| **Size** | 847,214 lines · 1982 |
 | **Source** | <https://github.com/berylliumsec/nebula> |
 | **Scopes & traits** | `network` `recon` *callout* |
 

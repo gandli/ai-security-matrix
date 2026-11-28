@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 2.8k |
-| **Last updated** | 11d |
+| **Last updated** | 12d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 52 |
+| **Maintainers** | 51 |
 | **Size** | 215,331 lines · 503 |
 | **Source** | <https://github.com/cisco-ai-defense/skill-scanner> |
 | **Scopes & traits** | `agentic` |
