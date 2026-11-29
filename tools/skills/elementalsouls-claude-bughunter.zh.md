@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **类别** | `skill` |
-| **Stars** | 26k |
+| **Stars** | 27k |
 | **最近更新** | 1d |
 | **许可证** | MIT |
 | **维护者** | 21 |
-| **规模** | 19,206 lines · 128 |
+| **规模** | 19,867 lines · 138 |
 | **源码** | <https://github.com/elementalsouls/Claude-BugHunter> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `entra`（Entra ID 云身份） / `mobile`（iOS/Android 应用） |
 
