@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 2.9k |
-| **Last updated** | 2d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 7 |
-| **Size** | 139,540 lines · 199 |
+| **Maintainers** | 8 |
+| **Size** | 139,953 lines · 200 |
 | **Source** | <https://github.com/google/mantis> |
 | **Scopes & traits** | `code` |
 

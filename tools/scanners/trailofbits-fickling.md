@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 679 |
-| **Last updated** | 3d |
+| **Stars** | 680 |
+| **Last updated** | 1d |
 | **Licence** | LGPL |
-| **Maintainers** | 23 |
-| **Size** | 10,179 lines · 46 |
+| **Maintainers** | 24 |
+| **Size** | 10,584 lines · 47 |
 | **Source** | <https://github.com/trailofbits/fickling> |
 | **Scopes & traits** | `modfile` |
 

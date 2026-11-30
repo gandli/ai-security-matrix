@@ -8,8 +8,8 @@
 | **Stars** | 3.5k |
 | **Last updated** | 1d |
 | **Licence** | MIT |
-| **Maintainers** | 29 |
-| **Size** | 1,490,337 lines · 6484 |
+| **Maintainers** | 30 |
+| **Size** | 1,492,806 lines · 6493 |
 | **Source** | <https://github.com/samugit83/redamon> |
 | **Scopes & traits** | `redteam` `ad` `network` `recon` *callout* _remote_ _escape_ |
 
