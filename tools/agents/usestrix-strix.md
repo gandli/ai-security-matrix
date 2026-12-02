@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 78k |
-| **Last updated** | 3d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 81 |
-| **Size** | 111,563 lines · 396 |
+| **Size** | 111,590 lines · 396 |
 | **Source** | <https://github.com/usestrix/strix> |
 | **Scopes & traits** | `webapp` `api` `code` `recon` *callout* _remote_ |
 

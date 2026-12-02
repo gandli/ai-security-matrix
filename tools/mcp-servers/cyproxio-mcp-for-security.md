@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 633 |
+| **Stars** | 632 |
 | **Last updated** | archived |
 | **Licence** | MIT |
 | **Maintainers** | 4 |

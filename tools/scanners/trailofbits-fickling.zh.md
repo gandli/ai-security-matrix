@@ -9,7 +9,7 @@
 | **最近更新** | 1d |
 | **许可证** | LGPL |
 | **维护者** | 24 |
-| **规模** | 10,584 lines · 47 |
+| **规模** | 10,598 lines · 47 |
 | **源码** | <https://github.com/trailofbits/fickling> |
 | **作用范围/特征** | `modfile`（序列化模型文件） |
 

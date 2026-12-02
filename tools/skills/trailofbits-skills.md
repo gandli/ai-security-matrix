@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 8.5k |
-| **Last updated** | 3d |
+| **Stars** | 8.6k |
+| **Last updated** | 4d |
 | **Licence** | CC-BY-SA-4.0 |
 | **Maintainers** | 66 |
 | **Size** | 111,296 lines · 334 |

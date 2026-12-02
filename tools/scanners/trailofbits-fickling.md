@@ -9,7 +9,7 @@
 | **Last updated** | 1d |
 | **Licence** | LGPL |
 | **Maintainers** | 24 |
-| **Size** | 10,584 lines · 47 |
+| **Size** | 10,598 lines · 47 |
 | **Source** | <https://github.com/trailofbits/fickling> |
 | **Scopes & traits** | `modfile` |
 
