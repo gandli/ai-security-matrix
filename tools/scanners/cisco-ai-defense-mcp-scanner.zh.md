@@ -9,7 +9,7 @@
 | **最近更新** | 1d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 37 |
-| **规模** | 107,351 lines · 384 |
+| **规模** | 107,400 lines · 385 |
 | **源码** | <https://github.com/cisco-ai-defense/mcp-scanner> |
 | **作用范围/特征** | `agentic`（智能体及其循环） |
 

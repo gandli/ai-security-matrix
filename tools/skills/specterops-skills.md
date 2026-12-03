@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 748 |
-| **Last updated** | 25d |
+| **Stars** | 751 |
+| **Last updated** | 2d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 8 |
-| **Size** | 15,327 lines · 94 |
+| **Maintainers** | 10 |
+| **Size** | 27,227 lines · 136 |
 | **Source** | <https://github.com/SpecterOps/skills> |
 | **Scopes & traits** | `ad` `binary` `code` `entra` `network` `recon` `redteam` `social` `webapp` |
 

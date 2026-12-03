@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 128 |
-| **Last updated** | 1d |
+| **Stars** | 131 |
+| **Last updated** | 2d |
 | **Licence** | MIT |
 | **Maintainers** | 18 |
 | **Size** | 632,705 lines · 550 |

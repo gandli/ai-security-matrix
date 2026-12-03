@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 619 |
-| **Last updated** | 42d |
+| **Stars** | 622 |
+| **Last updated** | 2d |
 | **Licence** | MIT |
-| **Maintainers** | 3 |
-| **Size** | 11,355 lines · 44 |
+| **Maintainers** | 5 |
+| **Size** | 11,371 lines · 44 |
 | **Source** | <https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill> |
 | **Scopes & traits** | `redteam` `binary` `llm` |
 
