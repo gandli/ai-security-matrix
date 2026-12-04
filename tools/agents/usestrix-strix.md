@@ -8,8 +8,8 @@
 | **Stars** | 79k |
 | **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 81 |
-| **Size** | 112,469 lines · 398 |
+| **Maintainers** | 82 |
+| **Size** | 113,860 lines · 402 |
 | **Source** | <https://github.com/usestrix/strix> |
 | **Scopes & traits** | `webapp` `api` `code` `recon` *callout* _remote_ |
 

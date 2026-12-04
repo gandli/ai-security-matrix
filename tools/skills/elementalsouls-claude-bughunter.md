@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 33k |
+| **Stars** | 35k |
 | **Last updated** | 1d |
 | **Licence** | MIT |
-| **Maintainers** | 21 |
-| **Size** | 20,725 lines · 146 |
+| **Maintainers** | 31 |
+| **Size** | 21,733 lines · 150 |
 | **Source** | <https://github.com/elementalsouls/Claude-BugHunter> |
 | **Scopes & traits** | `webapp` `api` `entra` `mobile` |
 

@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 121 |
-| **Last updated** | 5d |
+| **Stars** | 122 |
+| **Last updated** | 6d |
 | **Licence** | BSD-2 |
 | **Maintainers** | 1 |
 | **Size** | 12,153 lines · 22 |

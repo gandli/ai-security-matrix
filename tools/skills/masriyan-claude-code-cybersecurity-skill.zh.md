@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **类别** | `skill` |
-| **Stars** | 622 |
-| **最近更新** | 2d |
+| **Stars** | 0 |
+| **最近更新** | 1d |
 | **许可证** | MIT |
-| **维护者** | 5 |
-| **规模** | 11,371 lines · 44 |
+| **维护者** | 1 |
+| **规模** | 4,986 lines · 20 |
 | **源码** | <https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill> |
 | **作用范围/特征** | `redteam`（攻击模拟） / `binary`（二进制/固件） / `llm`（大模型本身） |
 
