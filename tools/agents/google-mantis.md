@@ -9,7 +9,7 @@
 | **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 8 |
-| **Size** | 142,423 lines · 203 |
+| **Size** | 142,497 lines · 203 |
 | **Source** | <https://github.com/google/mantis> |
 | **Scopes & traits** | `code` |
 

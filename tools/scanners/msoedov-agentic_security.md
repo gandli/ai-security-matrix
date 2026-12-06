@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 2.1k |
-| **Last updated** | 3d |
+| **Last updated** | 4d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 55 |
+| **Maintainers** | 56 |
 | **Size** | 50,321 lines · 191 |
 | **Source** | <https://github.com/msoedov/agentic_security> |
 | **Scopes & traits** | `llm` `agentic` *callout* |
