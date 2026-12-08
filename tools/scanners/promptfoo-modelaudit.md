@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 136 |
+| **Stars** | 137 |
 | **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 18 |
