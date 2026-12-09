@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 8.7k |
-| **Last updated** | 6d |
+| **Last updated** | 7d |
 | **Licence** | CC-BY-SA-4.0 |
 | **Maintainers** | 66 |
 | **Size** | 111,296 lines · 334 |
