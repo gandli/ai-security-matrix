@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 756 |
-| **Last updated** | 9d |
+| **Stars** | 757 |
+| **Last updated** | 10d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 10 |
 | **Size** | 27,227 lines · 136 |

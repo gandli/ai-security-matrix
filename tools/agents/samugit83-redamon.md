@@ -9,13 +9,13 @@
 | **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 31 |
-| **Size** | 1,525,127 lines · 6732 |
+| **Size** | 1,527,166 lines · 6743 |
 | **Source** | <https://github.com/samugit83/redamon> |
 | **Scopes & traits** | `redteam` `ad` `network` `recon` *callout* _remote_ _escape_ |
 
 ## Bundled tools
 
-`bloodhound`, `certipy-ad`, `gau`, `httpx`, `katana`, `kerbrute`, `ldapdomaindump`, `metasploit-framework`, `naabu`, `nuclei`, `semgrep`, `subfinder`, `tcpdump`
+`gau`, `httpx`, `katana`, `kerbrute`, `metasploit-framework`, `naabu`, `nuclei`, `subfinder`, `tcpdump`
 
 ---
 

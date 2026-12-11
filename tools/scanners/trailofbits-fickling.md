@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 680 |
+| **Stars** | 681 |
 | **Last updated** | 1d |
 | **Licence** | LGPL |
 | **Maintainers** | 24 |

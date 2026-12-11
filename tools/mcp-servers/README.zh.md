@@ -13,6 +13,6 @@ _模型上下文协议（MCP）工具服务器 · 14 个_
 - [NetExec-mcp](mpgn-netexec-mcp.zh.md) — 124 · NetExec 的 MCP。
 - [zebbern-kali-mcp](zebbern-zebbern-kali-mcp.zh.md) — 58 · 面向 Kali Linux 渗透测试的 MCP 服务器——121 个工具用于 AI 辅助安全测试，为智能体提供完整的渗透工具集。
 - [roadrecon_mcp_server](atomicchonk-roadrecon_mcp_server.zh.md) — 52 · 用于分析 ROADrecon 数据的 Claude MCP 服务器。
-- [mcp-server](portswigger-mcp-server.zh.md) — 33 · 面向 Burp 的 MCP 服务器。
+- [mcp-server](portswigger-mcp-server.zh.md) — 34 · 面向 Burp 的 MCP 服务器。
 - [red-clippy](cspf-founder-red-clippy.zh.md) — 31 · 为 AI 智能体操作而构建的开源渗透测试管理工具。
 - [mcp-security-hub](fuzzinglabs-mcp-security-hub.zh.md) — — · 不断增长的 MCP 服务器集合，为 AI 助手带来进攻性安全工具。Nmap、Ghidra、Nuclei、SQLMap、Hashcat 等。
