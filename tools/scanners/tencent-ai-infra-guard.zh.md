@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 7.9k |
-| **最近更新** | today |
+| **最近更新** | 1d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 100 |
-| **规模** | 194,689 lines · 1236 |
+| **规模** | 194,690 lines · 1236 |
 | **源码** | <https://github.com/Tencent/AI-Infra-Guard> |
 | **作用范围/特征** | `llm`（大模型本身） / `agentic`（智能体及其循环） / *callout* |
 

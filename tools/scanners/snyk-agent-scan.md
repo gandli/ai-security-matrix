@@ -8,8 +8,8 @@
 | **Stars** | 3.3k |
 | **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 27 |
-| **Size** | 80,359 lines · 179 |
+| **Maintainers** | 28 |
+| **Size** | 80,360 lines · 179 |
 | **Source** | <https://github.com/snyk/agent-scan> |
 | **Scopes & traits** | `agentic` |
 
