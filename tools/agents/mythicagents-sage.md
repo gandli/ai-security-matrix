@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 58 |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 2 |
-| **Size** | 441,224 lines · 878 |
+| **Size** | 512,065 lines · 1036 |
 | **Source** | <https://github.com/MythicAgents/Sage> |
 | **Scopes & traits** | `redteam` `ad` |
 

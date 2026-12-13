@@ -9,7 +9,7 @@
 | **最近更新** | 1d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 19 |
-| **规模** | 198,982 lines · 673 |
+| **规模** | 199,565 lines · 674 |
 | **源码** | <https://github.com/xalgorix/xalgorix> |
 | **作用范围/特征** | `recon`（信息收集） / `webapp`（浏览器应用） / `network`（主机/端口/流量） / *callout* |
 

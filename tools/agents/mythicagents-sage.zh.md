@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 58 |
-| **最近更新** | 1d |
+| **最近更新** | today |
 | **许可证** | GPL-3.0 |
 | **维护者** | 2 |
-| **规模** | 441,224 lines · 878 |
+| **规模** | 512,065 lines · 1036 |
 | **源码** | <https://github.com/MythicAgents/Sage> |
 | **作用范围/特征** | `redteam`（攻击模拟） / `ad`（Active Directory 域） |
 
