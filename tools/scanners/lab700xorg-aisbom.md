@@ -1,12 +1,12 @@
 # Lab700xOrg/aisbom
 
-> Produces the compliance artefact as well as the verdict: a CycloneDX or SPDX bill of materials for a model file, alongside the Keras, GGUF and ONNX…
+> Checks a model file for code that runs when it loads, such as pickle bombs, Keras Lambda layers and GGUF chat-template escapes, and writes a CycloneDX or…
 
 | | |
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 86 |
-| **Last updated** | 7d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 2 |
 | **Size** | 45,303 lines · 118 |

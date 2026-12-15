@@ -8,8 +8,8 @@
 | **Stars** | 2.1k |
 | **最近更新** | 1d |
 | **许可证** | Apache-2.0 |
-| **维护者** | 68 |
-| **规模** | 53,638 lines · 217 |
+| **维护者** | 70 |
+| **规模** | 53,845 lines · 219 |
 | **源码** | <https://github.com/msoedov/agentic_security> |
 | **作用范围/特征** | `llm`（大模型本身） / `agentic`（智能体及其循环） / *callout* |
 

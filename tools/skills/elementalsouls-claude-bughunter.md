@@ -11,7 +11,7 @@
 | **Maintainers** | 31 |
 | **Size** | 25,928 lines · 189 |
 | **Source** | <https://github.com/elementalsouls/Claude-BugHunter> |
-| **Scopes & traits** | `webapp` `api` `entra` `mobile` |
+| **Scopes & traits** | `webapp` `api` `entra` `mobile` _unfixed_ |
 
 ## Shares files with
 

@@ -16,7 +16,7 @@ Their scope runs in two directions. Some point at traditional targets like web a
 
 Anyone running security assessments. Pentesters, red teamers, bug bounty hunters, and the defenders who need to know what those tools do.
 
-The scope labels tell you which tools point at your targets, whether that's web applications, internal networks, Active Directory, cloud, reverse engineering, or AI systems themselves. The last-push date tells you whether anyone still maintains it. The risk flags tell you what the tool installs, what privilege it wants, and whether it reaches for your credentials.
+The scope labels tell you which tools point at your targets, whether that's web applications, internal networks, Active Directory, cloud, reverse engineering, or AI systems themselves. The last-push date tells you whether anyone still maintains it. The risk flags show what a tool does to your machine and where it sends your data. One of them warns when the project has a known security flaw with no fix yet.
 
 ## What the AI Security Matrix is not
 
@@ -28,13 +28,13 @@ The AI Security Matrix flags risk to give you a starting point, but treat everyt
 
 ## What you take on by using it
 
-Every tool here is a repo you could clone yourself. Five flags say what you take on if you do. Nothing on this list is ever executed to find out: the repo is cloned, read, and thrown away. Each flag is measured only on the files that make the tool run, never on its tests, its docs or its sample data.
+Every tool here is a repo you could clone yourself. The flags below say what you take on if you do. Nothing on this list is ever executed to find out: the repo is cloned, read, and thrown away. Most flags are measured only on the files that make the tool run, never on its tests, its docs or its sample data.
 
 ## What reaches your machine
 
 Remote means the documented install fetches a script and runs it. What runs is whatever that script holds on the day you install, which is not the version anyone reviewed.
 
-Escape means the container it ships is handed access back to the host: the Docker socket, a privileged container, or host networking. Shipping a container is not the same as the container holding.
+Escape means the container it ships is handed access back to the host: the Docker socket, a privileged container, or host networking. A tool that comes in a container can still reach outside it.
 
 ## Where your data goes
 
@@ -45,6 +45,10 @@ Callout means it sends data to a third party that is not the model provider. Wha
 Licence means there is no licence file, or the README and the LICENSE disagree. Either way nobody can tell you which terms apply. A copyleft licence is a choice, not a defect, and does not raise this flag.
 
 Opaque means part of what ships cannot be reviewed by reading the source. Vendored code, minified files, committed binaries, long encoded blobs.
+
+## Known flaws
+
+Unfixed means the project has published a security advisory about its own code and hasn't named a fixed version yet. Read the advisory before you run the tool. Advisories that already have a fix still appear in the tool's details, but they don't raise the flag.
 
 ## None of this is an accusation
 

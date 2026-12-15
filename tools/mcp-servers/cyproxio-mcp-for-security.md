@@ -1,6 +1,6 @@
 # cyproxio/mcp-for-security
 
-> One MCP server per security tool, each a thin wrapper over that binary's flags. Development has moved to a successor project under a different name.
+> One MCP server per security tool, each a thin wrapper over that binary's flags. The repository is archived, and its tools moved to a rewritten successor…
 
 | | |
 |---|---|

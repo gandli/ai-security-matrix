@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | — |
-| **Last updated** | — |
+| **Last updated** | gone |
 | **Licence** | not checked |
 | **Maintainers** | not checked |
 | **Size** | not checked Bundled tools not checked |

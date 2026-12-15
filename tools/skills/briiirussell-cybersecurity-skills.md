@@ -1,12 +1,12 @@
 # briiirussell/cybersecurity-skills
 
-> Written so someone who is not a security specialist can run an audit and follow the result, and built for Cursor and Codex as well as Claude Code.
+> Security skills for a coding agent, from auditing your own stack and code to web pentesting and threat hunting. They are written so someone who is not a…
 
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 560 |
-| **Last updated** | 6d |
+| **Stars** | 563 |
+| **Last updated** | 7d |
 | **Licence** | MIT |
 | **Maintainers** | 2 |
 | **Size** | 72 lines · 1 |

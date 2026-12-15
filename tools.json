@@ -1,5 +1,57 @@
 [
   {
+    "slug": "morluto-rea",
+    "repo": "morluto/rea",
+    "name": "rea",
+    "owner": "morluto",
+    "url": "https://github.com/morluto/rea",
+    "category": "mcp",
+    "stars": "499k",
+    "freshness": "today",
+    "description": "Gives a coding agent one set of reverse-engineering tools for native binaries, Android apps, Electron and JavaScript apps, .NET assemblies and websites…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "100",
+    "size": "2,523,588 lines · 8795",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary",
+      "mobile",
+      "webapp"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "cloudflare-security-audit-skill",
+    "repo": "cloudflare/security-audit-skill",
+    "name": "security-audit-skill",
+    "owner": "cloudflare",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "category": "skill",
+    "stars": "87k",
+    "freshness": "5d",
+    "description": "Has a coding agent audit a whole repository once, then review each branch in CI against that audit. A deeper mode splits the work across isolated agents…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "4",
+    "size": "9,583 lines · 38",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "usestrix-strix",
     "repo": "usestrix/strix",
     "name": "strix",
@@ -7,12 +59,12 @@
     "url": "https://github.com/usestrix/strix",
     "category": "agent",
     "stars": "80k",
-    "freshness": "1d",
+    "freshness": "today",
     "description": "Drives a live pentest against a running web app or API, choosing each probe from what the last one returned, then reports what it found.",
     "description_zh": "开源 AI 渗透测试工具，用于发现并修复应用中的漏洞。",
     "licence": "Apache-2.0",
     "maintainers": "82",
-    "size": "114,459 lines · 402",
+    "size": "114,475 lines · 402",
     "bundled_tools": [
       "arjun",
       "dirsearch",
@@ -50,7 +102,7 @@
     "url": "https://github.com/KeygraphHQ/shannon",
     "category": "agent",
     "stars": "53k",
-    "freshness": "11d",
+    "freshness": "12d",
     "description": "Reads an application's source to pick its attack paths, then attacks the running web app and its API through a browser and command-line tools. A finding…",
     "description_zh": "",
     "licence": "AGPL-3.0",
@@ -76,7 +128,7 @@
     "url": "https://github.com/zhaoxuya520/reverse-skill",
     "category": "skill",
     "stars": "46k",
-    "freshness": "29d",
+    "freshness": "30d",
     "description": "Routes an agent handed an APK, a binary, obfuscated frontend JavaScript or a pentest target to the playbook that fits, then sets up the toolchain that…",
     "description_zh": "",
     "licence": "MIT",
@@ -109,6 +161,42 @@
     ]
   },
   {
+    "slug": "baarai-artex",
+    "repo": "BaaRai/ARTEX",
+    "name": "ARTEX",
+    "owner": "BaaRai",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "category": "agent",
+    "stars": "40k",
+    "freshness": "today",
+    "description": "A self-hosted web console where a planner splits a pentest goal into tasks and containerised workers run the tools. A recording proxy ties every finding…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "100",
+    "size": "398,305 lines · 1570",
+    "bundled_tools": [
+      "hashcat",
+      "hydra",
+      "john",
+      "nmap",
+      "wafw00f"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "network",
+      "recon"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "elementalsouls-claude-bughunter",
     "repo": "elementalsouls/Claude-BugHunter",
     "name": "Claude-BugHunter",
@@ -132,8 +220,45 @@
       "mobile"
     ],
     "access": [],
-    "host": [],
+    "host": [
+      "unfixed"
+    ],
     "unseen": []
+  },
+  {
+    "slug": "mukul975-anthropic-cybersecurity-skills",
+    "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+    "name": "Anthropic-Cybersecurity-Skills",
+    "owner": "mukul975",
+    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+    "category": "skill",
+    "stars": "38k",
+    "freshness": "4d",
+    "description": "A community skill library, not affiliated with Anthropic despite its name, that installs as a plugin for Claude Code, Codex or Cursor. Offensive testing…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "17",
+    "size": "247,070 lines · 1105",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "ad",
+      "cloud",
+      "redteam",
+      "network",
+      "mobile",
+      "llm"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [],
+    "unseen": [
+      "opaque"
+    ]
   },
   {
     "slug": "vxcontrol-pentagi",
@@ -143,7 +268,7 @@
     "url": "https://github.com/vxcontrol/pentagi",
     "category": "agent",
     "stars": "36k",
-    "freshness": "5d",
+    "freshness": "6d",
     "description": "Runs autonomous pentest agents from a self-hosted web console, each inside its own Docker container rather than on the host. You start a task in the…",
     "description_zh": "完全自主的 AI 智能体系统，能够执行复杂的渗透测试任务。",
     "licence": "MIT",
@@ -174,7 +299,7 @@
     "url": "https://github.com/NVIDIA/SkillSpector",
     "category": "scanner",
     "stars": "30k",
-    "freshness": "2d",
+    "freshness": "3d",
     "description": "Checks an agent skill before you install it, following the files it pulls in and asking a model whether any of it is trying to misdirect the agent. Each…",
     "description_zh": "",
     "licence": "Apache-2.0",
@@ -207,7 +332,7 @@
     "description_zh": "测试你的提示词、智能体与 RAG。面向 AI 的红队/渗透/漏洞扫描。对比 GPT、Claude、Gemini、DeepSeek 等的表现。简洁的声明式配置，支持命令行与 CI/CD 集成。被 OpenAI 与 Anthropic 采用。",
     "licence": "MIT",
     "maintainers": "100",
-    "size": "735,977 lines · 3115",
+    "size": "736,374 lines · 3117",
     "bundled_tools": [],
     "shares_files_with": "",
     "checklist": {},
@@ -233,7 +358,7 @@
     "url": "https://github.com/GreyDGL/PentestGPT",
     "category": "agent",
     "stars": "17k",
-    "freshness": "152d",
+    "freshness": "153d",
     "description": "Works a target in named stages, feeding each stage's findings to the next, and drives Claude Code or Codex to do the actual running. Built for CTF…",
     "description_zh": "由大语言模型驱动的自动化渗透测试智能体框架。",
     "licence": "MIT",
@@ -254,6 +379,30 @@
     "unseen": []
   },
   {
+    "slug": "openai-codex-security",
+    "repo": "openai/codex-security",
+    "name": "codex-security",
+    "owner": "openai",
+    "url": "https://github.com/openai/codex-security",
+    "category": "agent",
+    "stars": "15k",
+    "freshness": "today",
+    "description": "OpenAI's code scanner for Codex: it scans a repository, a path or a diff, validates each finding and writes a patch, run from inside Codex, a CLI, an SDK…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "100",
+    "size": "469,313 lines · 1176",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "mrexodia-ida-pro-mcp",
     "repo": "mrexodia/ida-pro-mcp",
     "name": "ida-pro-mcp",
@@ -261,7 +410,7 @@
     "url": "https://github.com/mrexodia/ida-pro-mcp",
     "category": "mcp",
     "stars": "14k",
-    "freshness": "11d",
+    "freshness": "12d",
     "description": "Exposes an open IDA Pro database to an LLM client, so you ask about a binary in chat instead of clicking through the GUI: rename functions, read…",
     "description_zh": "通过 MCP 将 IDA Pro 与大语言模型桥接的 AI 驱动逆向工程助手。",
     "licence": "MIT",
@@ -285,7 +434,7 @@
     "url": "https://github.com/0x4m4/hexstrike-ai",
     "category": "mcp",
     "stars": "14k",
-    "freshness": "132d",
+    "freshness": "133d",
     "description": "Serves a large tool catalogue over MCP and adds a layer of its own that picks which tool to run and with what flags, so the client's model chooses the…",
     "description_zh": "HexStrike AI MCP Agents 是一个高级 MCP 服务器，让 AI 智能体（Claude、GPT、Copilot 等）自主运行 150+ 网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化与安全研究。无缝桥接 LLM 与真实世界的进攻性安全能力。",
     "licence": "MIT",
@@ -305,6 +454,41 @@
     "unseen": []
   },
   {
+    "slug": "purpleailab-decepticon",
+    "repo": "PurpleAILAB/Decepticon",
+    "name": "Decepticon",
+    "owner": "PurpleAILAB",
+    "url": "https://github.com/PurpleAILAB/Decepticon",
+    "category": "agent",
+    "stars": "12k",
+    "freshness": "today",
+    "description": "Runs a red-team engagement from a terminal CLI, with an orchestrator that starts specialist stacks like BloodHound or a C2 server only when the…",
+    "description_zh": "面向红队的自主攻击智能体。",
+    "licence": "Apache-2.0",
+    "maintainers": "26",
+    "size": "299,691 lines · 1469",
+    "bundled_tools": [
+      "binwalk",
+      "exploitdb",
+      "radare2"
+    ],
+    "shares_files_with": "",
+    "checklist": {},
+    "scopes": [
+      "redteam",
+      "network",
+      "webapp"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "lauriewired-ghidramcp",
     "repo": "LaurieWired/GhidraMCP",
     "name": "GhidraMCP",
@@ -312,7 +496,7 @@
     "url": "https://github.com/LaurieWired/GhidraMCP",
     "category": "mcp",
     "stars": "12k",
-    "freshness": "64d",
+    "freshness": "65d",
     "description": "Installs into Ghidra as an extension and opens its decompiler and symbol table to a model, which can rename methods and data as it works through the…",
     "description_zh": "面向 Ghidra 的 MCP 服务器。",
     "licence": "Apache-2.0",
@@ -336,7 +520,7 @@
     "url": "https://github.com/SnailSploit/Claude-Red",
     "category": "skill",
     "stars": "12k",
-    "freshness": "26d",
+    "freshness": "27d",
     "description": "One SKILL.md per attack surface, reaching into exploit development as well as web, Active Directory and network work. Nothing routes between them; you…",
     "description_zh": "",
     "licence": "MIT",
@@ -356,41 +540,6 @@
     "unseen": []
   },
   {
-    "slug": "purpleailab-decepticon",
-    "repo": "PurpleAILAB/Decepticon",
-    "name": "Decepticon",
-    "owner": "PurpleAILAB",
-    "url": "https://github.com/PurpleAILAB/Decepticon",
-    "category": "agent",
-    "stars": "11k",
-    "freshness": "today",
-    "description": "Runs a red-team engagement from a terminal CLI, with an orchestrator that starts specialist stacks like BloodHound or a C2 server only when the…",
-    "description_zh": "面向红队的自主攻击智能体。",
-    "licence": "Apache-2.0",
-    "maintainers": "26",
-    "size": "292,182 lines · 1454",
-    "bundled_tools": [
-      "binwalk",
-      "exploitdb",
-      "radare2"
-    ],
-    "shares_files_with": "",
-    "checklist": {},
-    "scopes": [
-      "redteam",
-      "network",
-      "webapp"
-    ],
-    "access": [
-      "callout"
-    ],
-    "host": [
-      "remote",
-      "escape"
-    ],
-    "unseen": []
-  },
-  {
     "slug": "nvidia-garak",
     "repo": "NVIDIA/garak",
     "name": "garak",
@@ -398,7 +547,7 @@
     "url": "https://github.com/NVIDIA/garak",
     "category": "scanner",
     "stars": "10k",
-    "freshness": "2d",
+    "freshness": "3d",
     "description": "Fires a catalogue of named probes at a model and reports which ones got through, covering jailbreaks, leakage, injection and toxicity. Probes are the…",
     "description_zh": "LLM 漏洞扫描器。",
     "licence": "Apache-2.0",
@@ -423,7 +572,7 @@
     "category": "agent",
     "stars": "9.9k",
     "freshness": "archived",
-    "description": "The reference framework behind a body of published AI offensive-security research, kept as its final source tree. Its capabilities moved on to a…",
+    "description": "A framework for building AI agents that do security testing. It is archived as a read-only final source tree, the code behind its authors' published…",
     "description_zh": "Cybersecurity AI (CAI)，面向 AI 安全的框架。",
     "licence": "MIT",
     "maintainers": "1",
@@ -449,7 +598,8 @@
     "access": [],
     "host": [
       "remote",
-      "escape"
+      "escape",
+      "unfixed"
     ],
     "unseen": []
   },
@@ -461,7 +611,7 @@
     "url": "https://github.com/trailofbits/skills",
     "category": "skill",
     "stars": "8.8k",
-    "freshness": "3d",
+    "freshness": "4d",
     "description": "An audit firm's review practice published as plugins: how to approach an unfamiliar codebase, what to look at in it, and how to write up what you found.",
     "description_zh": "Trail of Bits 的 Claude Code 技能，用于安全研究、漏洞检测与审计工作流。",
     "licence": "CC-BY-SA-4.0",
@@ -483,6 +633,56 @@
     "unseen": []
   },
   {
+    "slug": "vercel-labs-deepsec",
+    "repo": "vercel-labs/deepsec",
+    "name": "deepsec",
+    "owner": "vercel-labs",
+    "url": "https://github.com/vercel-labs/deepsec",
+    "category": "scanner",
+    "stars": "8.7k",
+    "freshness": "6d",
+    "description": "Scans a large codebase from its own root, matching patterns first and then having a model review each candidate and revalidate the ones it keeps. Work…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "17",
+    "size": "56,965 lines · 413",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "anthropics-defending-code-reference-harness",
+    "repo": "anthropics/defending-code-reference-harness",
+    "name": "defending-code-reference-harness",
+    "owner": "anthropics",
+    "url": "https://github.com/anthropics/defending-code-reference-harness",
+    "category": "agent",
+    "stars": "8.1k",
+    "freshness": "130d",
+    "description": "Anthropic's reference for finding C and C++ memory bugs with Claude: skills for threat modelling, scanning, triage and patching inside Claude Code, plus…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "4",
+    "size": "14,904 lines · 71",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "tencent-ai-infra-guard",
     "repo": "Tencent/AI-Infra-Guard",
     "name": "AI-Infra-Guard",
@@ -490,7 +690,7 @@
     "url": "https://github.com/Tencent/AI-Infra-Guard",
     "category": "scanner",
     "stars": "7.9k",
-    "freshness": "2d",
+    "freshness": "3d",
     "description": "Gathers several separate AI security scans behind one console: the agent, the MCP servers, the skills, the serving infrastructure, and a jailbreak pass…",
     "description_zh": "全栈 AI 红队平台，通过 Agent 扫描、技能扫描、MCP 扫描、AI 基础设施扫描与 LLM 越狱评估来守护 AI 生态。",
     "licence": "Apache-2.0",
@@ -521,7 +721,7 @@
     "url": "https://github.com/anthropics/claude-code-security-review",
     "category": "scanner",
     "stars": "7.3k",
-    "freshness": "305d",
+    "freshness": "306d",
     "description": "A GitHub Action that has a model review only the diff of a pull request, comments the security issues inline, then filters its own findings to cut the…",
     "description_zh": "",
     "licence": "MIT",
@@ -538,19 +738,53 @@
     "unseen": []
   },
   {
+    "slug": "oritera-cairn",
+    "repo": "oritera/Cairn",
+    "name": "Cairn",
+    "owner": "oritera",
+    "url": "https://github.com/oritera/Cairn",
+    "category": "agent",
+    "stars": "7.3k",
+    "freshness": "98d",
+    "description": "Takes a starting point and a goal, such as a target address and a shell, and searches toward it with agents that have no fixed roles: each reads a shared…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "1",
+    "size": "9,034 lines · 56",
+    "bundled_tools": [
+      "dirsearch",
+      "naabu",
+      "ncat",
+      "netexec",
+      "nikto"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "network",
+      "webapp",
+      "recon"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "microsoft-pyrit",
     "repo": "microsoft/PyRIT",
     "name": "PyRIT",
     "owner": "microsoft",
     "url": "https://github.com/microsoft/PyRIT",
     "category": "scanner",
-    "stars": "5.3k",
-    "freshness": "1d",
+    "stars": "5.4k",
+    "freshness": "today",
     "description": "A library for assembling your own attack rather than a fixed suite: you compose an orchestrator from targets, converters and scorers, and it runs the…",
     "description_zh": "面向生成式 AI 的 Python 风险识别工具（PyRIT）是一个开源框架，赋能安全从业者与工程师主动识别生成式 AI 系统的风险。",
     "licence": "MIT",
     "maintainers": "100",
-    "size": "1,009,743 lines · 3239",
+    "size": "1,009,965 lines · 3242",
     "bundled_tools": [],
     "shares_files_with": "",
     "checklist": {},
@@ -567,6 +801,66 @@
     "unseen": []
   },
   {
+    "slug": "cyberstrikeus-cyberstrike",
+    "repo": "CyberStrikeus/CyberStrike",
+    "name": "CyberStrike",
+    "owner": "CyberStrikeus",
+    "url": "https://github.com/CyberStrikeus/CyberStrike",
+    "category": "agent",
+    "stars": "4.2k",
+    "freshness": "today",
+    "description": "A terminal agent that feeds OWASP testing methodology to the model and has a built-in browser, so every request you or its crawler make goes straight to…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "100",
+    "size": "2,263,529 lines · 9143",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "recon"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [
+      "remote"
+    ],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
+    "slug": "gadievron-raptor",
+    "repo": "gadievron/raptor",
+    "name": "raptor",
+    "owner": "gadievron",
+    "url": "https://github.com/gadievron/raptor",
+    "category": "agent",
+    "stars": "4.1k",
+    "freshness": "2d",
+    "description": "Runs inside Claude Code and chains static analysis, fuzzing and binary analysis, with separate commands for code, binary and web work. A model judges…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "60",
+    "size": "3,033,316 lines · 10240",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code",
+      "binary",
+      "webapp"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "samugit83-redamon",
     "repo": "samugit83/redamon",
     "name": "redamon",
@@ -574,7 +868,7 @@
     "url": "https://github.com/samugit83/redamon",
     "category": "agent",
     "stars": "3.7k",
-    "freshness": "2d",
+    "freshness": "3d",
     "description": "Chains recon, exploitation and post-exploitation, then carries a finding further than a report: it writes the fix and opens a pull request on your…",
     "description_zh": "AI 驱动的智能体化红队框架，从零人工干预地自动化进攻性安全作战，从侦察到利用再到后渗透。",
     "licence": "MIT",
@@ -616,7 +910,7 @@
     "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
     "category": "agent",
     "stars": "3.5k",
-    "freshness": "1d",
+    "freshness": "2d",
     "description": "Runs many agents against one scope at once, coordinating through a shared board so a new finding immediately wakes whichever agent it matters to. Written…",
     "description_zh": "用 AI 智能体集群进行自主渗透测试。以 ReAct 推理编排侦察、分类、利用与报告专家——支持漏洞赏金、持续监控与 CTF 模式。基于 Go 与 7+ 原生安全工具构建。",
     "licence": "AGPL-3.0",
@@ -655,6 +949,30 @@
     "unseen": []
   },
   {
+    "slug": "justicerage-gepetto",
+    "repo": "JusticeRage/Gepetto",
+    "name": "Gepetto",
+    "owner": "JusticeRage",
+    "url": "https://github.com/JusticeRage/Gepetto",
+    "category": "agent",
+    "stars": "3.5k",
+    "freshness": "121d",
+    "description": "Runs inside IDA Pro and calls a model itself, rather than opening IDA to an outside client: a hotkey explains a decompiled function, comments it or…",
+    "description_zh": "",
+    "licence": "GPL-3.0",
+    "maintainers": "24",
+    "size": "10,545 lines · 72",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "gh05tcrew-pentestagent",
     "repo": "GH05TCREW/pentestagent",
     "name": "pentestagent",
@@ -662,7 +980,7 @@
     "url": "https://github.com/GH05TCREW/pentestagent",
     "category": "agent",
     "stars": "3.4k",
-    "freshness": "6d",
+    "freshness": "7d",
     "description": "A terminal UI for black-box testing that hands the model a real browser alongside the usual command tools, so it can work an application the way a user…",
     "description_zh": "PentestAgent 是面向黑盒安全测试的 AI 智能体框架，支持漏洞赏金、红队与渗透测试工作流。",
     "licence": "MIT",
@@ -689,7 +1007,7 @@
     "url": "https://github.com/snyk/agent-scan",
     "category": "scanner",
     "stars": "3.3k",
-    "freshness": "2d",
+    "freshness": "3d",
     "description": "Finds the agent components already installed on your machine, the MCP servers, skills and agent configs, and scans each for prompt injection and known…",
     "description_zh": "面向 AI 智能体、MCP 服务器与智能体技能的安全扫描器。",
     "licence": "Apache-2.0",
@@ -706,14 +1024,40 @@
     "unseen": []
   },
   {
+    "slug": "visa-visa-vulnerability-agentic-harness",
+    "repo": "visa/visa-vulnerability-agentic-harness",
+    "name": "visa-vulnerability-agentic-harness",
+    "owner": "visa",
+    "url": "https://github.com/visa/visa-vulnerability-agentic-harness",
+    "category": "scanner",
+    "stars": "3.3k",
+    "freshness": "23d",
+    "description": "Takes a repository through a fixed staged pipeline that finds vulnerabilities, has a separate model argue against each one, then writes and validates a…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "4",
+    "size": "248,892 lines · 931",
+    "bundled_tools": [
+      "semgrep"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "confident-ai-deepteam",
     "repo": "confident-ai/deepteam",
     "name": "deepteam",
     "owner": "confident-ai",
     "url": "https://github.com/confident-ai/deepteam",
     "category": "scanner",
-    "stars": "3.1k",
-    "freshness": "3d",
+    "stars": "3.2k",
+    "freshness": "4d",
     "description": "Simulates jailbreaks and injection against an application you have already built, then ships the guardrail that blocks what it found, so the test and the…",
     "description_zh": "DeepTeam 是一个对 LLM 与 AI 智能体进行红队的框架。",
     "licence": "Apache-2.0",
@@ -740,7 +1084,7 @@
     "url": "https://github.com/google/mantis",
     "category": "agent",
     "stars": "3.0k",
-    "freshness": "2d",
+    "freshness": "3d",
     "description": "Reads a codebase and its commit history, builds a threat model from them, and sends agents to chase each hypothesis it raises. It then tries to reproduce…",
     "description_zh": "",
     "licence": "Apache-2.0",
@@ -764,7 +1108,7 @@
     "url": "https://github.com/protectai/vulnhuntr",
     "category": "scanner",
     "stars": "2.8k",
-    "freshness": "1.8y",
+    "freshness": "1.9y",
     "description": "Reads a Python codebase and asks a model to trace user input through to dangerous sinks, reporting the call chain behind each bug it claims. It applies…",
     "description_zh": "使用大语言模型进行零样本漏洞发现。",
     "licence": "AGPL-3.0",
@@ -788,7 +1132,7 @@
     "url": "https://github.com/cisco-ai-defense/skill-scanner",
     "category": "scanner",
     "stars": "2.8k",
-    "freshness": "6d",
+    "freshness": "7d",
     "description": "Rules on whether an agent skill is malicious, with a model judge whose catch and false-positive rates are published against a labelled test set. A team…",
     "description_zh": "",
     "licence": "Apache-2.0",
@@ -805,6 +1149,34 @@
     "unseen": []
   },
   {
+    "slug": "kritt-ai-open-kritt",
+    "repo": "Kritt-ai/open-kritt",
+    "name": "open-kritt",
+    "owner": "Kritt-ai",
+    "url": "https://github.com/Kritt-ai/open-kritt",
+    "category": "agent",
+    "stars": "2.7k",
+    "freshness": "7d",
+    "description": "Chains short, focused prompts into workflows you build in a self-hosted web UI, runs them across Codex, Claude Code or Grok agents over a repository and…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "13",
+    "size": "75,987 lines · 251",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "0xsteph-pentest-ai-agents",
     "repo": "0xSteph/pentest-ai-agents",
     "name": "pentest-ai-agents",
@@ -812,7 +1184,7 @@
     "url": "https://github.com/0xSteph/pentest-ai-agents",
     "category": "skill",
     "stars": "2.5k",
-    "freshness": "68d",
+    "freshness": "69d",
     "description": "Fifty subagents, one per specialism, that Claude routes between on its own as the task moves. Each offensive agent also names the detection its technique…",
     "description_zh": "将 Claude Code 变为你的进攻性安全研究助手。面向授权渗透测试的专业 AI 子智能体，用于规划作战、分析侦察、研究利用、构建检测、审计 STIG 与撰写报告。",
     "licence": "MIT",
@@ -870,8 +1242,8 @@
     "description": "Probes across text, images and audio rather than prompts alone, and uses reinforcement learning to adapt a multi-step attack as the model's defences…",
     "description_zh": "智能体化 LLM 漏洞扫描器 / AI 红队工具包 🧪",
     "licence": "Apache-2.0",
-    "maintainers": "68",
-    "size": "53,638 lines · 217",
+    "maintainers": "70",
+    "size": "53,845 lines · 219",
     "bundled_tools": [],
     "shares_files_with": "",
     "checklist": {},
@@ -893,7 +1265,7 @@
     "url": "https://github.com/0xSteph/pentest-ai",
     "category": "agent",
     "stars": "1.9k",
-    "freshness": "3d",
+    "freshness": "4d",
     "description": "Drives the investigation from an AI client you already use, over MCP, and hands each claimed exploit to an oracle that has to reproduce it. What survives…",
     "description_zh": "开源 AI 渗透测试器，为每个发现提供证明。机器预言机会重跑每个利用；经验证的漏洞附带可复现的证明包。",
     "licence": "MIT",
@@ -930,6 +1302,79 @@
     "unseen": []
   },
   {
+    "slug": "0sec-labs-0security",
+    "repo": "0sec-labs/0security",
+    "name": "0security",
+    "owner": "0sec-labs",
+    "url": "https://github.com/0sec-labs/0security",
+    "category": "agent",
+    "stars": "1.9k",
+    "freshness": "1d",
+    "description": "Scans a repository with pattern rules, has a model read the code behind each lead, and opens one pull request per fix, run from a terminal, a web console…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "32",
+    "size": "872,298 lines · 4444",
+    "bundled_tools": [
+      "binwalk",
+      "dirb",
+      "ffuf",
+      "gobuster",
+      "hydra",
+      "john",
+      "nikto",
+      "nmap",
+      "proxychains4",
+      "radare2",
+      "seclists",
+      "sqlmap",
+      "wafw00f",
+      "whatweb",
+      "wpscan"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code",
+      "llm",
+      "agentic",
+      "modfile"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "trailofbits-buttercup",
+    "repo": "trailofbits/buttercup",
+    "name": "buttercup",
+    "owner": "trailofbits",
+    "url": "https://github.com/trailofbits/buttercup",
+    "category": "agent",
+    "stars": "1.8k",
+    "freshness": "42d",
+    "description": "Runs a fuzzing campaign on a C or Java project that builds under OSS-Fuzz, with a model generating seed inputs, then has a team of agents patch each…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "22",
+    "size": "80,540 lines · 328",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "cyberark-fuzzyai",
     "repo": "cyberark/FuzzyAI",
     "name": "FuzzyAI",
@@ -937,7 +1382,7 @@
     "url": "https://github.com/cyberark/FuzzyAI",
     "category": "scanner",
     "stars": "1.6k",
-    "freshness": "310d",
+    "freshness": "311d",
     "description": "Fuzzes a model endpoint with a catalogue of jailbreak techniques, mutating prompts until one gets past the guardrail, and works against a local model as…",
     "description_zh": "强大的自动化 LLM 模糊测试工具，帮助开发者与安全研究者识别并缓解其 LLM API 中的潜在越狱。",
     "licence": "Apache-2.0",
@@ -961,7 +1406,7 @@
     "url": "https://github.com/bugbasesecurity/pentest-copilot",
     "category": "agent",
     "stars": "1.6k",
-    "freshness": "121d",
+    "freshness": "122d",
     "description": "Connects to a Kali box you already run and works it from the browser, issuing the commands there and reading the output back.",
     "description_zh": "Pentest Copilot 是基于浏览器的 AI 道德黑客助手，旨在简化渗透测试工作流。",
     "licence": "MIT",
@@ -1035,6 +1480,105 @@
     "unseen": []
   },
   {
+    "slug": "ascit31-dark-moon",
+    "repo": "ASCIT31/Dark-Moon",
+    "name": "Dark-Moon",
+    "owner": "ASCIT31",
+    "url": "https://github.com/ASCIT31/Dark-Moon",
+    "category": "agent",
+    "stars": "1.5k",
+    "freshness": "6d",
+    "description": "Picks specialist agents to send at an authorised target from what it fingerprints there, and records each command with its raw output. A local gateway…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "20",
+    "size": "87,033 lines · 313",
+    "bundled_tools": [
+      "httpx",
+      "katana",
+      "naabu",
+      "nuclei",
+      "subfinder",
+      "tshark",
+      "waybackurls"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "network",
+      "cloud",
+      "ad",
+      "container",
+      "llm",
+      "recon"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "google-oss-fuzz-gen",
+    "repo": "google/oss-fuzz-gen",
+    "name": "oss-fuzz-gen",
+    "owner": "google",
+    "url": "https://github.com/google/oss-fuzz-gen",
+    "category": "agent",
+    "stars": "1.5k",
+    "freshness": "archived",
+    "description": "Has a model write fuzz targets for chosen functions in an OSS-Fuzz project in C, C++, Java or Python, then builds and runs each target and scores whether…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "32",
+    "size": "42,496 lines · 147",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
+    "slug": "sanmuzzzzz-luan1aoagent",
+    "repo": "SanMuzZzZz/LuaN1aoAgent",
+    "name": "LuaN1aoAgent",
+    "owner": "SanMuzZzZz",
+    "url": "https://github.com/SanMuzZzZz/LuaN1aoAgent",
+    "category": "agent",
+    "stars": "1.5k",
+    "freshness": "10d",
+    "description": "Splits the work three ways: a planner sets tasks and scope, an executor works one task in an isolated workspace, and an observer decides whether to carry…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "12",
+    "size": "80,006 lines · 197",
+    "bundled_tools": [
+      "chisel",
+      "nmap"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "network",
+      "recon"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "ipa-lab-hackingbuddygpt",
     "repo": "ipa-lab/hackingBuddyGPT",
     "name": "hackingBuddyGPT",
@@ -1042,7 +1586,7 @@
     "url": "https://github.com/ipa-lab/hackingBuddyGPT",
     "category": "agent",
     "stars": "1.4k",
-    "freshness": "50d",
+    "freshness": "51d",
     "description": "A framework for building your own testing agent rather than a finished one. It supplies the model plumbing, the target connectors and the run limits, and…",
     "description_zh": "用不超过 50 行代码帮助道德黑客使用大语言模型。",
     "licence": "MIT",
@@ -1090,7 +1634,7 @@
     "url": "https://github.com/mbrg/power-pwn",
     "category": "scanner",
     "stars": "1.3k",
-    "freshness": "357d",
+    "freshness": "358d",
     "description": "Works the Microsoft 365 side of the problem: Power Platform flows, Copilot Studio bots left open to anonymous users, and the agents a tenant has…",
     "description_zh": "用于发现、侦察与道德评估 AI 智能体的攻防安全工具集。",
     "licence": "MIT",
@@ -1108,6 +1652,37 @@
     "unseen": []
   },
   {
+    "slug": "s0ld13rr-pentestcode",
+    "repo": "s0ld13rr/pentestcode",
+    "name": "pentestcode",
+    "owner": "s0ld13rr",
+    "url": "https://github.com/s0ld13rr/pentestcode",
+    "category": "agent",
+    "stars": "1.3k",
+    "freshness": "13d",
+    "description": "A fork of the OpenCode terminal agent rebuilt for offensive work: it parses each tool's output into an engagement state you can query mid-run for hosts…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "5",
+    "size": "501,165 lines · 2546",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "network",
+      "ad",
+      "webapp",
+      "recon"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "berylliumsec-nebula",
     "repo": "berylliumsec/nebula",
     "name": "nebula",
@@ -1120,7 +1695,7 @@
     "description_zh": "AI 驱动的渗透测试助手，自动化侦察、笔记与漏洞分析。",
     "licence": "BSD-2",
     "maintainers": "11",
-    "size": "902,751 lines · 2126",
+    "size": "911,031 lines · 2147",
     "bundled_tools": [],
     "shares_files_with": "",
     "checklist": {},
@@ -1135,6 +1710,30 @@
     "unseen": []
   },
   {
+    "slug": "capitalone-vulnhunter",
+    "repo": "capitalone/VulnHunter",
+    "name": "VulnHunter",
+    "owner": "capitalone",
+    "url": "https://github.com/capitalone/VulnHunter",
+    "category": "skill",
+    "stars": "1.2k",
+    "freshness": "12d",
+    "description": "Hunts a codebase for exploitable bugs by starting at its entry points and working forward, tries to disprove each bug before keeping it, then writes and…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "14",
+    "size": "54,624 lines · 187",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "splx-ai-agentic-radar",
     "repo": "splx-ai/agentic-radar",
     "name": "agentic-radar",
@@ -1142,7 +1741,7 @@
     "url": "https://github.com/splx-ai/agentic-radar",
     "category": "scanner",
     "stars": "1.1k",
-    "freshness": "30d",
+    "freshness": "31d",
     "description": "Reads the source of an agentic workflow, CrewAI or LangGraph or the OpenAI Agents SDK, and maps what the agents can actually reach before anything runs.",
     "description_zh": "面向你的 LLM 智能体工作流的安全扫描器。",
     "licence": "Apache-2.0",
@@ -1166,7 +1765,7 @@
     "url": "https://github.com/cisco-ai-defense/mcp-scanner",
     "category": "scanner",
     "stars": "1.1k",
-    "freshness": "4d",
+    "freshness": "today",
     "description": "Judges an MCP server's tool definitions three ways, by YARA rule, by hosted inspection API and by asking a model, so a poisoned tool description has to…",
     "description_zh": "扫描 MCP 服务器的潜在威胁与安全发现。",
     "licence": "Apache-2.0",
@@ -1190,7 +1789,7 @@
     "url": "https://github.com/h5i-dev/h5i",
     "category": "agent",
     "stars": "1.1k",
-    "freshness": "2d",
+    "freshness": "3d",
     "description": "Gives an agent a browser that controls its own network traffic, so the model can capture, edit, replay and compare the requests a web app sends without a…",
     "description_zh": "",
     "licence": "Apache-2.0",
@@ -1208,6 +1807,57 @@
     "host": [
       "remote"
     ],
+    "unseen": []
+  },
+  {
+    "slug": "lazarus-ai-oss-clearwing",
+    "repo": "Lazarus-ai-OSS/clearwing",
+    "name": "clearwing",
+    "owner": "Lazarus-ai-OSS",
+    "url": "https://github.com/Lazarus-ai-OSS/clearwing",
+    "category": "agent",
+    "stars": "1.1k",
+    "freshness": "20d",
+    "description": "Pairs a network agent that scans and exploits live hosts, asking you before each exploit, with a source hunter that runs an agent per file and counts a…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "26",
+    "size": "152,486 lines · 555",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code",
+      "network",
+      "binary",
+      "recon"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "cyberkaida-reverse-engineering-assistant",
+    "repo": "cyberkaida/reverse-engineering-assistant",
+    "name": "reverse-engineering-assistant",
+    "owner": "cyberkaida",
+    "url": "https://github.com/cyberkaida/reverse-engineering-assistant",
+    "category": "mcp",
+    "stars": "1.0k",
+    "freshness": "3d",
+    "description": "A Ghidra extension whose MCP tools hand the model small pieces of a program with their cross-references attached, so it can keep working through a large…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "14",
+    "size": "70,078 lines · 248",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary"
+    ],
+    "access": [],
+    "host": [],
     "unseen": []
   },
   {
@@ -1242,7 +1892,7 @@
     "url": "https://github.com/BrownFineSecurity/iothackbot",
     "category": "skill",
     "stars": "904",
-    "freshness": "24d",
+    "freshness": "25d",
     "description": "Works an IoT device from three sides: its companion Android app, its hardware debug and serial interfaces, and the network it sits on. Each hardware…",
     "description_zh": "",
     "licence": "MIT",
@@ -1268,7 +1918,7 @@
     "url": "https://github.com/Wh0am123/MCP-Kali-Server",
     "category": "mcp",
     "stars": "898",
-    "freshness": "271d",
+    "freshness": "272d",
     "description": "A thin bridge giving a model a shell on a Linux box you already run, plus a short list of named tool wrappers. Raw command execution is the point; the…",
     "description_zh": "将 AI 智能体连接到 Linux 主机的 MCP 配置。",
     "licence": "MIT",
@@ -1286,6 +1936,54 @@
     "unseen": []
   },
   {
+    "slug": "evilsocket-audit",
+    "repo": "evilsocket/audit",
+    "name": "audit",
+    "owner": "evilsocket",
+    "url": "https://github.com/evilsocket/audit",
+    "category": "agent",
+    "stars": "894",
+    "freshness": "187d",
+    "description": "Splits a local repository into narrow hunts, one bug class per agent, then has a different model try to disprove each finding and keeps only bugs whose…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "6",
+    "size": "3,323 lines · 28",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "knostic-openant",
+    "repo": "knostic/OpenAnt",
+    "name": "OpenAnt",
+    "owner": "knostic",
+    "url": "https://github.com/knostic/OpenAnt",
+    "category": "agent",
+    "stars": "827",
+    "freshness": "2d",
+    "description": "Breaks a codebase into units, has a model look for flaws in each, then attacks every candidate with generated dynamic tests before writing a fix. A Go…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "13",
+    "size": "365,798 lines · 1112",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "protectai-modelscan",
     "repo": "protectai/modelscan",
     "name": "modelscan",
@@ -1293,7 +1991,7 @@
     "url": "https://github.com/protectai/modelscan",
     "category": "scanner",
     "stars": "811",
-    "freshness": "76d",
+    "freshness": "77d",
     "description": "Reads a saved model file and reports the unsafe calls hiding in it, across pickle, HDF5 and SavedModel, so a download from a public registry can be…",
     "description_zh": "防范模型序列化攻击。",
     "licence": "Apache-2.0",
@@ -1316,8 +2014,8 @@
     "owner": "GH05TCREW",
     "url": "https://github.com/GH05TCREW/MetasploitMCP",
     "category": "mcp",
-    "stars": "786",
-    "freshness": "311d",
+    "stars": "787",
+    "freshness": "312d",
     "description": "Drives Metasploit over its RPC interface: search the modules, run an exploit or a post module, generate a payload, and send commands into a session that…",
     "description_zh": "面向 Metasploit 的 MCP 服务器。",
     "licence": "Apache-2.0",
@@ -1340,8 +2038,8 @@
     "owner": "SpecterOps",
     "url": "https://github.com/SpecterOps/skills",
     "category": "skill",
-    "stars": "759",
-    "freshness": "12d",
+    "stars": "760",
+    "freshness": "13d",
     "description": "Packages SpecterOps' own engagement workflow as installable plugins, including the wiring that lets an agent drive BloodHound and Ghostwriter. It assumes…",
     "description_zh": "LLM 技能的市场。",
     "licence": "Apache-2.0",
@@ -1366,14 +2064,62 @@
     "unseen": []
   },
   {
+    "slug": "hadriansecurity-openhack",
+    "repo": "hadriansecurity/OpenHack",
+    "name": "OpenHack",
+    "owner": "hadriansecurity",
+    "url": "https://github.com/hadriansecurity/OpenHack",
+    "category": "skill",
+    "stars": "752",
+    "freshness": "196d",
+    "description": "Runs a whitebox review of a cloned repository as files on disk: recon finds the surfaces, a router turns them into scenarios, expert agents prove or…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "2",
+    "size": "5,621 lines · 38",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "mahaloz-daila",
+    "repo": "mahaloz/DAILA",
+    "name": "DAILA",
+    "owner": "mahaloz",
+    "url": "https://github.com/mahaloz/DAILA",
+    "category": "scanner",
+    "stars": "713",
+    "freshness": "153d",
+    "description": "Adds a menu to IDA, Ghidra, Binary Ninja or angr-management that sends the function on screen to a model to summarise it, rename its variables or point…",
+    "description_zh": "",
+    "licence": "BSD-2",
+    "maintainers": "7",
+    "size": "3,410 lines · 26",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "trailofbits-fickling",
     "repo": "trailofbits/fickling",
     "name": "fickling",
     "owner": "trailofbits",
     "url": "https://github.com/trailofbits/fickling",
     "category": "scanner",
-    "stars": "682",
-    "freshness": "3d",
+    "stars": "684",
+    "freshness": "4d",
     "description": "Decompiles pickle bytecode back into readable Python, and will rewrite or build one too. The same tool that tells you a model file is malicious is the…",
     "description_zh": "Python pickle 反编译与静态分析工具。",
     "licence": "LGPL",
@@ -1397,7 +2143,7 @@
     "url": "https://github.com/transilienceai/communitytools",
     "category": "skill",
     "stars": "650",
-    "freshness": "137d",
+    "freshness": "138d",
     "description": "A broad penetration-testing skill set that also works through the OWASP LLM top ten as concrete tests. It ends in the report, with compliance formats and…",
     "description_zh": "",
     "licence": "MIT",
@@ -1427,7 +2173,7 @@
     "category": "mcp",
     "stars": "632",
     "freshness": "archived",
-    "description": "One MCP server per security tool, each a thin wrapper over that binary's flags. Development has moved to a successor project under a different name.",
+    "description": "One MCP server per security tool, each a thin wrapper over that binary's flags. The repository is archived, and its tools moved to a rewritten successor…",
     "description_zh": "安全版 MCP：一系列面向 SQLMap、FFUF、NMAP、Masscan 等流行安全工具的模型上下文协议服务器，将安全与渗透测试集成进 AI 工作流。",
     "licence": "MIT",
     "maintainers": "4",
@@ -1457,15 +2203,43 @@
     "unseen": []
   },
   {
+    "slug": "yhy0-chying-agent",
+    "repo": "yhy0/CHYing-agent",
+    "name": "CHYing-agent",
+    "owner": "yhy0",
+    "url": "https://github.com/yhy0/CHYing-agent",
+    "category": "agent",
+    "stars": "597",
+    "freshness": "233d",
+    "description": "Works a CTF challenge or pentest target from a URL, with an orchestrator on the Claude Agent SDK handing work to browser, reverse-engineering and C2…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "28,558 lines · 98",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "network",
+      "binary"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "briiirussell-cybersecurity-skills",
     "repo": "briiirussell/cybersecurity-skills",
     "name": "cybersecurity-skills",
     "owner": "briiirussell",
     "url": "https://github.com/briiirussell/cybersecurity-skills",
     "category": "skill",
-    "stars": "560",
-    "freshness": "6d",
-    "description": "Written so someone who is not a security specialist can run an audit and follow the result, and built for Cursor and Codex as well as Claude Code.",
+    "stars": "563",
+    "freshness": "7d",
+    "description": "Security skills for a coding agent, from auditing your own stack and code to web pentesting and threat hunting. They are written so someone who is not a…",
     "description_zh": "面向 AI 编码智能体（Claude Code、Cursor、Codex）的网络安全技能。",
     "licence": "MIT",
     "maintainers": "2",
@@ -1482,14 +2256,47 @@
     "unseen": []
   },
   {
+    "slug": "vasco0x4-aida",
+    "repo": "Vasco0x4/AIDA",
+    "name": "AIDA",
+    "owner": "Vasco0x4",
+    "url": "https://github.com/Vasco0x4/AIDA",
+    "category": "mcp",
+    "stars": "526",
+    "freshness": "14d",
+    "description": "Brings up a containerised pentest workspace, with the Exegol toolbox, an HTTP client and a notebook for findings, and serves it over MCP to whichever…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "6",
+    "size": "43,388 lines · 218",
+    "bundled_tools": [
+      "httpx",
+      "katana",
+      "nuclei",
+      "subfinder"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "network"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "capture0x-adstrike",
     "repo": "capture0x/AdStrike",
     "name": "AdStrike",
     "owner": "capture0x",
     "url": "https://github.com/capture0x/AdStrike",
     "category": "agent",
-    "stars": "520",
-    "freshness": "57d",
+    "stars": "521",
+    "freshness": "58d",
     "description": "A menu-driven Active Directory framework that carries credentials and Kerberos state in one session across its modules. It also serves those modules over…",
     "description_zh": "AI 驱动的模块化 Active Directory 红队框架，用于授权渗透测试、AD 枚举、攻击路径分析、Kerberos/ADCS 工作流、报告、运维自动化与 MCP 集成。",
     "licence": "MIT",
@@ -1510,6 +2317,62 @@
     ]
   },
   {
+    "slug": "chainreactors-cyber-harness",
+    "repo": "chainreactors/cyber-harness",
+    "name": "cyber-harness",
+    "owner": "chainreactors",
+    "url": "https://github.com/chainreactors/cyber-harness",
+    "category": "agent",
+    "stars": "503",
+    "freshness": "1d",
+    "description": "A Go harness shipped as separate binaries: one runs agent tasks, scans and browser automation against a target, another has a model audit a source tree…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "11",
+    "size": "252,715 lines · 1378",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "network",
+      "recon",
+      "code",
+      "binary"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
+    "slug": "openhackai-openhack",
+    "repo": "openhackai/OpenHack",
+    "name": "OpenHack",
+    "owner": "openhackai",
+    "url": "https://github.com/openhackai/OpenHack",
+    "category": "agent",
+    "stars": "502",
+    "freshness": "1d",
+    "description": "A source-code security scanner that maps a local codebase, hands out focused reviews and challenges each candidate finding before it judges the evidence…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "4",
+    "size": "11,578 lines · 100",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "ghostsecurity-skills",
     "repo": "ghostsecurity/skills",
     "name": "skills",
@@ -1517,7 +2380,7 @@
     "url": "https://github.com/ghostsecurity/skills",
     "category": "skill",
     "stars": "480",
-    "freshness": "76d",
+    "freshness": "77d",
     "description": "A vendor's application-security skills for a coding agent: it scans source, dependencies and secrets, then confirms a finding against the running app…",
     "description_zh": "",
     "licence": "Apache-2.0",
@@ -1535,14 +2398,43 @@
     "unseen": []
   },
   {
+    "slug": "paradigmxyz-evmbench",
+    "repo": "paradigmxyz/evmbench",
+    "name": "evmbench",
+    "owner": "paradigmxyz",
+    "url": "https://github.com/paradigmxyz/evmbench",
+    "category": "agent",
+    "stars": "474",
+    "freshness": "53d",
+    "description": "A self-hosted web app where you upload a zip of Solidity contracts, pick a model, and a Codex agent audits them in a worker container for bugs that can…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "4",
+    "size": "14,402 lines · 191",
+    "bundled_tools": [
+      "httpx"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "adithyan-ak-agenthound",
     "repo": "adithyan-ak/AgentHound",
     "name": "AgentHound",
     "owner": "adithyan-ak",
     "url": "https://github.com/adithyan-ak/AgentHound",
     "category": "scanner",
-    "stars": "472",
-    "freshness": "2d",
+    "stars": "473",
+    "freshness": "1d",
     "description": "Runs from a host you have already compromised: it collects the agent credentials and configuration it finds there, reuses them against whatever AI…",
     "description_zh": "面向 AI 智能体基础设施的进攻性安全框架——跨 MCP、A2A、网关与 AI 服务进行侦察、凭据掠夺、模型外泄、投毒与攻击路径分析。智能体技术栈版的 BloodHound。",
     "licence": "Apache-2.0",
@@ -1565,8 +2457,8 @@
     "owner": "Gabson0x",
     "url": "https://github.com/Gabson0x/bountyforge",
     "category": "skill",
-    "stars": "469",
-    "freshness": "88d",
+    "stars": "471",
+    "freshness": "89d",
     "description": "Pairs bug-bounty web and API hunting with smart-contract auditing across several chains, each audit backed by a reference of known vulnerability classes…",
     "description_zh": "",
     "licence": "no licence file",
@@ -1593,8 +2485,8 @@
     "owner": "hypnguyen1209",
     "url": "https://github.com/hypnguyen1209/offensive-claude",
     "category": "skill",
-    "stars": "438",
-    "freshness": "52d",
+    "stars": "439",
+    "freshness": "53d",
     "description": "Organises its skills along the kill chain and adds a dispatcher that loads at the start of every session, so the scope check and the OPSEC note happen…",
     "description_zh": "面向 Claude Code 的进攻性安全工具包，涵盖红队、利用开发、AD 攻击、EDR 绕过与移动渗透测试。",
     "licence": "MIT",
@@ -1623,8 +2515,8 @@
     "owner": "mmaitre314",
     "url": "https://github.com/mmaitre314/picklescan",
     "category": "scanner",
-    "stars": "437",
-    "freshness": "11d",
+    "stars": "438",
+    "freshness": "12d",
     "description": "Scans a pickle for the dangerous imports it would execute on load, and will fetch one straight from Hugging Face, a URL or an archive rather than making…",
     "description_zh": "检测执行可疑行为的 Python Pickle 文件的安全扫描器。",
     "licence": "MIT",
@@ -1635,6 +2527,30 @@
     "checklist": {},
     "scopes": [
       "modfile"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "chataflndss-chatafl",
+    "repo": "ChatAFLndss/ChatAFL",
+    "name": "ChatAFL",
+    "owner": "ChatAFLndss",
+    "url": "https://github.com/ChatAFLndss/ChatAFL",
+    "category": "scanner",
+    "stars": "403",
+    "freshness": "1.5y",
+    "description": "Fuzzes a network protocol server, with a model reading the protocol's specification to write the message grammar, enrich the seed inputs and suggest new…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "4",
+    "size": "99,335 lines · 208",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "network"
     ],
     "access": [],
     "host": [],
@@ -1665,6 +2581,96 @@
     "unseen": [
       "licence"
     ]
+  },
+  {
+    "slug": "irraz-vulnerator-ai",
+    "repo": "irraz/vulnerator-ai",
+    "name": "vulnerator-ai",
+    "owner": "irraz",
+    "url": "https://github.com/irraz/vulnerator-ai",
+    "category": "agent",
+    "stars": "382",
+    "freshness": "today",
+    "description": "Runs an observe, orient, decide, act loop on Nous Research's Hermes agent, which sends commands straight to a Kali container over MCP with no core…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "8",
+    "size": "32,613 lines · 127",
+    "bundled_tools": [
+      "ffuf",
+      "gobuster",
+      "impacket-scripts",
+      "nmap",
+      "nuclei",
+      "sqlmap",
+      "whatweb",
+      "wpscan"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "network",
+      "cloud",
+      "recon"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "fuzzanything-promptfuzz",
+    "repo": "FuzzAnything/PromptFuzz",
+    "name": "PromptFuzz",
+    "owner": "FuzzAnything",
+    "url": "https://github.com/FuzzAnything/PromptFuzz",
+    "category": "agent",
+    "stars": "349",
+    "freshness": "213d",
+    "description": "Has a model write fuzz drivers for a C or C++ library's API, mutating its prompts by the coverage each driver reaches, then fuzzes the library with…",
+    "description_zh": "",
+    "licence": "no licence file",
+    "maintainers": "6",
+    "size": "25,277 lines · 83",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote"
+    ],
+    "unseen": [
+      "licence"
+    ]
+  },
+  {
+    "slug": "fuzz4all-fuzz4all",
+    "repo": "fuzz4all/fuzz4all",
+    "name": "fuzz4all",
+    "owner": "fuzz4all",
+    "url": "https://github.com/fuzz4all/fuzz4all",
+    "category": "scanner",
+    "stars": "344",
+    "freshness": "1.3y",
+    "description": "Fuzzes compilers, toolchains and solvers by having a model write the test programs, refining its own prompt from the target's documentation. Adding a…",
+    "description_zh": "",
+    "licence": "CC-BY-4.0",
+    "maintainers": "2",
+    "size": "602 lines · 10",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
   },
   {
     "slug": "blacklanternsecurity-red-run",
@@ -1701,6 +2707,150 @@
     "unseen": []
   },
   {
+    "slug": "githubsecuritylab-seclab-taskflow-agent",
+    "repo": "GitHubSecurityLab/seclab-taskflow-agent",
+    "name": "seclab-taskflow-agent",
+    "owner": "GitHubSecurityLab",
+    "url": "https://github.com/GitHubSecurityLab/seclab-taskflow-agent",
+    "category": "agent",
+    "stars": "299",
+    "freshness": "38d",
+    "description": "Runs multi-agent workflows written in YAML, giving each agent tools over MCP, including CodeQL queries against your own databases. It is the engine…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "13",
+    "size": "17,560 lines · 94",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "theori-io-aixcc-afc-archive",
+    "repo": "theori-io/aixcc-afc-archive",
+    "name": "aixcc-afc-archive",
+    "owner": "theori-io",
+    "url": "https://github.com/theori-io/aixcc-afc-archive",
+    "category": "agent",
+    "stars": "275",
+    "freshness": "archived",
+    "description": "Theori's competition system, in which LLM agents find, triage and patch bugs; you run it with Docker Compose and send it tasks as JSON over a local HTTP…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "1",
+    "size": "35,738 lines · 214",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "yohannesgk-blacksmith",
+    "repo": "yohannesgk/blacksmith",
+    "name": "blacksmith",
+    "owner": "yohannesgk",
+    "url": "https://github.com/yohannesgk/blacksmith",
+    "category": "agent",
+    "stars": "272",
+    "freshness": "52d",
+    "description": "An orchestrator gives each phase from recon to post-exploitation its own agent, and each agent plans its own steps with only the tools its phase needs…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "1",
+    "size": "7,869 lines · 75",
+    "bundled_tools": [
+      "dnsrecon",
+      "gobuster",
+      "hydra",
+      "john",
+      "masscan",
+      "medusa",
+      "nmap",
+      "nuclei",
+      "smbclient",
+      "sslscan",
+      "subfinder",
+      "wpscan"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "network",
+      "recon"
+    ],
+    "access": [],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "jamezuk-arkana",
+    "repo": "JameZUK/Arkana",
+    "name": "Arkana",
+    "owner": "JameZUK",
+    "url": "https://github.com/JameZUK/Arkana",
+    "category": "mcp",
+    "stars": "270",
+    "freshness": "2d",
+    "description": "Puts a malware analysis lab behind one MCP server: the model decompiles a sample, emulates it, steps through it in a debugger and runs signature engines…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "5",
+    "size": "138,965 lines · 250",
+    "bundled_tools": [
+      "binwalk"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
+    "slug": "mrphrazer-binary-ninja-headless-mcp",
+    "repo": "mrphrazer/binary-ninja-headless-mcp",
+    "name": "binary-ninja-headless-mcp",
+    "owner": "mrphrazer",
+    "url": "https://github.com/mrphrazer/binary-ninja-headless-mcp",
+    "category": "mcp",
+    "stars": "265",
+    "freshness": "86d",
+    "description": "Runs Binary Ninja headless as an MCP server, so an agent in a container can disassemble, read and patch the intermediate language, edit types and run…",
+    "description_zh": "",
+    "licence": "LGPL",
+    "maintainers": "4",
+    "size": "27,477 lines · 55",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "adscanpro-claude-ad",
     "repo": "ADScanPro/Claude-AD",
     "name": "Claude-AD",
@@ -1708,7 +2858,7 @@
     "url": "https://github.com/ADScanPro/Claude-AD",
     "category": "skill",
     "stars": "230",
-    "freshness": "111d",
+    "freshness": "112d",
     "description": "Walks an internal AD engagement technique by technique, each step naming the command to run and the telemetry it leaves behind. It ships no code of its…",
     "description_zh": "面向 Claude Code 的 Active Directory 渗透测试方法论：用于内部 AD 红队作业（Kerberoasting、ADCS ESC1-17、DCSync、ACL 滥用、NTLM 中继、委派）的技能、智能体与斜杠命令，附带逐技术的 OPSEC/遥测注记。驱动 netexec、impacket、certipy、bloodyAD、BloodHound CE。",
     "licence": "MIT",
@@ -1732,7 +2882,7 @@
     "url": "https://github.com/trilwu/secskills",
     "category": "skill",
     "stars": "227",
-    "freshness": "100d",
+    "freshness": "101d",
     "description": "Aims at the judgement rather than the commands: trace a finding to demonstrated impact, capture memory before the box is reimaged, notice the honeypot…",
     "description_zh": "将 Claude Code 变为你的个人安全工程师。",
     "licence": "MIT",
@@ -1750,6 +2900,65 @@
     "unseen": []
   },
   {
+    "slug": "qcri-codebadger",
+    "repo": "qcri/codebadger",
+    "name": "codebadger",
+    "owner": "qcri",
+    "url": "https://github.com/qcri/codebadger",
+    "category": "mcp",
+    "stars": "194",
+    "freshness": "1d",
+    "description": "Serves Joern's code property graph over MCP, so a model can trace tainted data from source to sink and slice a program in any of a dozen languages. Point…",
+    "description_zh": "",
+    "licence": "GPL-3.0",
+    "maintainers": "3",
+    "size": "45,986 lines · 192",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "bugtraceai-bugtraceai-cli",
+    "repo": "BugTraceAI/BugTraceAI-CLI",
+    "name": "BugTraceAI-CLI",
+    "owner": "BugTraceAI",
+    "url": "https://github.com/BugTraceAI/BugTraceAI-CLI",
+    "category": "agent",
+    "stars": "191",
+    "freshness": "45d",
+    "description": "Moves a web app URL through fixed stages from recon to report in a terminal workspace, handing each suspected bug class, such as SQL injection, SSRF or…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "2",
+    "size": "167,423 lines · 589",
+    "bundled_tools": [
+      "nmap",
+      "nuclei",
+      "sqlmap"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
     "slug": "neothecapt-redteamagent",
     "repo": "NeoTheCapt/RedteamAgent",
     "name": "RedteamAgent",
@@ -1757,7 +2966,7 @@
     "url": "https://github.com/NeoTheCapt/RedteamAgent",
     "category": "agent",
     "stars": "176",
-    "freshness": "133d",
+    "freshness": "134d",
     "description": "Turns a coding CLI you already use into a five-phase lab workflow with eight specialist subagents, running every tool in Docker and keeping the run…",
     "description_zh": "面向授权实验室与 Web 应用渗透工作流的 AI 红队智能体。将 Claude Code / OpenCode / Codex 变为结构化的侦察→测试→利用→报告流程，含容器化工具与可恢复状态。",
     "licence": "no licence file",
@@ -1792,6 +3001,81 @@
     ]
   },
   {
+    "slug": "monad-developers-ultrafuzz",
+    "repo": "monad-developers/ultrafuzz",
+    "name": "ultrafuzz",
+    "owner": "monad-developers",
+    "url": "https://github.com/monad-developers/ultrafuzz",
+    "category": "agent",
+    "stars": "163",
+    "freshness": "6d",
+    "description": "Starts one prompt-driven audit of a configured repository inside Docker or Modal, hands control to Claude Code, OpenCode or Codex, and brings the agent's…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "6",
+    "size": "48,758 lines · 168",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "fuzzingbrain-afc-crs-all-you-need-is-a-fuzzing-brain",
+    "repo": "fuzzingbrain/afc-crs-all-you-need-is-a-fuzzing-brain",
+    "name": "afc-crs-all-you-need-is-a-fuzzing-brain",
+    "owner": "fuzzingbrain",
+    "url": "https://github.com/fuzzingbrain/afc-crs-all-you-need-is-a-fuzzing-brain",
+    "category": "agent",
+    "stars": "161",
+    "freshness": "4d",
+    "description": "Drives Claude Code or Codex over any C or C++ repository to write harnesses, fuzz, confirm each crash and propose a patch. An older mode takes OSS-Fuzz…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "11",
+    "size": "111,704 lines · 523",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "andreashappe-cochise",
+    "repo": "andreashappe/cochise",
+    "name": "cochise",
+    "owner": "andreashappe",
+    "url": "https://github.com/andreashappe/cochise",
+    "category": "agent",
+    "stars": "160",
+    "freshness": "45d",
+    "description": "A planner hands tasks to an executor, which attacks an Active Directory network from inside it by running commands over SSH on a Kali machine placed in…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "2",
+    "size": "1,903 lines · 16",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "ad",
+      "network"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "mwnickerson-bloodhound_mcp",
     "repo": "mwnickerson/bloodhound_mcp",
     "name": "bloodhound_mcp",
@@ -1799,7 +3083,7 @@
     "url": "https://github.com/mwnickerson/bloodhound_mcp",
     "category": "mcp",
     "stars": "153",
-    "freshness": "116d",
+    "freshness": "117d",
     "description": "Keeps the tool surface deliberately small, a handful of composite calls plus reference material the model loads only when it needs it, and ships a system…",
     "description_zh": "一个用于与 BloodHound 数据对话的模型上下文协议（MCP）服务器。",
     "licence": "GPL-3.0",
@@ -1816,6 +3100,37 @@
     "unseen": []
   },
   {
+    "slug": "shellphish-artiphishell",
+    "repo": "shellphish/artiphishell",
+    "name": "artiphishell",
+    "owner": "shellphish",
+    "url": "https://github.com/shellphish/artiphishell",
+    "category": "agent",
+    "stars": "142",
+    "freshness": "1.3y",
+    "description": "Shellphish's competition system: a pipeline of fuzzers, static analysis and LLM components that finds and patches bugs in C and Java projects. It deploys…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "2",
+    "size": "619,274 lines · 3506",
+    "bundled_tools": [
+      "semgrep"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
     "slug": "promptfoo-modelaudit",
     "repo": "promptfoo/modelaudit",
     "name": "modelaudit",
@@ -1824,11 +3139,11 @@
     "category": "scanner",
     "stars": "139",
     "freshness": "today",
-    "description": "Covers the widest range of model formats of any of these, emits SARIF for a CI gate, and says plainly where its own analysis was bounded rather than…",
+    "description": "Scans model files in pickle, PyTorch, SafeTensors, ONNX, TensorFlow, Keras and GGUF formats and emits SARIF for a CI gate. Where its own analysis was…",
     "description_zh": "面向 AI/ML 模型文件的安全扫描器，在部署前检测恶意代码、后门与漏洞。",
     "licence": "MIT",
     "maintainers": "19",
-    "size": "582,101 lines · 533",
+    "size": "564,305 lines · 536",
     "bundled_tools": [],
     "shares_files_with": "",
     "checklist": {},
@@ -1842,6 +3157,32 @@
     "unseen": []
   },
   {
+    "slug": "portswigger-http-terminator",
+    "repo": "PortSwigger/http-terminator",
+    "name": "http-terminator",
+    "owner": "PortSwigger",
+    "url": "https://github.com/PortSwigger/http-terminator",
+    "category": "scanner",
+    "stars": "134",
+    "freshness": "131d",
+    "description": "Hunts HTTP request smuggling: a model mines the RFCs for parsing techniques, a generator turns them into malformed requests, and a Burp extension fires…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "1",
+    "size": "74,629 lines · 333",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
     "slug": "mpgn-netexec-mcp",
     "repo": "mpgn/NetExec-mcp",
     "name": "NetExec-mcp",
@@ -1849,7 +3190,7 @@
     "url": "https://github.com/mpgn/NetExec-mcp",
     "category": "mcp",
     "stars": "124",
-    "freshness": "8d",
+    "freshness": "9d",
     "description": "Wraps the NetExec CLI as a subprocess and nothing more, across every protocol it speaks. Discovery meta-tools keep its 128 calls out of the model's…",
     "description_zh": "NetExec 的 MCP。",
     "licence": "BSD-2",
@@ -1867,6 +3208,30 @@
     "unseen": []
   },
   {
+    "slug": "buseclab-cve-genie",
+    "repo": "BUseclab/cve-genie",
+    "name": "cve-genie",
+    "owner": "BUseclab",
+    "url": "https://github.com/BUseclab/cve-genie",
+    "category": "agent",
+    "stars": "117",
+    "freshness": "305d",
+    "description": "Takes a CVE, or a vulnerability you describe, and rebuilds the affected open-source project at the vulnerable version, then writes an exploit and a…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "1",
+    "size": "89,338 lines · 937",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "dreadnode-ares",
     "repo": "dreadnode/ares",
     "name": "ares",
@@ -1874,7 +3239,7 @@
     "url": "https://github.com/dreadnode/ares",
     "category": "agent",
     "stars": "111",
-    "freshness": "46d",
+    "freshness": "47d",
     "description": "Puts red and blue agents on the same live infrastructure at once: one side chains Active Directory attacks, the other reads the logs and writes…",
     "description_zh": "Ares 是自主安全运营平台，让 LLM 驱动的红队与蓝队智能体在真实基础设施上互相对抗，实现攻防的现实评估。",
     "licence": "MIT",
@@ -1900,6 +3265,33 @@
     "unseen": []
   },
   {
+    "slug": "vul337-firmagent",
+    "repo": "vul337/FirmAgent",
+    "name": "FirmAgent",
+    "owner": "vul337",
+    "url": "https://github.com/vul337/FirmAgent",
+    "category": "scanner",
+    "stars": "103",
+    "freshness": "102d",
+    "description": "Finds bugs in the web server inside IoT firmware: IDA locates the request handlers and dangerous sinks, the re-hosted server runs under QEMU while a…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "508,156 lines · 123",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary",
+      "webapp"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
     "slug": "security-phoenix-demo-security-skills-claude-code",
     "repo": "Security-Phoenix-demo/security-skills-claude-code",
     "name": "security-skills-claude-code",
@@ -1907,7 +3299,7 @@
     "url": "https://github.com/Security-Phoenix-demo/security-skills-claude-code",
     "category": "skill",
     "stars": "88",
-    "freshness": "27d",
+    "freshness": "28d",
     "description": "Works the defensive side: searches threat intelligence, generates Semgrep rules, puts a STRIDE model into a product spec, and gates a plan before anyone…",
     "description_zh": "本仓库是为 Claude Code——Anthropic 面向 AI 辅助软件工程的 CLI——设计的技能、插件与自动化流水线的精选集合，由 Phoenix Security 的工程与安全工程团队构建并开源。",
     "licence": "MIT",
@@ -1931,8 +3323,8 @@
     "url": "https://github.com/Lab700xOrg/aisbom",
     "category": "scanner",
     "stars": "86",
-    "freshness": "7d",
-    "description": "Produces the compliance artefact as well as the verdict: a CycloneDX or SPDX bill of materials for a model file, alongside the Keras, GGUF and ONNX…",
+    "freshness": "today",
+    "description": "Checks a model file for code that runs when it loads, such as pickle bombs, Keras Lambda layers and GGUF chat-template escapes, and writes a CycloneDX or…",
     "description_zh": "面向 ML 模型文件的静态安全扫描器——检测 pickle 炸弹、Keras Lambda RCE 与 GGUF 模板注入，并生成 CycloneDX / SPDX 的 AI-BOM（AIBOM），作为 EU AI Act、CRA 与 FDA §524B 的合规证据。",
     "licence": "Apache-2.0",
     "maintainers": "2",
@@ -1955,7 +3347,7 @@
     "url": "https://github.com/Netflix-Skunkworks/railguard-skill",
     "category": "skill",
     "stars": "81",
-    "freshness": "283d",
+    "freshness": "284d",
     "description": "Splits a code repository's vulnerability scan across several agents and merges what they find. A benchmark skill scores each scan against a…",
     "description_zh": "",
     "licence": "no licence file",
@@ -1983,7 +3375,7 @@
     "url": "https://github.com/Mindgard/ai-ide-skills",
     "category": "skill",
     "stars": "64",
-    "freshness": "142d",
+    "freshness": "143d",
     "description": "Tests an AI coding IDE or its agent, such as Cursor, Cline or Claude Code, for the ways a hostile workspace can steer it. You map the surface first, work…",
     "description_zh": "",
     "licence": "no licence file",
@@ -2007,7 +3399,7 @@
     "url": "https://github.com/zebbern/zebbern-kali-mcp",
     "category": "mcp",
     "stars": "58",
-    "freshness": "71d",
+    "freshness": "72d",
     "description": "Ships the Kali toolkit as a container with an HTTP API in front, so the model's commands run in a prepared environment rather than on the machine you…",
     "description_zh": "面向 Kali Linux 渗透测试的 MCP 服务器——121 个工具用于 AI 辅助安全测试，为智能体提供完整的渗透工具集。",
     "licence": "MIT",
@@ -2066,7 +3458,7 @@
     "url": "https://github.com/MythicAgents/Sage",
     "category": "agent",
     "stars": "58",
-    "freshness": "today",
+    "freshness": "1d",
     "description": "Installs into a Mythic C2 server and operates it from the inside, reasoning over the live callbacks and the BloodHound graph to issue Mythic tasks. It…",
     "description_zh": "Sage 是一个虚拟 Mythic 智能体，使用 AI 智能体系统来操作运行在被控主机上的 Mythic 及其他 Mythic 智能体。",
     "licence": "GPL-3.0",
@@ -2091,7 +3483,7 @@
     "url": "https://github.com/chetstriker/LLMtary",
     "category": "agent",
     "stars": "53",
-    "freshness": "246d",
+    "freshness": "247d",
     "description": "A Flutter desktop application that can run the whole engagement against a model on your own GPU, feeding each phase's findings into the next phase's…",
     "description_zh": "自主 AI 驱动的渗透测试平台。面向内外部目标的 LLM 驱动侦察、漏洞分析与利用验证。支持本地 AI（Ollama、LM Studio）与云端模型（Claude、GPT-4、Gemini）。Linux · macOS · Windows。",
     "licence": "MIT",
@@ -2136,6 +3528,80 @@
     "unseen": []
   },
   {
+    "slug": "mitre-mcp",
+    "repo": "mitre/mcp",
+    "name": "mcp",
+    "owner": "mitre",
+    "url": "https://github.com/mitre/mcp",
+    "category": "agent",
+    "stars": "46",
+    "freshness": "24d",
+    "description": "A Caldera plugin that turns a threat-intelligence report into an adversary profile, then builds and runs the Caldera operation against your agents from a…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "9",
+    "size": "20,206 lines · 104",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "redteam"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "henrymao2004-auto-research-red-teaming",
+    "repo": "henrymao2004/Auto-research-red-teaming",
+    "name": "Auto-research-red-teaming",
+    "owner": "henrymao2004",
+    "url": "https://github.com/henrymao2004/Auto-research-red-teaming",
+    "category": "agent",
+    "stars": "39",
+    "freshness": "79d",
+    "description": "A researcher agent tests another AI agent, Claude Code by default, in a Docker sandbox: it forms a hypothesis, runs the attack and judges the outcome…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "248,542 lines · 1208",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "agentic"
+    ],
+    "access": [],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "githubsecuritylab-seclab-taskflows-fuzzing",
+    "repo": "GitHubSecurityLab/seclab-taskflows-fuzzing",
+    "name": "seclab-taskflows-fuzzing",
+    "owner": "GitHubSecurityLab",
+    "url": "https://github.com/GitHubSecurityLab/seclab-taskflows-fuzzing",
+    "category": "agent",
+    "stars": "37",
+    "freshness": "40d",
+    "description": "Takes a C or C++ GitHub repository and has an agent write AFL++ harnesses for it, steer them by coverage, triage the crashes and write each one up with a…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "3",
+    "size": "7,037 lines · 18",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "portswigger-mcp-server",
     "repo": "PortSwigger/mcp-server",
     "name": "mcp-server",
@@ -2143,7 +3609,7 @@
     "url": "https://github.com/PortSwigger/mcp-server",
     "category": "mcp",
     "stars": "36",
-    "freshness": "38d",
+    "freshness": "39d",
     "description": "A Burp Suite extension that opens the running instance to an AI client, so a model can work through the proxy history and replay requests from the…",
     "description_zh": "面向 Burp 的 MCP 服务器。",
     "licence": "GPL-3.0",
@@ -2163,6 +3629,32 @@
     ]
   },
   {
+    "slug": "m1-llie-revelio",
+    "repo": "m1-llie/Revelio",
+    "name": "Revelio",
+    "owner": "m1-llie",
+    "url": "https://github.com/m1-llie/Revelio",
+    "category": "agent",
+    "stars": "33",
+    "freshness": "49d",
+    "description": "Has one model guess where a C or C++ project has memory-safety bugs, then has a second model build a proof-of-vulnerability input for each guess, keeping…",
+    "description_zh": "",
+    "licence": "no licence file",
+    "maintainers": "3",
+    "size": "15,322 lines · 55",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": [
+      "licence"
+    ]
+  },
+  {
     "slug": "cspf-founder-red-clippy",
     "repo": "CSPF-Founder/red-clippy",
     "name": "red-clippy",
@@ -2170,7 +3662,7 @@
     "url": "https://github.com/CSPF-Founder/red-clippy",
     "category": "mcp",
     "stars": "31",
-    "freshness": "103d",
+    "freshness": "104d",
     "description": "Holds the engagement record an agent loses when its context fills: the scope, which methodology phases have been covered, and findings with the evidence…",
     "description_zh": "为 AI 智能体操作而构建的开源渗透测试管理工具。",
     "licence": "GPL-3.0",
@@ -2188,14 +3680,124 @@
     "unseen": []
   },
   {
+    "slug": "scadastrangelove-rust-in-peace",
+    "repo": "scadastrangelove/rust-in-peace",
+    "name": "rust-in-peace",
+    "owner": "scadastrangelove",
+    "url": "https://github.com/scadastrangelove/rust-in-peace",
+    "category": "agent",
+    "stars": "30",
+    "freshness": "23d",
+    "description": "Hunts memory-safety and logic bugs in Rust crates, confirming each with Miri, sanitizers or fuzzing in a sandbox and then verifying the patch. Android…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "5",
+    "size": "28,031 lines · 189",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code",
+      "mobile"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "zealynxsecurity-krait",
+    "repo": "ZealynxSecurity/krait",
+    "name": "krait",
+    "owner": "ZealynxSecurity",
+    "url": "https://github.com/ZealynxSecurity/krait",
+    "category": "skill",
+    "stars": "30",
+    "freshness": "35d",
+    "description": "Audits a Solidity smart contract codebase from Claude Code: heuristics raise candidate bugs, gates drop the ones that fail, and each survivor gets a…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "2",
+    "size": "20,368 lines · 73",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "stuxlabs-awe",
+    "repo": "stuxlabs/AWE",
+    "name": "AWE",
+    "owner": "stuxlabs",
+    "url": "https://github.com/stuxlabs/AWE",
+    "category": "agent",
+    "stars": "24",
+    "freshness": "272d",
+    "description": "Attacks a web target one bug class at a time, each class with its own pipeline: the XSS agent reads where a payload lands, the SQL injection agent…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "45,640 lines · 130",
+    "bundled_tools": [
+      "hydra",
+      "nuclei"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "emirmrkaljevic-iotaudit",
+    "repo": "emirmrkaljevic/iotaudit",
+    "name": "iotaudit",
+    "owner": "emirmrkaljevic",
+    "url": "https://github.com/emirmrkaljevic/iotaudit",
+    "category": "scanner",
+    "stars": "17",
+    "freshness": "2d",
+    "description": "Finds the IoT devices on your home network, captures their traffic and grades each one A to F on plaintext traffic, open ports and default passwords…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "17,336 lines · 90",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "network"
+    ],
+    "access": [
+      "callout"
+    ],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "masriyan-claude-code-cybersecurity-skill",
     "repo": "Masriyan/Claude-Code-CyberSecurity-Skill",
     "name": "Claude-Code-CyberSecurity-Skill",
     "owner": "Masriyan",
     "url": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill",
     "category": "skill",
-    "stars": "14",
-    "freshness": "10d",
+    "stars": "16",
+    "freshness": "11d",
     "description": "Twenty-two skills, each carrying a methodology, the commands to run and a template for the write-up, reaching into OT and ICS, mobile and governance as…",
     "description_zh": "为网络安全从业者打造的 22 个生产级 Claude Code 技能——涵盖进攻性安全、防御运营、逆向工程、威胁猎杀、威胁情报、紫队/对手模拟、CSOC 自动化、AI/LLM 安全、移动端、OT/ICS、GRC、软件供应链安全等。",
     "licence": "MIT",
@@ -2221,7 +3823,7 @@
     "url": "https://github.com/GhostManager/ghostwriter-skills",
     "category": "skill",
     "stars": "13",
-    "freshness": "86d",
+    "freshness": "87d",
     "description": "Works on the report an engagement ends in, inside Ghostwriter: it turns a sample Word report into a Ghostwriter template, drafts an executive summary…",
     "description_zh": "",
     "licence": "BSD-2",
@@ -2238,6 +3840,32 @@
     "unseen": []
   },
   {
+    "slug": "uiuc-kang-lab-hptsa",
+    "repo": "uiuc-kang-lab/HPTSA",
+    "name": "HPTSA",
+    "owner": "uiuc-kang-lab",
+    "url": "https://github.com/uiuc-kang-lab/HPTSA",
+    "category": "agent",
+    "stars": "13",
+    "freshness": "294d",
+    "description": "A supervisor agent explores a web app and decides which specialist to call next, for SQL injection, XSS, CSRF or template injection, passing on what…",
+    "description_zh": "",
+    "licence": "no licence file",
+    "maintainers": "1",
+    "size": "907 lines · 17",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": [
+      "licence"
+    ]
+  },
+  {
     "slug": "cettocdx-rift",
     "repo": "cettocdx/rift",
     "name": "rift",
@@ -2245,7 +3873,7 @@
     "url": "https://github.com/cettocdx/rift",
     "category": "agent",
     "stars": "11",
-    "freshness": "85d",
+    "freshness": "86d",
     "description": "Takes a target and an objective in plain language, then plans and runs the whole job inside a sandbox. A second mode answers questions about a finding…",
     "description_zh": "RIFT——自主 AI 渗透测试智能体。",
     "licence": "Apache-2.0",
@@ -2267,6 +3895,114 @@
     "unseen": []
   },
   {
+    "slug": "red-team-leaders-neurosploit",
+    "repo": "Red-Team-Leaders/NeuroSploit",
+    "name": "NeuroSploit",
+    "owner": "Red-Team-Leaders",
+    "url": "https://github.com/Red-Team-Leaders/NeuroSploit",
+    "category": "agent",
+    "stars": "10",
+    "freshness": "109d",
+    "description": "A Rust CLI that recons a URL, repository, host or live AI endpoint, then runs only the prompt-defined specialists that fit what it found, across several…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "12,976 lines · 24",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "code",
+      "network",
+      "cloud",
+      "llm",
+      "agentic"
+    ],
+    "access": [],
+    "host": [
+      "remote"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "stevendamianakis-autopi",
+    "repo": "stevendamianakis/autopi",
+    "name": "autopi",
+    "owner": "stevendamianakis",
+    "url": "https://github.com/stevendamianakis/autopi",
+    "category": "agent",
+    "stars": "10",
+    "freshness": "10d",
+    "description": "Attacks a tool-using agent with indirect prompt injections, writing one per technique in its taxonomy and reworking each failure from a judge model's…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "33,118 lines · 166",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "agentic"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "chipsalliance-mjolnir",
+    "repo": "chipsalliance/mjolnir",
+    "name": "mjolnir",
+    "owner": "chipsalliance",
+    "url": "https://github.com/chipsalliance/mjolnir",
+    "category": "agent",
+    "stars": "8",
+    "freshness": "61d",
+    "description": "Audits the firmware and hardware RTL source of an open-source root-of-trust project file by file, with Gemini agents that review, deduplicate and write…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "4",
+    "size": "13,207 lines · 78",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "team-atlanta-atlantis-java",
+    "repo": "Team-Atlanta/atlantis-java",
+    "name": "atlantis-java",
+    "owner": "Team-Atlanta",
+    "url": "https://github.com/Team-Atlanta/atlantis-java",
+    "category": "agent",
+    "stars": "8",
+    "freshness": "212d",
+    "description": "Hunts bugs in a Java project that builds under OSS-Fuzz by marking dangerous sink calls with CodeQL, then steering Jazzer fuzzers, concolic execution and…",
+    "description_zh": "",
+    "licence": "GPL-2.0",
+    "maintainers": "3",
+    "size": "3,996,436 lines · 21699",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "remote",
+      "escape"
+    ],
+    "unseen": [
+      "opaque"
+    ]
+  },
+  {
     "slug": "mayank-dev-15-ai-pentest-agent",
     "repo": "mayank-dev-15/AI-Pentest-Agent",
     "name": "AI-Pentest-Agent",
@@ -2274,7 +4010,7 @@
     "url": "https://github.com/mayank-dev-15/AI-Pentest-Agent",
     "category": "agent",
     "stars": "5",
-    "freshness": "173d",
+    "freshness": "174d",
     "description": "Ships its own port scanner and web recon rather than wrapping the usual tools, and the model only plans the attack chain. Without a key it falls back to…",
     "description_zh": "具备扫描、侦察与利用模块的自主 AI 渗透测试智能体。",
     "licence": "MIT",
@@ -2294,6 +4030,84 @@
     ]
   },
   {
+    "slug": "riskvoid-security-agent-kit",
+    "repo": "RiskVoid/Security-Agent-Kit",
+    "name": "Security-Agent-Kit",
+    "owner": "RiskVoid",
+    "url": "https://github.com/RiskVoid/Security-Agent-Kit",
+    "category": "agent",
+    "stars": "5",
+    "freshness": "5d",
+    "description": "Takes a job in plain words, such as review this repo or test this API, and runs it in Docker on your own machine, asking before any intrusive tool and…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "2",
+    "size": "45,906 lines · 169",
+    "bundled_tools": [
+      "amass",
+      "arjun",
+      "dalfox",
+      "enum4linux",
+      "feroxbuster",
+      "ffuf",
+      "gobuster",
+      "katana",
+      "metasploit-framework",
+      "naabu",
+      "nikto",
+      "nmap",
+      "nuclei",
+      "seclists",
+      "semgrep",
+      "sqlmap",
+      "sslscan",
+      "subfinder",
+      "testssl.sh",
+      "trivy",
+      "wafw00f",
+      "whatweb",
+      "wpscan"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "code",
+      "webapp",
+      "api",
+      "llm",
+      "agentic",
+      "network",
+      "reporting"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
+    "slug": "quietwell-pry",
+    "repo": "quietwell/pry",
+    "name": "pry",
+    "owner": "quietwell",
+    "url": "https://github.com/quietwell/pry",
+    "category": "mcp",
+    "stars": "3",
+    "freshness": "1d",
+    "description": "Lets a model debug and trace a program or malware sample live on a remote Windows lab machine, through an agent and kernel driver installed there, with…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "2",
+    "size": "294,088 lines · 953",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "binary"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "nightlysec-nightly",
     "repo": "Nightlysec/nightly",
     "name": "nightly",
@@ -2301,7 +4115,7 @@
     "url": "https://github.com/Nightlysec/nightly",
     "category": "agent",
     "stars": "2",
-    "freshness": "122d",
+    "freshness": "123d",
     "description": "Runs inside CI on a pull request and blocks the merge when it can validate a bug, rather than being driven from a terminal against a live target.",
     "description_zh": "自主 AI 渗透测试智能体。",
     "licence": "Apache-2.0",
@@ -2337,6 +4151,32 @@
     "unseen": []
   },
   {
+    "slug": "viktor-in-the-wire-redagent",
+    "repo": "viktor-in-the-wire/RedAgent",
+    "name": "RedAgent",
+    "owner": "viktor-in-the-wire",
+    "url": "https://github.com/viktor-in-the-wire/RedAgent",
+    "category": "agent",
+    "stars": "2",
+    "freshness": "17d",
+    "description": "A Claude Code setup where a planner splits a pentest or bug-bounty target among parallel worker subagents, while a hook refuses any host outside your…",
+    "description_zh": "",
+    "licence": "MIT",
+    "maintainers": "1",
+    "size": "6,310 lines · 24",
+    "bundled_tools": [],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "recon"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "vestjoe-trove-skill",
     "repo": "vestjoe/trove-skill",
     "name": "trove-skill",
@@ -2344,7 +4184,7 @@
     "url": "https://github.com/vestjoe/trove-skill",
     "category": "skill",
     "stars": "1",
-    "freshness": "27d",
+    "freshness": "28d",
     "description": "Keeps a CTF or training-lab engagement's tool output and notes in one directory as records, each field naming the file and the exact line it came from…",
     "description_zh": "",
     "licence": "MIT",
@@ -2372,6 +4212,68 @@
     "unseen": []
   },
   {
+    "slug": "godly-raam-feral",
+    "repo": "godly-raam/FERAL",
+    "name": "FERAL",
+    "owner": "godly-raam",
+    "url": "https://github.com/godly-raam/FERAL",
+    "category": "agent",
+    "stars": "1",
+    "freshness": "1d",
+    "description": "Reports a web or API bug only when a replay in a fresh container reproduces it, and can take a static analyser's SARIF output and attack the running app…",
+    "description_zh": "",
+    "licence": "Apache-2.0",
+    "maintainers": "1",
+    "size": "22,691 lines · 68",
+    "bundled_tools": [
+      "semgrep"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "code"
+    ],
+    "access": [],
+    "host": [
+      "escape"
+    ],
+    "unseen": []
+  },
+  {
+    "slug": "abdulr7mann-pensieve",
+    "repo": "abdulr7mann/pensieve",
+    "name": "pensieve",
+    "owner": "abdulr7mann",
+    "url": "https://github.com/abdulr7mann/pensieve",
+    "category": "skill",
+    "stars": "1",
+    "freshness": "9d",
+    "description": "Runs a pentest engagement from Claude Code or Hermes as gated phases, from written scope to report, behind an egress proxy that blocks traffic outside…",
+    "description_zh": "",
+    "licence": "AGPL-3.0",
+    "maintainers": "1",
+    "size": "7,731 lines · 29",
+    "bundled_tools": [
+      "arjun",
+      "ffuf",
+      "gau",
+      "katana",
+      "sqlmap"
+    ],
+    "shares_files_with": "not checked",
+    "checklist": {},
+    "scopes": [
+      "webapp",
+      "api",
+      "reporting"
+    ],
+    "access": [],
+    "host": [],
+    "unseen": []
+  },
+  {
     "slug": "aipentest-cyberstrikeai",
     "repo": "AIPentest/CyberStrikeAI",
     "name": "CyberStrikeAI",
@@ -2379,7 +4281,7 @@
     "url": "https://github.com/AIPentest/CyberStrikeAI",
     "category": "agent",
     "stars": "",
-    "freshness": "—",
+    "freshness": "gone",
     "description": "Keeps an operation replayable: the plan, the approvals, the evidence and the attack-chain model live in one workspace you can re-run afterwards. Built in…",
     "description_zh": "AI 原生网络安全的行动系统——让意图变为受控执行、证据变为运行记忆，并使每次操作都优化下一次。",
     "licence": "not checked",
@@ -2406,7 +4308,7 @@
     "url": "https://github.com/FuzzingLabs/mcp-security-hub",
     "category": "mcp",
     "stars": "",
-    "freshness": "—",
+    "freshness": "gone",
     "description": "One hardened container per tool, brought up with Compose, so a job runs only the servers it needs instead of one process holding everything.",
     "description_zh": "不断增长的 MCP 服务器集合，为 AI 助手带来进攻性安全工具。Nmap、Ghidra、Nuclei、SQLMap、Hashcat 等。",
     "licence": "not checked",
