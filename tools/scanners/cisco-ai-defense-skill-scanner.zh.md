@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 2.8k |
-| **最近更新** | 8d |
+| **最近更新** | 9d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 52 |
 | **规模** | 222,886 lines · 513 |
 | **源码** | <https://github.com/cisco-ai-defense/skill-scanner> |
 | **作用范围/特征** | `agentic`（智能体及其循环） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

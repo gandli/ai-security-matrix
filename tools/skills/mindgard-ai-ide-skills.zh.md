@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 64 |
-| **最近更新** | 144d |
-| **许可证** | no licence file |
+| **最近更新** | 145d |
+| **许可证** | We couldn’t identify the licence. Check the licence file before reuse. |
 | **维护者** | 1 |
 | **规模** | 0 lines · 0 |
 | **源码** | <https://github.com/Mindgard/ai-ide-skills> |
 | **作用范围/特征** | `agentic`（智能体及其循环） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

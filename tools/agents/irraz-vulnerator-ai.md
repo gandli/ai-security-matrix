@@ -5,21 +5,17 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 387 |
-| **Last updated** | 1d |
+| **Stars** | 386 |
+| **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 8 |
 | **Size** | 32,613 lines · 127 |
 | **Source** | <https://github.com/irraz/vulnerator-ai> |
-| **Scopes & traits** | `webapp` `network` `cloud` `recon` _escape_ |
+| **Scopes & traits** | `webapp` `network` `cloud` `recon` _host access_ |
 
 ## Bundled tools
 
 `ffuf`, `gobuster`, `impacket-scripts`, `nmap`, `nuclei`, `sqlmap`, `whatweb`, `wpscan`
-
-## Shares files with
-
-not checked
 
 ---
 

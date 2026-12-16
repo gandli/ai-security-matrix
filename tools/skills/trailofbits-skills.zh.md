@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **类别** | `skill` |
-| **Stars** | 8.8k |
-| **最近更新** | 5d |
-| **许可证** | CC-BY-SA-4.0 |
+| **Stars** | 9.0k |
+| **最近更新** | 1d |
+| **许可证** | GitHub lists CC-BY-SA-4.0. |
 | **维护者** | 66 |
 | **规模** | 111,296 lines · 334 |
 | **源码** | <https://github.com/trailofbits/skills> |

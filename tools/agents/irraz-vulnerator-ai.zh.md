@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **类别** | `agent` |
-| **Stars** | 387 |
-| **最近更新** | 1d |
+| **Stars** | 386 |
+| **最近更新** | today |
 | **许可证** | MIT |
 | **维护者** | 8 |
 | **规模** | 32,613 lines · 127 |
@@ -16,10 +16,6 @@
 ## 内置工具
 
 `ffuf`, `gobuster`, `impacket-scripts`, `nmap`, `nuclei`, `sqlmap`, `whatweb`, `wpscan`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

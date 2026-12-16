@@ -6,20 +6,16 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 1.9k |
-| **最近更新** | 2d |
+| **最近更新** | today |
 | **许可证** | Apache-2.0 |
 | **维护者** | 32 |
 | **规模** | 872,298 lines · 4444 |
 | **源码** | <https://github.com/0sec-labs/0security> |
-| **作用范围/特征** | `code`（源代码） / `llm`（大模型本身） / `agentic`（智能体及其循环） / `modfile`（序列化模型文件） / *callout* |
+| **作用范围/特征** | `code`（源代码） / `llm`（大模型本身） / `agentic`（智能体及其循环） / `modfile`（序列化模型文件） |
 
 ## 内置工具
 
 `binwalk`, `dirb`, `ffuf`, `gobuster`, `hydra`, `john`, `nikto`, `nmap`, `proxychains4`, `radare2`, `seclists`, `sqlmap`, `wafw00f`, `whatweb`, `wpscan`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

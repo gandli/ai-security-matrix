@@ -11,11 +11,7 @@
 | **Maintainers** | 1 |
 | **Size** | 35,738 lines · 214 |
 | **Source** | <https://github.com/theori-io/aixcc-afc-archive> |
-| **Scopes & traits** | `code` _remote_ _escape_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` _installation_ _host access_ |
 
 ---
 

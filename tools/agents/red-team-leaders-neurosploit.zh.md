@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 10 |
-| **最近更新** | 110d |
+| **最近更新** | 111d |
 | **许可证** | MIT |
 | **维护者** | 1 |
 | **规模** | 12,976 lines · 24 |
 | **源码** | <https://github.com/Red-Team-Leaders/NeuroSploit> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `code`（源代码） / `network`（主机/端口/流量） / `cloud`（云账号） / `llm`（大模型本身） / `agentic`（智能体及其循环） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

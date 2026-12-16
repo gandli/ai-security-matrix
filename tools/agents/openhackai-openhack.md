@@ -11,11 +11,7 @@
 | **Maintainers** | 4 |
 | **Size** | 11,578 lines · 100 |
 | **Source** | <https://github.com/openhackai/OpenHack> |
-| **Scopes & traits** | `code` _remote_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` _installation_ |
 
 ---
 

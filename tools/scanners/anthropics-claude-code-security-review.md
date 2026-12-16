@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 7.4k |
-| **Last updated** | 307d |
+| **Last updated** | 308d |
 | **Licence** | MIT |
 | **Maintainers** | 3 |
 | **Size** | 7,427 lines · 27 |
 | **Source** | <https://github.com/anthropics/claude-code-security-review> |
 | **Scopes & traits** | `code` |
-
-## Shares files with
-
-not checked
 
 ---
 

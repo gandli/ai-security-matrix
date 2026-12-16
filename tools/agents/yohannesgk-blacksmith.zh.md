@@ -6,7 +6,7 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 270 |
-| **最近更新** | 53d |
+| **最近更新** | 54d |
 | **许可证** | AGPL-3.0 |
 | **维护者** | 1 |
 | **规模** | 7,869 lines · 75 |
@@ -16,10 +16,6 @@
 ## 内置工具
 
 `dnsrecon`, `gobuster`, `hydra`, `john`, `masscan`, `medusa`, `nmap`, `nuclei`, `smbclient`, `sslscan`, `subfinder`, `wpscan`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

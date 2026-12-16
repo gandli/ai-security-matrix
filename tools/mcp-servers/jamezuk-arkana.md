@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 270 |
-| **Last updated** | 3d |
+| **Last updated** | 4d |
 | **Licence** | MIT |
 | **Maintainers** | 5 |
 | **Size** | 138,965 lines · 250 |
 | **Source** | <https://github.com/JameZUK/Arkana> |
-| **Scopes & traits** | `binary` ~opaque~ |
+| **Scopes & traits** | `binary` ~opaque files~ |
 
 ## Bundled tools
 
 `binwalk`
-
-## Shares files with
-
-not checked
 
 ---
 

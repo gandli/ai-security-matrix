@@ -11,7 +11,7 @@
 | **Maintainers** | 2 |
 | **Size** | 619,274 lines · 3506 |
 | **Source** | <https://github.com/shellphish/artiphishell> |
-| **Scopes & traits** | `code` _remote_ _escape_ ~opaque~ |
+| **Scopes & traits** | `code` _installation_ _host access_ ~opaque files~ |
 
 ## Bundled tools
 
@@ -19,7 +19,7 @@
 
 ## Shares files with
 
-not checked
+Team-Atlanta/atlantis-java
 
 ---
 

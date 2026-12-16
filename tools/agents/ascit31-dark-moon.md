@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.5k |
-| **Last updated** | 7d |
+| **Last updated** | today |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 20 |
 | **Size** | 87,033 lines · 313 |
 | **Source** | <https://github.com/ASCIT31/Dark-Moon> |
-| **Scopes & traits** | `webapp` `api` `network` `cloud` `ad` `container` `llm` `recon` _remote_ _escape_ |
+| **Scopes & traits** | `webapp` `api` `network` `cloud` `ad` `container` `llm` `recon` _installation_ _host access_ |
 
 ## Bundled tools
 
 `httpx`, `katana`, `naabu`, `nuclei`, `subfinder`, `tshark`, `waybackurls`
-
-## Shares files with
-
-not checked
 
 ---
 

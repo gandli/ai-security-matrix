@@ -13,10 +13,6 @@
 | **源码** | <https://github.com/cyberkaida/reverse-engineering-assistant> |
 | **作用范围/特征** | `binary`（二进制/固件） |
 
-## 与以下项目共享文件
-
-not checked
-
 ---
 
 _提取自 [aisecuritymatrix.com](https://aisecuritymatrix.com) · [原始页面](https://aisecuritymatrix.com/tools/cyberkaida-reverse-engineering-assistant.html)_

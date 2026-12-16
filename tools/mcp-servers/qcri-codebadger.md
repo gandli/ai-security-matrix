@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 194 |
-| **Last updated** | 2d |
+| **Stars** | 195 |
+| **Last updated** | 3d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 3 |
 | **Size** | 45,986 lines · 192 |
 | **Source** | <https://github.com/qcri/codebadger> |
-| **Scopes & traits** | `code` _remote_ _escape_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` _installation_ |
 
 ---
 

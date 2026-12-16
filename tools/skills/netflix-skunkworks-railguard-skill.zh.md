@@ -6,8 +6,8 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 81 |
-| **最近更新** | 285d |
-| **许可证** | no licence file |
+| **最近更新** | 286d |
+| **许可证** | Matrix checked 2026-12-16 UTC |
 | **维护者** | 1 |
 | **规模** | 8,932 lines · 30 |
 | **源码** | <https://github.com/Netflix-Skunkworks/railguard-skill> |
@@ -16,10 +16,6 @@
 ## 内置工具
 
 `semgrep`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

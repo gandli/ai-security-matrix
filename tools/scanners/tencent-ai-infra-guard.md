@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 8.0k |
-| **Last updated** | 4d |
+| **Last updated** | 5d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 100 |
 | **Size** | 194,690 lines · 1236 |
 | **Source** | <https://github.com/Tencent/AI-Infra-Guard> |
-| **Scopes & traits** | `llm` `agentic` *callout* _remote_ |
+| **Scopes & traits** | `llm` `agentic` *telemetry* _installation_ |
 
 ## Bundled tools
 

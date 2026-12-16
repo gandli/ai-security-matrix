@@ -9,9 +9,9 @@
 | **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 100 |
-| **Size** | 1,009,978 lines · 3242 |
+| **Size** | 1,012,982 lines · 3252 |
 | **Source** | <https://github.com/microsoft/PyRIT> |
-| **Scopes & traits** | `llm` *callout* _remote_ _escape_ |
+| **Scopes & traits** | `llm` _installation_ _host access_ |
 
 ---
 

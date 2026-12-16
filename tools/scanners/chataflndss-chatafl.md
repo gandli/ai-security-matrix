@@ -13,10 +13,6 @@
 | **Source** | <https://github.com/ChatAFLndss/ChatAFL> |
 | **Scopes & traits** | `network` |
 
-## Shares files with
-
-not checked
-
 ---
 
 _Extracted from [aisecuritymatrix.com](https://aisecuritymatrix.com) · [original page](https://aisecuritymatrix.com/tools/chataflndss-chatafl.html)_

@@ -5,21 +5,17 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 42k |
+| **Stars** | 44k |
 | **Last updated** | today |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 100 |
-| **Size** | 416,629 lines · 1628 |
+| **Size** | 452,655 lines · 1727 |
 | **Source** | <https://github.com/BaaRai/ARTEX> |
-| **Scopes & traits** | `webapp` `api` `network` `recon` *callout* _remote_ _escape_ |
+| **Scopes & traits** | `webapp` `api` `network` `recon` _installation_ _host access_ |
 
 ## Bundled tools
 
 `hashcat`, `hydra`, `john`, `nmap`, `wafw00f`
-
-## Shares files with
-
-not checked
 
 ---
 

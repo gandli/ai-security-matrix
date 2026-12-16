@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 10 |
-| **Last updated** | 11d |
+| **Last updated** | 12d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 33,118 lines · 166 |
 | **Source** | <https://github.com/stevendamianakis/autopi> |
 | **Scopes & traits** | `agentic` |
-
-## Shares files with
-
-not checked
 
 ---
 

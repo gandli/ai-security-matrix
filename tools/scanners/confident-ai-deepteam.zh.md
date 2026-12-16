@@ -6,12 +6,12 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 3.2k |
-| **最近更新** | 5d |
+| **最近更新** | 6d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 38 |
 | **规模** | 102,683 lines · 913 |
 | **源码** | <https://github.com/confident-ai/deepteam> |
-| **作用范围/特征** | `llm`（大模型本身） / `agentic`（智能体及其循环） / *callout* |
+| **作用范围/特征** | `llm`（大模型本身） / `agentic`（智能体及其循环） / *telemetry* |
 
 ---
 

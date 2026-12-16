@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 8.7k |
-| **Last updated** | 7d |
+| **Last updated** | 8d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 17 |
 | **Size** | 56,965 lines · 413 |
 | **Source** | <https://github.com/vercel-labs/deepsec> |
-| **Scopes & traits** | `code` _remote_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` |
 
 ---
 

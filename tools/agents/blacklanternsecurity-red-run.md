@@ -17,10 +17,6 @@
 
 `httpx`, `john`, `nmap`, `nuclei`, `seclists`, `tcpdump`
 
-## Shares files with
-
-not checked
-
 ---
 
 _Extracted from [aisecuritymatrix.com](https://aisecuritymatrix.com) · [original page](https://aisecuritymatrix.com/tools/blacklanternsecurity-red-run.html)_

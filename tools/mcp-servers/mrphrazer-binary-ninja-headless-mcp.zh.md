@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `mcp` |
 | **Stars** | 265 |
-| **最近更新** | 87d |
+| **最近更新** | 88d |
 | **许可证** | LGPL |
 | **维护者** | 4 |
 | **规模** | 27,477 lines · 55 |
 | **源码** | <https://github.com/mrphrazer/binary-ninja-headless-mcp> |
 | **作用范围/特征** | `binary`（二进制/固件） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

@@ -6,7 +6,7 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 5 |
-| **最近更新** | 6d |
+| **最近更新** | 7d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 2 |
 | **规模** | 45,906 lines · 169 |
@@ -16,10 +16,6 @@
 ## 内置工具
 
 `amass`, `arjun`, `dalfox`, `enum4linux`, `feroxbuster`, `ffuf`, `gobuster`, `katana`, `metasploit-framework`, `naabu`, `nikto`, `nmap`, `nuclei`, `seclists`, `semgrep`, `sqlmap`, `sslscan`, `subfinder`, `testssl.sh`, `trivy`, `wafw00f`, `whatweb`, `wpscan`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

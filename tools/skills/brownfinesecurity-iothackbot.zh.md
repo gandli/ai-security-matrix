@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 904 |
-| **最近更新** | 26d |
+| **最近更新** | 27d |
 | **许可证** | MIT |
 | **维护者** | 1 |
 | **规模** | 6,235 lines · 18 |
 | **源码** | <https://github.com/BrownFineSecurity/iothackbot> |
 | **作用范围/特征** | `binary`（二进制/固件） / `network`（主机/端口/流量） / `mobile`（iOS/Android 应用） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

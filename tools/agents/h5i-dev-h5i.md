@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.1k |
-| **Last updated** | 4d |
+| **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 23 |
+| **Maintainers** | 24 |
 | **Size** | 59,788 lines · 241 |
 | **Source** | <https://github.com/h5i-dev/h5i> |
-| **Scopes & traits** | `webapp` `api` `recon` _remote_ |
+| **Scopes & traits** | `webapp` `api` `recon` _installation_ |
 
 ---
 

@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 33 |
-| **最近更新** | 50d |
-| **许可证** | no licence file |
+| **最近更新** | 51d |
+| **许可证** | Matrix checked 2026-12-16 UTC |
 | **维护者** | 3 |
 | **规模** | 15,322 lines · 55 |
 | **源码** | <https://github.com/m1-llie/Revelio> |
 | **作用范围/特征** | `code`（源代码） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

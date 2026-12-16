@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 349 |
-| **Last updated** | 214d |
-| **Licence** | no licence file |
+| **Last updated** | 215d |
+| **Licence** | installation |
 | **Maintainers** | 6 |
 | **Size** | 25,277 lines · 83 |
 | **Source** | <https://github.com/FuzzAnything/PromptFuzz> |
-| **Scopes & traits** | `code` _remote_ ~licence~ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` _installation_ ~licence~ |
 
 ---
 

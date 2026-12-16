@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 102 |
-| **Last updated** | 103d |
+| **Stars** | 100 |
+| **Last updated** | 104d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 508,156 lines · 123 |
 | **Source** | <https://github.com/vul337/FirmAgent> |
-| **Scopes & traits** | `binary` `webapp` ~opaque~ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `binary` `webapp` ~opaque files~ |
 
 ---
 

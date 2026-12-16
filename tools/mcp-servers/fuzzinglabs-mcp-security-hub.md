@@ -7,19 +7,11 @@
 | **Category** | `mcp` |
 | **Stars** | — |
 | **Last updated** | gone |
-| **Licence** | not checked |
-| **Maintainers** | not checked |
-| **Size** | not checked Bundled tools not checked |
+| **Licence** | 1.7y |
+| **Maintainers** | — |
+| **Size** | — |
 | **Source** | <https://github.com/FuzzingLabs/mcp-security-hub> |
 | **Scopes & traits** | `network` `webapp` `binary` `recon` |
-
-## Bundled tools
-
-`not checked`
-
-## Shares files with
-
-not checked
 
 ---
 

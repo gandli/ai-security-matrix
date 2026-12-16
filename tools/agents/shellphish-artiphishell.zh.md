@@ -19,7 +19,7 @@
 
 ## 与以下项目共享文件
 
-not checked
+Team-Atlanta/atlantis-java
 
 ---
 

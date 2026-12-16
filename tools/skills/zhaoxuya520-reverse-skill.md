@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 46k |
-| **Last updated** | 31d |
+| **Last updated** | 32d |
 | **Licence** | MIT |
 | **Maintainers** | 31 |
 | **Size** | 18,859 lines · 82 |
 | **Source** | <https://github.com/zhaoxuya520/reverse-skill> |
-| **Scopes & traits** | `ad` `binary` `mobile` `webapp` ~opaque~ |
+| **Scopes & traits** | `ad` `binary` `mobile` `webapp` ~opaque files~ |
 
 ## Bundled tools
 
 `binwalk`, `ffuf`, `gobuster`, `hashcat`, `hydra`, `nmap`, `nuclei`, `radare2`, `seclists`, `sqlmap`
-
-## Shares files with
-
-not checked
 
 ---
 

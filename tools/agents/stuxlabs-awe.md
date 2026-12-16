@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 24 |
-| **Last updated** | 273d |
+| **Last updated** | 274d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 45,640 lines · 130 |
 | **Source** | <https://github.com/stuxlabs/AWE> |
-| **Scopes & traits** | `webapp` _escape_ |
+| **Scopes & traits** | `webapp` _host access_ |
 
 ## Bundled tools
 
 `hydra`, `nuclei`
-
-## Shares files with
-
-not checked
 
 ---
 

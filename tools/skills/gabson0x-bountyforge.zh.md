@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **类别** | `skill` |
-| **Stars** | 472 |
-| **最近更新** | 90d |
-| **许可证** | no licence file |
+| **Stars** | 471 |
+| **最近更新** | 91d |
+| **许可证** | Matrix checked 2026-12-16 UTC |
 | **维护者** | 1 |
 | **规模** | 26,670 lines · 49 |
 | **源码** | <https://github.com/Gabson0x/bountyforge> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `code`（源代码） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

@@ -6,16 +6,16 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 30 |
-| **最近更新** | 24d |
+| **最近更新** | 25d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 5 |
 | **规模** | 28,031 lines · 189 |
 | **源码** | <https://github.com/scadastrangelove/rust-in-peace> |
-| **作用范围/特征** | `code`（源代码） / `mobile`（iOS/Android 应用） / *callout* |
+| **作用范围/特征** | `code`（源代码） / `mobile`（iOS/Android 应用） |
 
 ## 与以下项目共享文件
 
-not checked
+anthropics/defending-code-reference-harness
 
 ---
 

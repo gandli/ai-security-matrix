@@ -6,12 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.4k |
-| **Last updated** | 52d |
+| **Last updated** | 53d |
 | **Licence** | MIT |
 | **Maintainers** | 16 |
 | **Size** | 18,449 lines · 132 |
 | **Source** | <https://github.com/ipa-lab/hackingBuddyGPT> |
 | **Scopes & traits** | `network` |
+
+## Shares files with
+
+andreashappe/cochise
 
 ---
 

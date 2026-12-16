@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **类别** | `agent` |
-| **Stars** | 299 |
-| **最近更新** | 39d |
+| **Stars** | 300 |
+| **最近更新** | 40d |
 | **许可证** | MIT |
 | **维护者** | 13 |
 | **规模** | 17,560 lines · 94 |
 | **源码** | <https://github.com/GitHubSecurityLab/seclab-taskflow-agent> |
 | **作用范围/特征** | `code`（源代码） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

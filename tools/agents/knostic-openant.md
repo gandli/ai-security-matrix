@@ -13,10 +13,6 @@
 | **Source** | <https://github.com/knostic/OpenAnt> |
 | **Scopes & traits** | `code` |
 
-## Shares files with
-
-not checked
-
 ---
 
 _Extracted from [aisecuritymatrix.com](https://aisecuritymatrix.com) · [original page](https://aisecuritymatrix.com/tools/knostic-openant.html)_

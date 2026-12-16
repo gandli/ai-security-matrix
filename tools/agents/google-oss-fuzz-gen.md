@@ -11,11 +11,7 @@
 | **Maintainers** | 32 |
 | **Size** | 42,496 lines · 147 |
 | **Source** | <https://github.com/google/oss-fuzz-gen> |
-| **Scopes & traits** | `code` *callout* ~opaque~ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` ~opaque files~ |
 
 ---
 

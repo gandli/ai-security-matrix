@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 28k |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 100 |
-| **Size** | 741,557 lines · 3131 |
+| **Size** | 741,559 lines · 3131 |
 | **Source** | <https://github.com/promptfoo/promptfoo> |
-| **Scopes & traits** | `llm` `agentic` *callout* _remote_ ~opaque~ |
+| **Scopes & traits** | `llm` `agentic` *telemetry* ~opaque files~ |
 
 ---
 

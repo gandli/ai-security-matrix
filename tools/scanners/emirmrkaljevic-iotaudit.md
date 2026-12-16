@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 17 |
-| **Last updated** | 3d |
+| **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
-| **Size** | 17,336 lines · 90 |
+| **Size** | 18,516 lines · 98 |
 | **Source** | <https://github.com/emirmrkaljevic/iotaudit> |
-| **Scopes & traits** | `network` *callout* |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `network` |
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 53 |
-| **Last updated** | 248d |
+| **Last updated** | 249d |
 | **Licence** | MIT |
 | **Maintainers** | 2 |
 | **Size** | 944 lines · 17 |
 | **Source** | <https://github.com/chetstriker/LLMtary> |
-| **Scopes & traits** | `recon` `webapp` _remote_ |
+| **Scopes & traits** | `recon` `webapp` _installation_ |
 
 ---
 

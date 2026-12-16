@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 2 |
-| **最近更新** | 18d |
+| **最近更新** | 19d |
 | **许可证** | MIT |
 | **维护者** | 1 |
 | **规模** | 6,310 lines · 24 |
 | **源码** | <https://github.com/viktor-in-the-wire/RedAgent> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `recon`（信息收集） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

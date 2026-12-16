@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 13 |
-| **Last updated** | 295d |
-| **Licence** | no licence file |
+| **Last updated** | 296d |
+| **Licence** | Matrix checked 2026-12-16 UTC |
 | **Maintainers** | 1 |
 | **Size** | 907 lines · 17 |
 | **Source** | <https://github.com/uiuc-kang-lab/HPTSA> |
 | **Scopes & traits** | `webapp` ~licence~ |
-
-## Shares files with
-
-not checked
 
 ---
 

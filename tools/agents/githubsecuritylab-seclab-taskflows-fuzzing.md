@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 37 |
-| **Last updated** | 41d |
+| **Last updated** | 42d |
 | **Licence** | MIT |
 | **Maintainers** | 3 |
 | **Size** | 7,037 lines · 18 |
 | **Source** | <https://github.com/GitHubSecurityLab/seclab-taskflows-fuzzing> |
 | **Scopes & traits** | `code` |
-
-## Shares files with
-
-not checked
 
 ---
 

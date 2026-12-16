@@ -13,10 +13,6 @@
 | **源码** | <https://github.com/ChatAFLndss/ChatAFL> |
 | **作用范围/特征** | `network`（主机/端口/流量） |
 
-## 与以下项目共享文件
-
-not checked
-
 ---
 
 _提取自 [aisecuritymatrix.com](https://aisecuritymatrix.com) · [原始页面](https://aisecuritymatrix.com/tools/chataflndss-chatafl.html)_

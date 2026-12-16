@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 38k |
-| **Last updated** | 5d |
+| **Last updated** | 6d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 17 |
 | **Size** | 247,070 lines · 1105 |
 | **Source** | <https://github.com/mukul975/Anthropic-Cybersecurity-Skills> |
-| **Scopes & traits** | `webapp` `api` `ad` `cloud` `redteam` `network` `mobile` `llm` *callout* ~opaque~ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `webapp` `api` `ad` `cloud` `redteam` `network` `mobile` `llm` ~opaque files~ |
 
 ---
 

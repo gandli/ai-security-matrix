@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 13 |
-| **最近更新** | 295d |
-| **许可证** | no licence file |
+| **最近更新** | 296d |
+| **许可证** | Matrix checked 2026-12-16 UTC |
 | **维护者** | 1 |
 | **规模** | 907 lines · 17 |
 | **源码** | <https://github.com/uiuc-kang-lab/HPTSA> |
 | **作用范围/特征** | `webapp`（浏览器应用） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

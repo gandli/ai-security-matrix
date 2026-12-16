@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.9k |
-| **Last updated** | 2d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 32 |
 | **Size** | 872,298 lines · 4444 |
 | **Source** | <https://github.com/0sec-labs/0security> |
-| **Scopes & traits** | `code` `llm` `agentic` `modfile` *callout* _remote_ |
+| **Scopes & traits** | `code` `llm` `agentic` `modfile` _installation_ |
 
 ## Bundled tools
 
 `binwalk`, `dirb`, `ffuf`, `gobuster`, `hydra`, `john`, `nikto`, `nmap`, `proxychains4`, `radare2`, `seclists`, `sqlmap`, `wafw00f`, `whatweb`, `wpscan`
-
-## Shares files with
-
-not checked
 
 ---
 

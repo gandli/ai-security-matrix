@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 597 |
-| **Last updated** | 234d |
+| **Last updated** | 235d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 28,558 lines · 98 |
 | **Source** | <https://github.com/yhy0/CHYing-agent> |
-| **Scopes & traits** | `webapp` `network` `binary` _escape_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `webapp` `network` `binary` _host access_ |
 
 ---
 

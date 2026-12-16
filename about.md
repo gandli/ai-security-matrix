@@ -4,7 +4,7 @@
 
 The AI Security Matrix helps you find AI-enabled security testing tools for your engagements.
 
-Searching for them leads down a rabbit hole. GitHub stars, blog reviews, Reddit threads, and it's still hard to tell what's what. The matrix categorizes each tool by purpose and testing scope. It also flags the risk of what running the tool does to your machine so you can determine if you can trust the tool in your scenario.
+Searching for them leads down a rabbit hole. GitHub stars, blog reviews, Reddit threads, and it's still hard to tell what's what. The matrix categorizes each tool by purpose and testing scope. Its flags point you to files and advisories worth checking before you run a tool.
 
 ## What is an AI Security Tool?
 
@@ -16,7 +16,7 @@ Their scope runs in two directions. Some point at traditional targets like web a
 
 Anyone running security assessments. Pentesters, red teamers, bug bounty hunters, and the defenders who need to know what those tools do.
 
-The scope labels tell you which tools point at your targets, whether that's web applications, internal networks, Active Directory, cloud, reverse engineering, or AI systems themselves. The last-push date tells you whether anyone still maintains it. The risk flags show what a tool does to your machine and where it sends your data. One of them warns when the project has a known security flaw with no fix yet.
+The scope labels tell you which tools point at your targets, whether that's web applications, internal networks, Active Directory, cloud, reverse engineering, or AI systems themselves. Last updated shows the most recent push or release. Recent activity alone cannot tell you whether a maintainer will fix a problem.
 
 ## What the AI Security Matrix is not
 
@@ -28,33 +28,33 @@ The AI Security Matrix flags risk to give you a starting point, but treat everyt
 
 ## What you take on by using it
 
-Every tool here is a repo you could clone yourself. The flags below say what you take on if you do. Nothing on this list is ever executed to find out: the repo is cloned, read, and thrown away. Most flags are measured only on the files that make the tool run, never on its tests, its docs or its sample data.
+We read public repositories and published advisories. We never run the tools. File checks cover source code, installation instructions and configuration. They skip tests, examples and datasets.
 
 ## What reaches your machine
 
-Remote means the documented install fetches a script and runs it. What runs is whatever that script holds on the day you install, which is not the version anyone reviewed.
+Installation flags a command that downloads and runs a script in one step. Earlier checks also flagged scripts that run automatically during installation.
 
-Escape means the container it ships is handed access back to the host: the Docker socket, a privileged container, or host networking. A tool that comes in a container can still reach outside it.
+Host access flags a request for the Docker socket, privileged mode or host networking. Earlier checks also flagged mentions of those settings. Check which ones your container uses.
 
 ## Where your data goes
 
-Callout means it sends data to a third party that is not the model provider. What is sent is not visible from here.
+Telemetry marks a telemetry library import or call. Earlier checks could flag a service name alone. Check whether your setup sends usage data. A model provider may still receive data even when this flag is absent.
 
 ## What you cannot establish
 
-Licence means there is no licence file, or the README and the LICENSE disagree. Either way nobody can tell you which terms apply. A copyleft licence is a choice, not a defect, and does not raise this flag.
+Licence marks a missing licence file or a discrepancy between the README and the licence file.
 
-Opaque means part of what ships cannot be reviewed by reading the source. Vendored code, minified files, committed binaries, long encoded blobs.
+Opaque files include binaries, minified files and long strings that look encoded. Check what the tool uses them for.
 
 ## Known flaws
 
-Unfixed means the project has published a security advisory about its own code and hasn't named a fixed version yet. Read the advisory before you run the tool. Advisories that already have a fix still appear in the tool's details, but they don't raise the flag.
+No fix listed means the project has published a security advisory about its own code and hasn't named a fixed version yet. Read the advisory before you run the tool. Advisories that already have a fix still appear in the tool's details, but they don't raise the flag.
 
 ## None of this is an accusation
 
 Plenty of good tools need root, and most projects vendor something. Running as root inside a container the tool brought with it is normal, and is not flagged. A flag presents a risk for you to weigh, not a verdict.
 
-An entry with no flags is not a clean bill. Where a check could not read something, the entry says not checked rather than no.
+None means all six checks ran and found no matches. Partial means some results are missing. Open the entry to see which checks ran.
 
 ## Creators
 

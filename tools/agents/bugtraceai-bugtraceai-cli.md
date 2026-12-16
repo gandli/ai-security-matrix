@@ -5,21 +5,17 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 191 |
-| **Last updated** | 46d |
+| **Stars** | 190 |
+| **Last updated** | 47d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 2 |
 | **Size** | 167,423 lines · 589 |
 | **Source** | <https://github.com/BugTraceAI/BugTraceAI-CLI> |
-| **Scopes & traits** | `webapp` `api` _remote_ _escape_ |
+| **Scopes & traits** | `webapp` `api` _installation_ _host access_ |
 
 ## Bundled tools
 
 `nmap`, `nuclei`, `sqlmap`
-
-## Shares files with
-
-not checked
 
 ---
 

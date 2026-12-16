@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 439 |
-| **Last updated** | 54d |
+| **Stars** | 440 |
+| **Last updated** | 55d |
 | **Licence** | MIT |
 | **Maintainers** | 4 |
 | **Size** | 40,105 lines · 242 |
 | **Source** | <https://github.com/hypnguyen1209/offensive-claude> |
-| **Scopes & traits** | `redteam` `ad` _remote_ |
+| **Scopes & traits** | `redteam` `ad` _installation_ |
 
 ## Bundled tools
 

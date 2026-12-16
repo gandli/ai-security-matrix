@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 160 |
-| **Last updated** | 46d |
+| **Last updated** | 47d |
 | **Licence** | MIT |
 | **Maintainers** | 2 |
 | **Size** | 1,903 lines · 16 |
@@ -15,7 +15,7 @@
 
 ## Shares files with
 
-not checked
+ipa-lab/hackingBuddyGPT
 
 ---
 

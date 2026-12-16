@@ -6,16 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 30 |
-| **Last updated** | 24d |
+| **Last updated** | 25d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 5 |
 | **Size** | 28,031 lines · 189 |
 | **Source** | <https://github.com/scadastrangelove/rust-in-peace> |
-| **Scopes & traits** | `code` `mobile` *callout* _remote_ |
+| **Scopes & traits** | `code` `mobile` _installation_ |
 
 ## Shares files with
 
-not checked
+anthropics/defending-code-reference-harness
 
 ---
 

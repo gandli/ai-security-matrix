@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 650 |
-| **Last updated** | 139d |
+| **Stars** | 652 |
+| **Last updated** | 140d |
 | **Licence** | MIT |
 | **Maintainers** | 9 |
 | **Size** | 51,876 lines · 187 |
@@ -16,10 +16,6 @@
 ## Bundled tools
 
 `nmap`
-
-## Shares files with
-
-not checked
 
 ---
 

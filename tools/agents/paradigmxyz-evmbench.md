@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 474 |
-| **Last updated** | 54d |
+| **Last updated** | 55d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 4 |
 | **Size** | 14,402 lines · 191 |
 | **Source** | <https://github.com/paradigmxyz/evmbench> |
-| **Scopes & traits** | `code` _remote_ _escape_ |
+| **Scopes & traits** | `code` _installation_ _host access_ |
 
 ## Bundled tools
 
 `httpx`
-
-## Shares files with
-
-not checked
 
 ---
 

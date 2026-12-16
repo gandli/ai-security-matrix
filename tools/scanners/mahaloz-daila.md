@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 713 |
-| **Last updated** | 154d |
+| **Last updated** | 155d |
 | **Licence** | BSD-2 |
 | **Maintainers** | 7 |
 | **Size** | 3,410 lines · 26 |
 | **Source** | <https://github.com/mahaloz/DAILA> |
 | **Scopes & traits** | `binary` |
-
-## Shares files with
-
-not checked
 
 ---
 

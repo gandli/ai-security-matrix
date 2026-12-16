@@ -11,15 +11,11 @@
 | **Maintainers** | 6 |
 | **Size** | 43,388 lines · 218 |
 | **Source** | <https://github.com/Vasco0x4/AIDA> |
-| **Scopes & traits** | `webapp` `api` `network` _escape_ |
+| **Scopes & traits** | `webapp` `api` `network` _host access_ |
 
 ## Bundled tools
 
 `httpx`, `katana`, `nuclei`, `subfinder`
-
-## Shares files with
-
-not checked
 
 ---
 

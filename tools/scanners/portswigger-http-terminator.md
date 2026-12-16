@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 134 |
-| **Last updated** | 132d |
+| **Stars** | 135 |
+| **Last updated** | 133d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 1 |
 | **Size** | 74,629 lines · 333 |
 | **Source** | <https://github.com/PortSwigger/http-terminator> |
-| **Scopes & traits** | `webapp` ~opaque~ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `webapp` ~opaque files~ |
 
 ---
 

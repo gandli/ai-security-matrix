@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 11 |
-| **Last updated** | 87d |
+| **Last updated** | 88d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 7 |
 | **Size** | 489,896 lines · 2486 |
 | **Source** | <https://github.com/cettocdx/rift> |
-| **Scopes & traits** | `webapp` `network` *callout* _remote_ |
+| **Scopes & traits** | `webapp` `network` *telemetry* _installation_ |
 
 ---
 

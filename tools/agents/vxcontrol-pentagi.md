@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 36k |
-| **Last updated** | 7d |
+| **Last updated** | 8d |
 | **Licence** | MIT |
 | **Maintainers** | 17 |
 | **Size** | 443,342 lines · 1362 |
 | **Source** | <https://github.com/vxcontrol/pentagi> |
-| **Scopes & traits** | `webapp` `network` `recon` _escape_ |
+| **Scopes & traits** | `webapp` `network` `recon` |
 
 ## Bundled tools
 

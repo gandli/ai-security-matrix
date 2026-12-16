@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 752 |
-| **Last updated** | 197d |
+| **Last updated** | 198d |
 | **Licence** | MIT |
 | **Maintainers** | 2 |
 | **Size** | 5,621 lines · 38 |
 | **Source** | <https://github.com/hadriansecurity/OpenHack> |
 | **Scopes & traits** | `code` |
-
-## Shares files with
-
-not checked
 
 ---
 

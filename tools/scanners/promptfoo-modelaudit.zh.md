@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **类别** | `scanner` |
-| **Stars** | 140 |
-| **最近更新** | today |
+| **Stars** | 141 |
+| **最近更新** | 1d |
 | **许可证** | MIT |
 | **维护者** | 19 |
 | **规模** | 565,963 lines · 538 |
 | **源码** | <https://github.com/promptfoo/modelaudit> |
-| **作用范围/特征** | `modfile`（序列化模型文件） / *callout* |
+| **作用范围/特征** | `modfile`（序列化模型文件） / *telemetry* |
 
 ---
 

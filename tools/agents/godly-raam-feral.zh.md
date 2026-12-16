@@ -9,17 +9,13 @@
 | **最近更新** | 1d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 1 |
-| **规模** | 25,071 lines · 73 |
+| **规模** | 25,222 lines · 73 |
 | **源码** | <https://github.com/godly-raam/FERAL> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `code`（源代码） |
 
 ## 内置工具
 
 `semgrep`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

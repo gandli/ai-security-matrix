@@ -11,11 +11,7 @@
 | **Maintainers** | 60 |
 | **Size** | 3,033,316 lines · 10240 |
 | **Source** | <https://github.com/gadievron/raptor> |
-| **Scopes & traits** | `code` `binary` `webapp` _escape_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` `binary` `webapp` |
 
 ---
 

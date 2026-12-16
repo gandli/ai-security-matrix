@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 33 |
-| **Last updated** | 50d |
-| **Licence** | no licence file |
+| **Last updated** | 51d |
+| **Licence** | Matrix checked 2026-12-16 UTC |
 | **Maintainers** | 3 |
 | **Size** | 15,322 lines · 55 |
 | **Source** | <https://github.com/m1-llie/Revelio> |
 | **Scopes & traits** | `code` ~licence~ |
-
-## Shares files with
-
-not checked
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 2.1k |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 70 |
-| **Size** | 53,999 lines · 220 |
+| **Maintainers** | 71 |
+| **Size** | 54,067 lines · 221 |
 | **Source** | <https://github.com/msoedov/agentic_security> |
-| **Scopes & traits** | `llm` `agentic` *callout* |
+| **Scopes & traits** | `llm` `agentic` *telemetry* |
 
 ---
 

@@ -6,16 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 8 |
-| **Last updated** | 213d |
-| **Licence** | GPL-2.0 |
+| **Last updated** | 214d |
+| **Licence** | GitHub lists GPL-2.0. |
 | **Maintainers** | 3 |
 | **Size** | 3,996,436 lines · 21699 |
 | **Source** | <https://github.com/Team-Atlanta/atlantis-java> |
-| **Scopes & traits** | `code` _remote_ _escape_ ~opaque~ |
+| **Scopes & traits** | `code` _installation_ _host access_ ~opaque files~ |
 
 ## Shares files with
 
-not checked
+shellphish/artiphishell
 
 ---
 

@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 8 |
-| **Last updated** | 62d |
+| **Last updated** | 63d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 4 |
 | **Size** | 13,207 lines · 78 |
 | **Source** | <https://github.com/chipsalliance/mjolnir> |
 | **Scopes & traits** | `code` |
-
-## Shares files with
-
-not checked
 
 ---
 

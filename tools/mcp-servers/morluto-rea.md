@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 500k |
+| **Stars** | 501k |
 | **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 100 |
-| **Size** | 2,538,837 lines · 8827 |
+| **Size** | 2,512,765 lines · 8897 |
 | **Source** | <https://github.com/morluto/rea> |
-| **Scopes & traits** | `binary` `mobile` `webapp` *callout* |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `binary` `mobile` `webapp` |
 
 ---
 

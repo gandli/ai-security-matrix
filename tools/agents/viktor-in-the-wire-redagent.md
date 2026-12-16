@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 2 |
-| **Last updated** | 18d |
+| **Last updated** | 19d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 6,310 lines · 24 |
 | **Source** | <https://github.com/viktor-in-the-wire/RedAgent> |
 | **Scopes & traits** | `webapp` `api` `recon` |
-
-## Shares files with
-
-not checked
 
 ---
 

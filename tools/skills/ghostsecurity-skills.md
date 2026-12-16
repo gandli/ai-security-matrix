@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 480 |
-| **Last updated** | 78d |
+| **Stars** | 483 |
+| **Last updated** | 79d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 4 |
 | **Size** | 584 lines · 2 |
 | **Source** | <https://github.com/ghostsecurity/skills> |
 | **Scopes & traits** | `code` `webapp` |
-
-## Shares files with
-
-not checked
 
 ---
 

@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 2.7k |
-| **Last updated** | 8d |
+| **Last updated** | 9d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 13 |
 | **Size** | 75,987 lines · 251 |
 | **Source** | <https://github.com/Kritt-ai/open-kritt> |
-| **Scopes & traits** | `code` *callout* _escape_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` _host access_ |
 
 ---
 

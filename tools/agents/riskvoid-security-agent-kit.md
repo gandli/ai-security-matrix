@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 5 |
-| **Last updated** | 6d |
+| **Last updated** | 7d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 2 |
 | **Size** | 45,906 lines · 169 |
@@ -16,10 +16,6 @@
 ## Bundled tools
 
 `amass`, `arjun`, `dalfox`, `enum4linux`, `feroxbuster`, `ffuf`, `gobuster`, `katana`, `metasploit-framework`, `naabu`, `nikto`, `nmap`, `nuclei`, `seclists`, `semgrep`, `sqlmap`, `sslscan`, `subfinder`, `testssl.sh`, `trivy`, `wafw00f`, `whatweb`, `wpscan`
-
-## Shares files with
-
-not checked
 
 ---
 

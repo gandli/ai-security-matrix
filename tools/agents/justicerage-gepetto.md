@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 3.5k |
-| **Last updated** | 122d |
+| **Last updated** | 123d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 24 |
 | **Size** | 10,545 lines · 72 |
 | **Source** | <https://github.com/JusticeRage/Gepetto> |
 | **Scopes & traits** | `binary` |
-
-## Shares files with
-
-not checked
 
 ---
 

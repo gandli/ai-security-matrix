@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 349 |
-| **最近更新** | 214d |
-| **许可证** | no licence file |
+| **最近更新** | 215d |
+| **许可证** | installation |
 | **维护者** | 6 |
 | **规模** | 25,277 lines · 83 |
 | **源码** | <https://github.com/FuzzAnything/PromptFuzz> |
 | **作用范围/特征** | `code`（源代码） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

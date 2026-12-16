@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 30 |
-| **Last updated** | 36d |
+| **Last updated** | 37d |
 | **Licence** | MIT |
 | **Maintainers** | 2 |
 | **Size** | 20,368 lines · 73 |
 | **Source** | <https://github.com/ZealynxSecurity/krait> |
-| **Scopes & traits** | `code` _remote_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` |
 
 ---
 

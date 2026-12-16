@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 2 |
-| **Last updated** | 124d |
+| **Stars** | — |
+| **Last updated** | 125d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 68 |
 | **Size** | 59,092 lines · 275 |
 | **Source** | <https://github.com/Nightlysec/nightly> |
-| **Scopes & traits** | `webapp` `api` `code` `recon` _remote_ |
+| **Scopes & traits** | `webapp` `api` `code` `recon` _installation_ |
 
 ## Bundled tools
 

@@ -6,12 +6,16 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 1.4k |
-| **最近更新** | 52d |
+| **最近更新** | 53d |
 | **许可证** | MIT |
 | **维护者** | 16 |
 | **规模** | 18,449 lines · 132 |
 | **源码** | <https://github.com/ipa-lab/hackingBuddyGPT> |
 | **作用范围/特征** | `network`（主机/端口/流量） |
+
+## 与以下项目共享文件
+
+andreashappe/cochise
 
 ---
 

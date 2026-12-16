@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 39 |
-| **最近更新** | 80d |
+| **最近更新** | 81d |
 | **许可证** | MIT |
 | **维护者** | 1 |
 | **规模** | 248,542 lines · 1208 |
 | **源码** | <https://github.com/henrymao2004/Auto-research-red-teaming> |
 | **作用范围/特征** | `agentic`（智能体及其循环） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

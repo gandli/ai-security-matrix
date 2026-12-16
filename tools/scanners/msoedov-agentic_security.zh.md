@@ -6,12 +6,12 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 2.1k |
-| **最近更新** | 1d |
+| **最近更新** | today |
 | **许可证** | Apache-2.0 |
-| **维护者** | 70 |
-| **规模** | 53,999 lines · 220 |
+| **维护者** | 71 |
+| **规模** | 54,067 lines · 221 |
 | **源码** | <https://github.com/msoedov/agentic_security> |
-| **作用范围/特征** | `llm`（大模型本身） / `agentic`（智能体及其循环） / *callout* |
+| **作用范围/特征** | `llm`（大模型本身） / `agentic`（智能体及其循环） / *telemetry* |
 
 ---
 

@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 7.4k |
-| **最近更新** | 307d |
+| **最近更新** | 308d |
 | **许可证** | MIT |
 | **维护者** | 3 |
 | **规模** | 7,427 lines · 27 |
 | **源码** | <https://github.com/anthropics/claude-code-security-review> |
 | **作用范围/特征** | `code`（源代码） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

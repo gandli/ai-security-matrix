@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.5k |
-| **Last updated** | 11d |
+| **Last updated** | 12d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 12 |
 | **Size** | 80,006 lines · 197 |
@@ -16,10 +16,6 @@
 ## Bundled tools
 
 `chisel`, `nmap`
-
-## Shares files with
-
-not checked
 
 ---
 

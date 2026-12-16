@@ -6,16 +6,12 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 17 |
-| **最近更新** | 3d |
+| **最近更新** | today |
 | **许可证** | MIT |
 | **维护者** | 1 |
-| **规模** | 17,336 lines · 90 |
+| **规模** | 18,516 lines · 98 |
 | **源码** | <https://github.com/emirmrkaljevic/iotaudit> |
-| **作用范围/特征** | `network`（主机/端口/流量） / *callout* |
-
-## 与以下项目共享文件
-
-not checked
+| **作用范围/特征** | `network`（主机/端口/流量） |
 
 ---
 

@@ -13,10 +13,6 @@
 | **Source** | <https://github.com/cyberkaida/reverse-engineering-assistant> |
 | **Scopes & traits** | `binary` |
 
-## Shares files with
-
-not checked
-
 ---
 
 _Extracted from [aisecuritymatrix.com](https://aisecuritymatrix.com) · [original page](https://aisecuritymatrix.com/tools/cyberkaida-reverse-engineering-assistant.html)_

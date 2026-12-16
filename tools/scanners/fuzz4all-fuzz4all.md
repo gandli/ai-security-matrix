@@ -7,15 +7,11 @@
 | **Category** | `scanner` |
 | **Stars** | 344 |
 | **Last updated** | 1.3y |
-| **Licence** | CC-BY-4.0 |
+| **Licence** | GitHub lists CC-BY-4.0. |
 | **Maintainers** | 2 |
 | **Size** | 602 lines · 10 |
 | **Source** | <https://github.com/fuzz4all/fuzz4all> |
 | **Scopes & traits** | `binary` |
-
-## Shares files with
-
-not checked
 
 ---
 

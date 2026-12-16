@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 8.1k |
-| **Last updated** | 131d |
+| **Last updated** | 132d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 4 |
 | **Size** | 14,904 lines · 71 |
@@ -15,7 +15,7 @@
 
 ## Shares files with
 
-not checked
+scadastrangelove/rust-in-peace
 
 ---
 

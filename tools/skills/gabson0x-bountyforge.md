@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 472 |
-| **Last updated** | 90d |
-| **Licence** | no licence file |
+| **Stars** | 471 |
+| **Last updated** | 91d |
+| **Licence** | Matrix checked 2026-12-16 UTC |
 | **Maintainers** | 1 |
 | **Size** | 26,670 lines · 49 |
 | **Source** | <https://github.com/Gabson0x/bountyforge> |
 | **Scopes & traits** | `webapp` `api` `code` ~licence~ |
-
-## Shares files with
-
-not checked
 
 ---
 

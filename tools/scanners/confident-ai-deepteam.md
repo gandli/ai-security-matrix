@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 3.2k |
-| **Last updated** | 5d |
+| **Last updated** | 6d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 38 |
 | **Size** | 102,683 lines · 913 |
 | **Source** | <https://github.com/confident-ai/deepteam> |
-| **Scopes & traits** | `llm` `agentic` *callout* |
+| **Scopes & traits** | `llm` `agentic` *telemetry* |
 
 ---
 

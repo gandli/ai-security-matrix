@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 64 |
-| **Last updated** | 144d |
-| **Licence** | no licence file |
+| **Last updated** | 145d |
+| **Licence** | We couldn’t identify the licence. Check the licence file before reuse. |
 | **Maintainers** | 1 |
 | **Size** | 0 lines · 0 |
 | **Source** | <https://github.com/Mindgard/ai-ide-skills> |
 | **Scopes & traits** | `agentic` |
-
-## Shares files with
-
-not checked
 
 ---
 

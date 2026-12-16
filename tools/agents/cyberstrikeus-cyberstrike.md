@@ -6,16 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 4.3k |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 100 |
 | **Size** | 2,263,529 lines · 9143 |
 | **Source** | <https://github.com/CyberStrikeus/CyberStrike> |
-| **Scopes & traits** | `webapp` `api` `recon` *callout* _remote_ ~opaque~ |
+| **Scopes & traits** | `webapp` `api` `recon` *telemetry* _installation_ ~opaque files~ |
 
 ## Shares files with
 
-not checked
+s0ld13rr/pentestcode
 
 ---
 

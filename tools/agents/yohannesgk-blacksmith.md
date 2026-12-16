@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 270 |
-| **Last updated** | 53d |
+| **Last updated** | 54d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 1 |
 | **Size** | 7,869 lines · 75 |
 | **Source** | <https://github.com/yohannesgk/blacksmith> |
-| **Scopes & traits** | `webapp` `network` `recon` _remote_ |
+| **Scopes & traits** | `webapp` `network` `recon` _installation_ |
 
 ## Bundled tools
 
 `dnsrecon`, `gobuster`, `hydra`, `john`, `masscan`, `medusa`, `nmap`, `nuclei`, `smbclient`, `sslscan`, `subfinder`, `wpscan`
-
-## Shares files with
-
-not checked
 
 ---
 

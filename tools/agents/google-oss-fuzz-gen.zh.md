@@ -11,11 +11,7 @@
 | **维护者** | 32 |
 | **规模** | 42,496 lines · 147 |
 | **源码** | <https://github.com/google/oss-fuzz-gen> |
-| **作用范围/特征** | `code`（源代码） / *callout* |
-
-## 与以下项目共享文件
-
-not checked
+| **作用范围/特征** | `code`（源代码） |
 
 ---
 

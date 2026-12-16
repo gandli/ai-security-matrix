@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 1 |
-| **Last updated** | 10d |
+| **Last updated** | 11d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 1 |
 | **Size** | 7,731 lines · 29 |
@@ -16,10 +16,6 @@
 ## Bundled tools
 
 `arjun`, `ffuf`, `gau`, `katana`, `sqlmap`
-
-## Shares files with
-
-not checked
 
 ---
 

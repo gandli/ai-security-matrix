@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 299 |
-| **Last updated** | 39d |
+| **Stars** | 300 |
+| **Last updated** | 40d |
 | **Licence** | MIT |
 | **Maintainers** | 13 |
 | **Size** | 17,560 lines · 94 |
 | **Source** | <https://github.com/GitHubSecurityLab/seclab-taskflow-agent> |
 | **Scopes & traits** | `code` |
-
-## Shares files with
-
-not checked
 
 ---
 

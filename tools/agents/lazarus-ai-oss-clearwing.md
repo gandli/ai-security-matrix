@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.1k |
-| **Last updated** | 21d |
+| **Last updated** | 22d |
 | **Licence** | MIT |
 | **Maintainers** | 26 |
 | **Size** | 152,486 lines · 555 |
 | **Source** | <https://github.com/Lazarus-ai-OSS/clearwing> |
 | **Scopes & traits** | `code` `network` `binary` `recon` |
-
-## Shares files with
-
-not checked
 
 ---
 

@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 30k |
-| **Last updated** | today |
+| **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 100 |
-| **Size** | 317,013 lines · 480 |
+| **Size** | 318,161 lines · 483 |
 | **Source** | <https://github.com/NVIDIA/SkillSpector> |
-| **Scopes & traits** | `agentic` *callout* _remote_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `agentic` _installation_ |
 
 ---
 

@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 161 |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 11 |
-| **Size** | 150,956 lines · 720 |
+| **Size** | 153,989 lines · 732 |
 | **Source** | <https://github.com/fuzzingbrain/afc-crs-all-you-need-is-a-fuzzing-brain> |
-| **Scopes & traits** | `code` _escape_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` _host access_ |
 
 ---
 

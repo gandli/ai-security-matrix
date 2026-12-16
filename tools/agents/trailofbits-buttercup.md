@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.8k |
-| **Last updated** | 43d |
+| **Last updated** | 44d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 22 |
 | **Size** | 80,540 lines · 328 |
 | **Source** | <https://github.com/trailofbits/buttercup> |
-| **Scopes & traits** | `code` _escape_ |
-
-## Shares files with
-
-not checked
+| **Scopes & traits** | `code` _host access_ |
 
 ---
 

@@ -6,20 +6,16 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 1 |
-| **Last updated** | today |
+| **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 11,092 lines · 85 |
 | **Source** | <https://github.com/vestjoe/trove-skill> |
-| **Scopes & traits** | `reporting` `ad` `network` _remote_ |
+| **Scopes & traits** | `reporting` `ad` `network` _installation_ |
 
 ## Bundled tools
 
 `impacket`, `kerbrute`, `masscan`, `naabu`, `nmap`, `nuclei`
-
-## Shares files with
-
-not checked
 
 ---
 

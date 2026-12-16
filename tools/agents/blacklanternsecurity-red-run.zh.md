@@ -17,10 +17,6 @@
 
 `httpx`, `john`, `nmap`, `nuclei`, `seclists`, `tcpdump`
 
-## 与以下项目共享文件
-
-not checked
-
 ---
 
 _提取自 [aisecuritymatrix.com](https://aisecuritymatrix.com) · [原始页面](https://aisecuritymatrix.com/tools/blacklanternsecurity-red-run.html)_

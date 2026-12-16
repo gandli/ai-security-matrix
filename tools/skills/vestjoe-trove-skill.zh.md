@@ -6,7 +6,7 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 1 |
-| **最近更新** | today |
+| **最近更新** | 1d |
 | **许可证** | MIT |
 | **维护者** | 1 |
 | **规模** | 11,092 lines · 85 |
@@ -16,10 +16,6 @@
 ## 内置工具
 
 `impacket`, `kerbrute`, `masscan`, `naabu`, `nmap`, `nuclei`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

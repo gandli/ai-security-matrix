@@ -6,7 +6,7 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 1.5k |
-| **最近更新** | 7d |
+| **最近更新** | today |
 | **许可证** | AGPL-3.0 |
 | **维护者** | 20 |
 | **规模** | 87,033 lines · 313 |
@@ -16,10 +16,6 @@
 ## 内置工具
 
 `httpx`, `katana`, `naabu`, `nuclei`, `subfinder`, `tshark`, `waybackurls`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

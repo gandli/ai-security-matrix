@@ -6,8 +6,8 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 8 |
-| **最近更新** | 213d |
-| **许可证** | GPL-2.0 |
+| **最近更新** | 214d |
+| **许可证** | GitHub lists GPL-2.0. |
 | **维护者** | 3 |
 | **规模** | 3,996,436 lines · 21699 |
 | **源码** | <https://github.com/Team-Atlanta/atlantis-java> |
@@ -15,7 +15,7 @@
 
 ## 与以下项目共享文件
 
-not checked
+shellphish/artiphishell
 
 ---
 

@@ -6,12 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.6k |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 19 |
-| **Size** | 200,610 lines · 680 |
+| **Size** | 201,151 lines · 685 |
 | **Source** | <https://github.com/xalgorix/xalgorix> |
-| **Scopes & traits** | `recon` `webapp` `network` *callout* _remote_ _escape_ |
+| **Scopes & traits** | `recon` `webapp` `network` _installation_ _host access_ |
 
 ## Bundled tools
 

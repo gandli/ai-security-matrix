@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 46 |
-| **Last updated** | 25d |
+| **Last updated** | 26d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 9 |
 | **Size** | 20,206 lines · 104 |
 | **Source** | <https://github.com/mitre/mcp> |
 | **Scopes & traits** | `redteam` |
-
-## Shares files with
-
-not checked
 
 ---
 

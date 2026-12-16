@@ -5,17 +5,13 @@
 | | |
 |---|---|
 | **类别** | `scanner` |
-| **Stars** | 134 |
-| **最近更新** | 132d |
+| **Stars** | 135 |
+| **最近更新** | 133d |
 | **许可证** | AGPL-3.0 |
 | **维护者** | 1 |
 | **规模** | 74,629 lines · 333 |
 | **源码** | <https://github.com/PortSwigger/http-terminator> |
 | **作用范围/特征** | `webapp`（浏览器应用） |
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

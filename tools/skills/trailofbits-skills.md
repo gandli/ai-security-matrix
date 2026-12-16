@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 8.8k |
-| **Last updated** | 5d |
-| **Licence** | CC-BY-SA-4.0 |
+| **Stars** | 9.0k |
+| **Last updated** | 1d |
+| **Licence** | GitHub lists CC-BY-SA-4.0. |
 | **Maintainers** | 66 |
 | **Size** | 111,296 lines · 334 |
 | **Source** | <https://github.com/trailofbits/skills> |
-| **Scopes & traits** | `agentic` `binary` `code` `webapp` _remote_ |
+| **Scopes & traits** | `agentic` `binary` `code` `webapp` _installation_ |
 
 ---
 

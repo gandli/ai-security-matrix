@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 265 |
-| **Last updated** | 87d |
+| **Last updated** | 88d |
 | **Licence** | LGPL |
 | **Maintainers** | 4 |
 | **Size** | 27,477 lines · 55 |
 | **Source** | <https://github.com/mrphrazer/binary-ninja-headless-mcp> |
 | **Scopes & traits** | `binary` |
-
-## Shares files with
-
-not checked
 
 ---
 

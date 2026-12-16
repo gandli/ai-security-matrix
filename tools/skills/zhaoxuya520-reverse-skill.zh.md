@@ -6,7 +6,7 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 46k |
-| **最近更新** | 31d |
+| **最近更新** | 32d |
 | **许可证** | MIT |
 | **维护者** | 31 |
 | **规模** | 18,859 lines · 82 |
@@ -16,10 +16,6 @@
 ## 内置工具
 
 `binwalk`, `ffuf`, `gobuster`, `hashcat`, `hydra`, `nmap`, `nuclei`, `radare2`, `seclists`, `sqlmap`
-
-## 与以下项目共享文件
-
-not checked
 
 ---
 

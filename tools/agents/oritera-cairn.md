@@ -5,21 +5,17 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 7.3k |
-| **Last updated** | 99d |
+| **Stars** | 7.4k |
+| **Last updated** | 100d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 1 |
 | **Size** | 9,034 lines · 56 |
 | **Source** | <https://github.com/oritera/Cairn> |
-| **Scopes & traits** | `network` `webapp` `recon` _escape_ |
+| **Scopes & traits** | `network` `webapp` `recon` _host access_ |
 
 ## Bundled tools
 
 `dirsearch`, `naabu`, `ncat`, `netexec`, `nikto`
-
-## Shares files with
-
-not checked
 
 ---
 

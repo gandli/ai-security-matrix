@@ -11,7 +11,7 @@
 | **Maintainers** | 4 |
 | **Size** | 3,735 lines · 50 |
 | **Source** | <https://github.com/cyproxio/mcp-for-security> |
-| **Scopes & traits** | `webapp` `network` `recon` _remote_ |
+| **Scopes & traits** | `webapp` `network` `recon` _installation_ |
 
 ## Bundled tools
 

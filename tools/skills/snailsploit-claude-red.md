@@ -6,16 +6,12 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 12k |
-| **Last updated** | 28d |
+| **Last updated** | 29d |
 | **Licence** | MIT |
 | **Maintainers** | 12 |
 | **Size** | 531 lines · 4 |
 | **Source** | <https://github.com/SnailSploit/Claude-Red> |
 | **Scopes & traits** | `redteam` `binary` `webapp` `ad` |
-
-## Shares files with
-
-not checked
 
 ---
 
