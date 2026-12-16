@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 30k |
-| **最近更新** | 3d |
+| **最近更新** | today |
 | **许可证** | Apache-2.0 |
 | **维护者** | 100 |
-| **规模** | 310,987 lines · 477 |
+| **规模** | 317,013 lines · 480 |
 | **源码** | <https://github.com/NVIDIA/SkillSpector> |
 | **作用范围/特征** | `agentic`（智能体及其循环） / *callout* |
 

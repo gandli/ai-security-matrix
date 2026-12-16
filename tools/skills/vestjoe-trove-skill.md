@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 1 |
-| **Last updated** | 28d |
+| **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
-| **Size** | 10,866 lines · 84 |
+| **Size** | 11,092 lines · 85 |
 | **Source** | <https://github.com/vestjoe/trove-skill> |
 | **Scopes & traits** | `reporting` `ad` `network` _remote_ |
 

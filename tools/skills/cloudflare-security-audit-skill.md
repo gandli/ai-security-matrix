@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 87k |
-| **Last updated** | 5d |
+| **Stars** | 88k |
+| **Last updated** | today |
 | **Licence** | MIT |
-| **Maintainers** | 4 |
-| **Size** | 9,583 lines · 38 |
+| **Maintainers** | 25 |
+| **Size** | 9,717 lines · 41 |
 | **Source** | <https://github.com/cloudflare/security-audit-skill> |
 | **Scopes & traits** | `code` |
 

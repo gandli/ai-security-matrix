@@ -9,7 +9,7 @@
 | **最近更新** | today |
 | **许可证** | Apache-2.0 |
 | **维护者** | 100 |
-| **规模** | 469,313 lines · 1176 |
+| **规模** | 470,451 lines · 1184 |
 | **源码** | <https://github.com/openai/codex-security> |
 | **作用范围/特征** | `code`（源代码） |
 

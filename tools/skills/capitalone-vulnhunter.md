@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 1.2k |
-| **Last updated** | 12d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 14 |
-| **Size** | 54,624 lines · 187 |
+| **Maintainers** | 15 |
+| **Size** | 54,665 lines · 187 |
 | **Source** | <https://github.com/capitalone/VulnHunter> |
 | **Scopes & traits** | `code` |
 

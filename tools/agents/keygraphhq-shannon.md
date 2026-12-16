@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 53k |
-| **Last updated** | 12d |
+| **Stars** | 54k |
+| **Last updated** | 13d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 8 |
 | **Size** | 53,790 lines · 222 |

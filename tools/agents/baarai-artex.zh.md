@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **类别** | `agent` |
-| **Stars** | 40k |
+| **Stars** | 42k |
 | **最近更新** | today |
 | **许可证** | AGPL-3.0 |
 | **维护者** | 100 |
-| **规模** | 398,305 lines · 1570 |
+| **规模** | 416,629 lines · 1628 |
 | **源码** | <https://github.com/BaaRai/ARTEX> |
-| **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `network`（主机/端口/流量） / `recon`（信息收集） |
+| **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `network`（主机/端口/流量） / `recon`（信息收集） / *callout* |
 
 ## 内置工具
 

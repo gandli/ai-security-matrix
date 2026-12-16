@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 1 |
-| **最近更新** | 28d |
+| **最近更新** | today |
 | **许可证** | MIT |
 | **维护者** | 1 |
-| **规模** | 10,866 lines · 84 |
+| **规模** | 11,092 lines · 85 |
 | **源码** | <https://github.com/vestjoe/trove-skill> |
 | **作用范围/特征** | `reporting`（） / `ad`（Active Directory 域） / `network`（主机/端口/流量） |
 

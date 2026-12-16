@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 13 |
-| **Last updated** | 294d |
+| **Last updated** | 295d |
 | **Licence** | no licence file |
 | **Maintainers** | 1 |
 | **Size** | 907 lines · 17 |

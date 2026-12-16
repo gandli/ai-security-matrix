@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **类别** | `mcp` |
-| **Stars** | 499k |
+| **Stars** | 500k |
 | **最近更新** | today |
 | **许可证** | MIT |
 | **维护者** | 100 |
-| **规模** | 2,523,588 lines · 8795 |
+| **规模** | 2,538,837 lines · 8827 |
 | **源码** | <https://github.com/morluto/rea> |
 | **作用范围/特征** | `binary`（二进制/固件） / `mobile`（iOS/Android 应用） / `webapp`（浏览器应用） / *callout* |
 

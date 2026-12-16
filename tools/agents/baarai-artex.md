@@ -5,13 +5,13 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 40k |
+| **Stars** | 42k |
 | **Last updated** | today |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 100 |
-| **Size** | 398,305 lines · 1570 |
+| **Size** | 416,629 lines · 1628 |
 | **Source** | <https://github.com/BaaRai/ARTEX> |
-| **Scopes & traits** | `webapp` `api` `network` `recon` _remote_ _escape_ |
+| **Scopes & traits** | `webapp` `api` `network` `recon` *callout* _remote_ _escape_ |
 
 ## Bundled tools
 
