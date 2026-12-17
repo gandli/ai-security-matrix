@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 1.9k |
+| **Stars** | 2.0k |
 | **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 32 |
-| **Size** | 872,298 lines · 4444 |
+| **Maintainers** | 37 |
+| **Size** | 874,341 lines · 4458 |
 | **Source** | <https://github.com/0sec-labs/0security> |
 | **Scopes & traits** | `code` `llm` `agentic` `modfile` _installation_ |
 

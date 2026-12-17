@@ -9,9 +9,9 @@
 | **Last updated** | 1d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 6 |
-| **Size** | 43,388 lines · 218 |
+| **Size** | 56,345 lines · 284 |
 | **Source** | <https://github.com/Vasco0x4/AIDA> |
-| **Scopes & traits** | `webapp` `api` `network` _host access_ |
+| **Scopes & traits** | `webapp` `api` `network` _installation_ _host access_ |
 
 ## Bundled tools
 

@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 195 |
-| **Last updated** | 3d |
+| **Last updated** | 4d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 3 |
 | **Size** | 45,986 lines · 192 |

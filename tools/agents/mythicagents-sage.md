@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 58 |
+| **Stars** | 59 |
 | **Last updated** | today |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 2 |

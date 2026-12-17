@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 46 |
-| **Last updated** | 26d |
+| **Last updated** | 27d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 9 |
 | **Size** | 20,206 lines · 104 |

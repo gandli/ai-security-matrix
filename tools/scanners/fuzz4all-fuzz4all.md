@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 344 |
-| **Last updated** | 1.3y |
+| **Last updated** | 1.4y |
 | **Licence** | GitHub lists CC-BY-4.0. |
 | **Maintainers** | 2 |
 | **Size** | 602 lines · 10 |

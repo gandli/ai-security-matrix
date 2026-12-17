@@ -9,7 +9,7 @@
 | **最近更新** | today |
 | **许可证** | AGPL-3.0 |
 | **维护者** | 100 |
-| **规模** | 452,655 lines · 1727 |
+| **规模** | 475,317 lines · 1784 |
 | **源码** | <https://github.com/BaaRai/ARTEX> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `network`（主机/端口/流量） / `recon`（信息收集） |
 

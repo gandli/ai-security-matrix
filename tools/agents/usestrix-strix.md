@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | — |
-| **Last updated** | 5d |
+| **Stars** | 81k |
+| **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 82 |
-| **Size** | 114,840 lines · 404 |
+| **Maintainers** | 83 |
+| **Size** | 115,051 lines · 405 |
 | **Source** | <https://github.com/usestrix/strix> |
 | **Scopes & traits** | `webapp` `api` `code` `recon` _installation_ |
 
