@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 266 |
-| **Last updated** | 89d |
+| **Last updated** | 90d |
 | **Licence** | LGPL |
 | **Maintainers** | 4 |
 | **Size** | 27,477 lines · 55 |

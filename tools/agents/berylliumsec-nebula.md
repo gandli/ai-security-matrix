@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.2k |
-| **Last updated** | today |
+| **Last updated** | 1d |
 | **Licence** | BSD-2 |
-| **Maintainers** | 11 |
-| **Size** | 918,668 lines · 2163 |
+| **Maintainers** | 10 |
+| **Size** | 920,157 lines · 2171 |
 | **Source** | <https://github.com/berylliumsec/nebula> |
 | **Scopes & traits** | `network` `recon` |
 

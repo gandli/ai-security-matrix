@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 16 |
-| **Last updated** | 14d |
+| **Stars** | 17 |
+| **Last updated** | 15d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 4,986 lines · 20 |

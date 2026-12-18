@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 8 |
-| **Last updated** | 64d |
+| **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 4 |
-| **Size** | 13,207 lines · 78 |
+| **Size** | 13,890 lines · 79 |
 | **Source** | <https://github.com/chipsalliance/mjolnir> |
 | **Scopes & traits** | `code` |
 

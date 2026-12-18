@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 502k |
+| **Stars** | 503k |
 | **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 100 |
-| **Size** | 2,510,037 lines · 8927 |
+| **Size** | 2,519,941 lines · 8942 |
 | **Source** | <https://github.com/morluto/rea> |
 | **Scopes & traits** | `binary` `mobile` `webapp` |
 

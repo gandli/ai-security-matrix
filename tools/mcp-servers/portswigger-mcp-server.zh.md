@@ -9,7 +9,7 @@
 | **最近更新** | 1d |
 | **许可证** | GPL-3.0 |
 | **维护者** | 15 |
-| **规模** | 7,251 lines · 42 |
+| **规模** | 7,302 lines · 42 |
 | **源码** | <https://github.com/PortSwigger/mcp-server> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） |
 

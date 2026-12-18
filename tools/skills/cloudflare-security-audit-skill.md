@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 88k |
+| **Stars** | 89k |
 | **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 30 |

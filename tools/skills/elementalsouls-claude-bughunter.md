@@ -7,7 +7,7 @@
 | **Category** | `skill` |
 | **Stars** | 39k |
 | **Last updated** | 1d |
-| **Licence** | MIT |
+| **Licence** | GitHub lists MIT. |
 | **Maintainers** | 32 |
 | **Size** | 27,188 lines · 201 |
 | **Source** | <https://github.com/elementalsouls/Claude-BugHunter> |

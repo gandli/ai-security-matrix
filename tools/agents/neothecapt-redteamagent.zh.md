@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **类别** | `agent` |
-| **Stars** | 178 |
-| **最近更新** | 137d |
-| **许可证** | Matrix checked 2026-12-17 UTC |
+| **Stars** | 180 |
+| **最近更新** | 138d |
+| **许可证** | Matrix checked 2026-12-18 UTC |
 | **维护者** | 1 |
 | **规模** | 28,707 lines · 140 |
 | **源码** | <https://github.com/NeoTheCapt/RedteamAgent> |

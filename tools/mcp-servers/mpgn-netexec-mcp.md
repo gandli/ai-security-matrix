@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 124 |
-| **Last updated** | 12d |
+| **Last updated** | 13d |
 | **Licence** | BSD-2 |
 | **Maintainers** | 1 |
 | **Size** | 12,726 lines · 22 |

@@ -9,7 +9,7 @@
 | **Last updated** | 1d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 15 |
-| **Size** | 7,251 lines · 42 |
+| **Size** | 7,302 lines · 42 |
 | **Source** | <https://github.com/PortSwigger/mcp-server> |
 | **Scopes & traits** | `webapp` `api` ~opaque files~ |
 
