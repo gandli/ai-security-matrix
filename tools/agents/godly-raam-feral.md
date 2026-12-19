@@ -9,7 +9,7 @@
 | **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 1 |
-| **Size** | 35,417 lines · 96 |
+| **Size** | 35,792 lines · 96 |
 | **Source** | <https://github.com/godly-raam/FERAL> |
 | **Scopes & traits** | `webapp` `api` `code` _host access_ |
 

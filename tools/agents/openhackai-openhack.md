@@ -5,13 +5,17 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 503 |
-| **Last updated** | today |
+| **Stars** | 1.5k |
+| **Last updated** | 1d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 4 |
-| **Size** | 11,578 lines · 100 |
+| **Size** | 40,806 lines · 242 |
 | **Source** | <https://github.com/openhackai/OpenHack> |
 | **Scopes & traits** | `code` _installation_ |
+
+## Bundled tools
+
+`sqlmap`
 
 ---
 

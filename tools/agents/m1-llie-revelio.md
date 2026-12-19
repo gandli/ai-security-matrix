@@ -6,8 +6,8 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 33 |
-| **Last updated** | 53d |
-| **Licence** | Matrix checked 2026-12-18 UTC |
+| **Last updated** | 54d |
+| **Licence** | Matrix checked 2026-12-19 UTC |
 | **Maintainers** | 3 |
 | **Size** | 15,322 lines · 55 |
 | **Source** | <https://github.com/m1-llie/Revelio> |

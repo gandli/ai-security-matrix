@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 39k |
+| **Stars** | 40k |
 | **Last updated** | 1d |
 | **Licence** | GitHub lists MIT. |
 | **Maintainers** | 32 |

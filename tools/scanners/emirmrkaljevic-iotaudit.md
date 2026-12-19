@@ -9,7 +9,7 @@
 | **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
-| **Size** | 19,630 lines · 105 |
+| **Size** | 20,505 lines · 111 |
 | **Source** | <https://github.com/emirmrkaljevic/iotaudit> |
 | **Scopes & traits** | `network` |
 

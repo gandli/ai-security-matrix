@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 4.1k |
-| **Last updated** | 2d |
+| **Last updated** | 3d |
 | **Licence** | MIT |
-| **Maintainers** | 60 |
+| **Maintainers** | 61 |
 | **Size** | 3,033,316 lines · 10240 |
 | **Source** | <https://github.com/gadievron/raptor> |
 | **Scopes & traits** | `code` `binary` `webapp` |

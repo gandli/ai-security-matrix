@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 14k |
-| **Last updated** | 16d |
+| **Last updated** | 17d |
 | **Licence** | MIT |
-| **Maintainers** | 84 |
+| **Maintainers** | 83 |
 | **Size** | 35,643 lines · 87 |
 | **Source** | <https://github.com/mrexodia/ida-pro-mcp> |
 | **Scopes & traits** | `binary` |
