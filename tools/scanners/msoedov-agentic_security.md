@@ -9,7 +9,7 @@
 | **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 73 |
-| **Size** | 54,224 lines · 222 |
+| **Size** | 54,393 lines · 222 |
 | **Source** | <https://github.com/msoedov/agentic_security> |
 | **Scopes & traits** | `llm` `agentic` *telemetry* |
 

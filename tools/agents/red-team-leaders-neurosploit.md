@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 10 |
-| **Last updated** | 114d |
+| **Last updated** | 115d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
 | **Size** | 12,976 lines · 24 |

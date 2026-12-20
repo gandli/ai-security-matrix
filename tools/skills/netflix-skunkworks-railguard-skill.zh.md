@@ -6,8 +6,8 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 81 |
-| **最近更新** | 289d |
-| **许可证** | Matrix checked 2026-12-19 UTC |
+| **最近更新** | 290d |
+| **许可证** | Matrix checked 2026-12-20 UTC |
 | **维护者** | 1 |
 | **规模** | 8,932 lines · 30 |
 | **源码** | <https://github.com/Netflix-Skunkworks/railguard-skill> |

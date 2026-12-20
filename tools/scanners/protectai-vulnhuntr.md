@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 2.9k |
+| **Stars** | 2.8k |
 | **Last updated** | 1.9y |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 6 |

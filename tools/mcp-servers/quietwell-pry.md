@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 3 |
-| **Last updated** | 6d |
+| **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 2 |
-| **Size** | 294,088 lines · 953 |
+| **Size** | 299,357 lines · 962 |
 | **Source** | <https://github.com/quietwell/pry> |
 | **Scopes & traits** | `binary` |
 

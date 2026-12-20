@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **类别** | `agent` |
-| **Stars** | 521 |
-| **最近更新** | 63d |
-| **许可证** | Matrix checked 2026-12-19 UTC |
+| **Stars** | 522 |
+| **最近更新** | 64d |
+| **许可证** | Matrix checked 2026-12-20 UTC |
 | **维护者** | 1 |
 | **规模** | 34,602 lines · 79 |
 | **源码** | <https://github.com/capture0x/AdStrike> |

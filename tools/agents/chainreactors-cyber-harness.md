@@ -9,7 +9,7 @@
 | **Last updated** | 1d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 12 |
-| **Size** | 263,302 lines · 1393 |
+| **Size** | 265,199 lines · 1395 |
 | **Source** | <https://github.com/chainreactors/cyber-harness> |
 | **Scopes & traits** | `webapp` `network` `recon` `code` `binary` ~opaque files~ |
 

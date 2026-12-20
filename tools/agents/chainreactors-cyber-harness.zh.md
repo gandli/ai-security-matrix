@@ -9,7 +9,7 @@
 | **最近更新** | 1d |
 | **许可证** | AGPL-3.0 |
 | **维护者** | 12 |
-| **规模** | 263,302 lines · 1393 |
+| **规模** | 265,199 lines · 1395 |
 | **源码** | <https://github.com/chainreactors/cyber-harness> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `network`（主机/端口/流量） / `recon`（信息收集） / `code`（源代码） / `binary`（二进制/固件） |
 
