@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 517 |
+| **Stars** | 519 |
 | **Last updated** | 1d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 12 |

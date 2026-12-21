@@ -7,7 +7,7 @@
 | **Category** | `mcp` |
 | **Stars** | 386 |
 | **Last updated** | 1.6y |
-| **Licence** | Matrix checked 2026-12-20 UTC |
+| **Licence** | Matrix checked 2026-12-21 UTC |
 | **Maintainers** | 1 |
 | **Size** | 873 lines · 1 |
 | **Source** | <https://github.com/MorDavid/BloodHound-MCP-AI> |
