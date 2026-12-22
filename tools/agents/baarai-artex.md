@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 48k |
+| **Stars** | 49k |
 | **Last updated** | today |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 100 |
-| **Size** | 518,354 lines · 1859 |
+| **Size** | 550,733 lines · 1951 |
 | **Source** | <https://github.com/BaaRai/ARTEX> |
 | **Scopes & traits** | `webapp` `api` `network` `recon` _installation_ _host access_ |
 

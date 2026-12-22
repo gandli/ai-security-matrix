@@ -7,7 +7,7 @@
 | **类别** | `mcp` |
 | **Stars** | 386 |
 | **最近更新** | 1.6y |
-| **许可证** | Matrix checked 2026-12-21 UTC |
+| **许可证** | Matrix checked 2026-12-22 UTC |
 | **维护者** | 1 |
 | **规模** | 873 lines · 1 |
 | **源码** | <https://github.com/MorDavid/BloodHound-MCP-AI> |

@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **类别** | `skill` |
-| **Stars** | 476 |
-| **最近更新** | 1d |
-| **许可证** | Matrix checked 2026-12-21 UTC |
+| **Stars** | 478 |
+| **最近更新** | 2d |
+| **许可证** | Matrix checked 2026-12-22 UTC |
 | **维护者** | 2 |
 | **规模** | 27,047 lines · 51 |
 | **源码** | <https://github.com/Gabson0x/bountyforge> |

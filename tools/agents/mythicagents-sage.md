@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 64 |
-| **Last updated** | 1d |
+| **Stars** | 69 |
+| **Last updated** | 2d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 2 |
 | **Size** | 512,065 lines · 1036 |

@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 713 |
-| **Last updated** | 160d |
+| **Last updated** | 161d |
 | **Licence** | BSD-2 |
 | **Maintainers** | 7 |
 | **Size** | 3,410 lines · 26 |

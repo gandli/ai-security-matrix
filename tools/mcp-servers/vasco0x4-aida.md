@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 530 |
-| **Last updated** | 5d |
+| **Stars** | 531 |
+| **Last updated** | 6d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 6 |
 | **Size** | 56,345 lines · 284 |

@@ -6,9 +6,9 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 38k |
-| **Last updated** | 11d |
+| **Last updated** | 12d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 17 |
+| **Maintainers** | 16 |
 | **Size** | 247,070 lines · 1105 |
 | **Source** | <https://github.com/mukul975/Anthropic-Cybersecurity-Skills> |
 | **Scopes & traits** | `webapp` `api` `ad` `cloud` `redteam` `network` `mobile` `llm` ~opaque files~ |

@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 1.6k |
-| **最近更新** | 3d |
+| **最近更新** | 1d |
 | **许可证** | AGPL-3.0 |
 | **维护者** | 20 |
-| **规模** | 87,503 lines · 317 |
+| **规模** | 87,789 lines · 318 |
 | **源码** | <https://github.com/ASCIT31/Dark-Moon> |
 | **作用范围/特征** | `webapp`（浏览器应用） / `api`（HTTP/RPC 接口） / `network`（主机/端口/流量） / `cloud`（云账号） / `ad`（Active Directory 域） / `container`（容器/镜像） / `llm`（大模型本身） / `recon`（信息收集） |
 

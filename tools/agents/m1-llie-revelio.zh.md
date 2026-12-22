@@ -6,8 +6,8 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 33 |
-| **最近更新** | 56d |
-| **许可证** | Matrix checked 2026-12-21 UTC |
+| **最近更新** | 57d |
+| **许可证** | Matrix checked 2026-12-22 UTC |
 | **维护者** | 3 |
 | **规模** | 15,322 lines · 55 |
 | **源码** | <https://github.com/m1-llie/Revelio> |

@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 8 |
-| **Last updated** | 219d |
+| **Last updated** | 220d |
 | **Licence** | GitHub lists GPL-2.0. |
 | **Maintainers** | 3 |
 | **Size** | 3,996,436 lines · 21699 |

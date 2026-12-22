@@ -9,7 +9,7 @@
 | **最近更新** | 1d |
 | **许可证** | Apache-2.0 |
 | **维护者** | 58 |
-| **规模** | 224,415 lines · 515 |
+| **规模** | 224,485 lines · 515 |
 | **源码** | <https://github.com/cisco-ai-defense/skill-scanner> |
 | **作用范围/特征** | `agentic`（智能体及其循环） |
 

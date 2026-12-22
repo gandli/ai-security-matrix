@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 64 |
-| **Last updated** | 150d |
+| **Stars** | 65 |
+| **Last updated** | 151d |
 | **Licence** | We couldn’t identify the licence. Check the licence file before reuse. |
 | **Maintainers** | 1 |
 | **Size** | 0 lines · 0 |
