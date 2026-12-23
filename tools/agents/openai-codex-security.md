@@ -9,7 +9,7 @@
 | **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 100 |
-| **Size** | 496,975 lines · 1362 |
+| **Size** | 497,100 lines · 1364 |
 | **Source** | <https://github.com/openai/codex-security> |
 | **Scopes & traits** | `code` |
 

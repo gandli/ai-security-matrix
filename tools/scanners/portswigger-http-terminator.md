@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 138 |
-| **Last updated** | 139d |
+| **Last updated** | 140d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 1 |
 | **Size** | 74,629 lines · 333 |

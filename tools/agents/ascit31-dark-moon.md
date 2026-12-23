@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 1.6k |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 20 |
-| **Size** | 87,789 lines · 318 |
+| **Size** | 87,903 lines · 319 |
 | **Source** | <https://github.com/ASCIT31/Dark-Moon> |
 | **Scopes & traits** | `webapp` `api` `network` `cloud` `ad` `container` `llm` `recon` _installation_ _host access_ |
 

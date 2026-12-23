@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 42 |
-| **Last updated** | 5d |
+| **Stars** | 43 |
+| **Last updated** | 6d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 15 |
 | **Size** | 7,302 lines · 42 |

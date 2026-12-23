@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 144 |
-| **Last updated** | 1d |
+| **Stars** | 145 |
+| **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 19 |
-| **Size** | 542,127 lines · 521 |
+| **Size** | 555,007 lines · 548 |
 | **Source** | <https://github.com/promptfoo/modelaudit> |
 | **Scopes & traits** | `modfile` |
 

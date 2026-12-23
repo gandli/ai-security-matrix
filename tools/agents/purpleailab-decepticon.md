@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 22k |
-| **Last updated** | 1d |
+| **Stars** | 23k |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 31 |
-| **Size** | 358,721 lines · 1623 |
+| **Size** | 368,724 lines · 1652 |
 | **Source** | <https://github.com/PurpleAILAB/Decepticon> |
 | **Scopes & traits** | `redteam` `network` `webapp` _installation_ _host access_ |
 

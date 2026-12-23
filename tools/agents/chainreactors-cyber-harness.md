@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 522 |
-| **Last updated** | 2d |
+| **Stars** | 528 |
+| **Last updated** | 1d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 12 |
-| **Size** | 265,199 lines · 1395 |
+| **Size** | 265,868 lines · 1395 |
 | **Source** | <https://github.com/chainreactors/cyber-harness> |
 | **Scopes & traits** | `webapp` `network` `recon` `code` `binary` ~opaque files~ |
 

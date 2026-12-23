@@ -6,8 +6,8 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 478 |
-| **Last updated** | 2d |
-| **Licence** | Matrix checked 2026-12-22 UTC |
+| **Last updated** | 3d |
+| **Licence** | Matrix checked 2026-12-23 UTC |
 | **Maintainers** | 2 |
 | **Size** | 27,047 lines · 51 |
 | **Source** | <https://github.com/Gabson0x/bountyforge> |
