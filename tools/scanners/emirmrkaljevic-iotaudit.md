@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 17 |
-| **Last updated** | 2d |
+| **Stars** | 19 |
+| **Last updated** | 1d |
 | **Licence** | MIT |
-| **Maintainers** | 1 |
-| **Size** | 22,834 lines · 125 |
+| **Maintainers** | 2 |
+| **Size** | 23,823 lines · 131 |
 | **Source** | <https://github.com/emirmrkaljevic/iotaudit> |
 | **Scopes & traits** | `network` |
 

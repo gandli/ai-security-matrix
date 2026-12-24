@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 301 |
+| **Stars** | 302 |
 | **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 13 |

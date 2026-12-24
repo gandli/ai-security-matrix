@@ -6,7 +6,7 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 65 |
-| **最近更新** | 152d |
+| **最近更新** | 153d |
 | **许可证** | We couldn’t identify the licence. Check the licence file before reuse. |
 | **维护者** | 1 |
 | **规模** | 0 lines · 0 |

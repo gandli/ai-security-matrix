@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 8.8k |
-| **Last updated** | 15d |
+| **Last updated** | 16d |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 17 |
 | **Size** | 56,965 lines · 413 |

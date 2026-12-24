@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 1.2k |
-| **Last updated** | 2d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 56 |
-| **Size** | 118,590 lines · 406 |
+| **Maintainers** | 59 |
+| **Size** | 118,814 lines · 407 |
 | **Source** | <https://github.com/cisco-ai-defense/mcp-scanner> |
 | **Scopes & traits** | `agentic` |
 
