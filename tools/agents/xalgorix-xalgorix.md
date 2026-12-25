@@ -8,8 +8,8 @@
 | **Stars** | 1.7k |
 | **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 19 |
-| **Size** | 208,248 lines · 760 |
+| **Maintainers** | 20 |
+| **Size** | 208,716 lines · 763 |
 | **Source** | <https://github.com/xalgorix/xalgorix> |
 | **Scopes & traits** | `recon` `webapp` `network` _installation_ _host access_ |
 
