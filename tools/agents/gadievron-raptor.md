@@ -9,7 +9,7 @@
 | **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 61 |
-| **Size** | 3,148,361 lines · 10805 |
+| **Size** | 3,156,773 lines · 10844 |
 | **Source** | <https://github.com/gadievron/raptor> |
 | **Scopes & traits** | `code` `binary` `webapp` |
 

@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 40 |
-| **Last updated** | 6d |
+| **Last updated** | 1d |
 | **Licence** | MIT |
 | **Maintainers** | 1 |
-| **Size** | 248,542 lines · 1208 |
+| **Size** | 249,178 lines · 1208 |
 | **Source** | <https://github.com/henrymao2004/Auto-research-red-teaming> |
 | **Scopes & traits** | `agentic` _installation_ |
 

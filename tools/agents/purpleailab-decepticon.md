@@ -8,8 +8,8 @@
 | **Stars** | 24k |
 | **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 33 |
-| **Size** | 378,600 lines · 1658 |
+| **Maintainers** | 37 |
+| **Size** | 397,466 lines · 1693 |
 | **Source** | <https://github.com/PurpleAILAB/Decepticon> |
 | **Scopes & traits** | `redteam` `network` `webapp` _installation_ _host access_ |
 

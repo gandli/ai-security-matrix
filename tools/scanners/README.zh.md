@@ -8,7 +8,7 @@ _基于规则或 LLM 的检测与评估工具 · 31 个_
 - [deepsec](vercel-labs-deepsec.zh.md) — 8.8k · Scans a large codebase from its own root, matching patterns first and then having a model review each candidate and revalidate the ones it keeps. Work…
 - [AI-Infra-Guard](tencent-ai-infra-guard.zh.md) — 8.1k · 全栈 AI 红队平台，通过 Agent 扫描、技能扫描、MCP 扫描、AI 基础设施扫描与 LLM 越狱评估来守护 AI 生态。
 - [claude-code-security-review](anthropics-claude-code-security-review.zh.md) — 7.5k · A GitHub Action that has a model review only the diff of a pull request, comments the security issues inline, then filters its own findings to cut the…
-- [PyRIT](microsoft-pyrit.zh.md) — 5.4k · 面向生成式 AI 的 Python 风险识别工具（PyRIT）是一个开源框架，赋能安全从业者与工程师主动识别生成式 AI 系统的风险。
+- [PyRIT](microsoft-pyrit.zh.md) — 5.5k · 面向生成式 AI 的 Python 风险识别工具（PyRIT）是一个开源框架，赋能安全从业者与工程师主动识别生成式 AI 系统的风险。
 - [agent-scan](snyk-agent-scan.zh.md) — 3.4k · 面向 AI 智能体、MCP 服务器与智能体技能的安全扫描器。
 - [visa-vulnerability-agentic-harness](visa-visa-vulnerability-agentic-harness.zh.md) — 3.3k · Takes a repository through a fixed staged pipeline that finds vulnerabilities, has a separate model argue against each one, then writes and validates a…
 - [deepteam](confident-ai-deepteam.zh.md) — 3.2k · DeepTeam 是一个对 LLM 与 AI 智能体进行红队的框架。
@@ -23,7 +23,7 @@ _基于规则或 LLM 的检测与评估工具 · 31 个_
 - [counterfit](azure-counterfit.zh.md) — 943 · 提供通用自动化层以评估机器学习模型安全性的 CLI。
 - [modelscan](protectai-modelscan.zh.md) — 821 · 防范模型序列化攻击。
 - [DAILA](mahaloz-daila.zh.md) — 713 · Adds a menu to IDA, Ghidra, Binary Ninja or angr-management that sends the function on screen to a model to summarise it, rename its variables or point…
-- [fickling](trailofbits-fickling.zh.md) — 685 · Python pickle 反编译与静态分析工具。
+- [fickling](trailofbits-fickling.zh.md) — 686 · Python pickle 反编译与静态分析工具。
 - [AgentHound](adithyan-ak-agenthound.zh.md) — 477 · 面向 AI 智能体基础设施的进攻性安全框架——跨 MCP、A2A、网关与 AI 服务进行侦察、凭据掠夺、模型外泄、投毒与攻击路径分析。智能体技术栈版的 BloodHound。
 - [picklescan](mmaitre314-picklescan.zh.md) — 441 · 检测执行可疑行为的 Python Pickle 文件的安全扫描器。
 - [ChatAFL](chataflndss-chatafl.zh.md) — 403 · Fuzzes a network protocol server, with a model reading the protocol's specification to write the message grammar, enrich the seed inputs and suggest new…
