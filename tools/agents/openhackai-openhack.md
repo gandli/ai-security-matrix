@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 6.0k |
-| **Last updated** | 2d |
+| **Last updated** | 1d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 5 |
-| **Size** | 43,234 lines · 250 |
+| **Size** | 47,388 lines · 267 |
 | **Source** | <https://github.com/openhackai/OpenHack> |
 | **Scopes & traits** | `code` _installation_ |
 

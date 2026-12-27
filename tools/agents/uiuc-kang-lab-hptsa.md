@@ -6,8 +6,8 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 13 |
-| **Last updated** | 306d |
-| **Licence** | Matrix checked 2026-12-26 UTC |
+| **Last updated** | 307d |
+| **Licence** | Matrix checked 2026-12-27 UTC |
 | **Maintainers** | 1 |
 | **Size** | 907 lines · 17 |
 | **Source** | <https://github.com/uiuc-kang-lab/HPTSA> |
