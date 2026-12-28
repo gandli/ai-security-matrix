@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `scanner` |
 | **Stars** | 29k |
-| **最近更新** | today |
+| **最近更新** | 1d |
 | **许可证** | MIT |
 | **维护者** | 100 |
-| **规模** | 738,457 lines · 3144 |
+| **规模** | 738,667 lines · 3146 |
 | **源码** | <https://github.com/promptfoo/promptfoo> |
 | **作用范围/特征** | `llm`（大模型本身） / `agentic`（智能体及其循环） / *telemetry* |
 

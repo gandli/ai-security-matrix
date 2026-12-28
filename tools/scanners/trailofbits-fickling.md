@@ -5,9 +5,9 @@
 | | |
 |---|---|
 | **Category** | `scanner` |
-| **Stars** | 686 |
-| **Last updated** | 3d |
-| **Licence** | LGPL |
+| **Stars** | 687 |
+| **Last updated** | 1d |
+| **Licence** | GPL-3.0 |
 | **Maintainers** | 24 |
 | **Size** | 10,598 lines · 47 |
 | **Source** | <https://github.com/trailofbits/fickling> |

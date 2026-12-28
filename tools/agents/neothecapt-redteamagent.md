@@ -6,8 +6,8 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 183 |
-| **Last updated** | 147d |
-| **Licence** | Matrix checked 2026-12-27 UTC |
+| **Last updated** | 148d |
+| **Licence** | Matrix checked 2026-12-28 UTC |
 | **Maintainers** | 1 |
 | **Size** | 28,707 lines · 140 |
 | **Source** | <https://github.com/NeoTheCapt/RedteamAgent> |
