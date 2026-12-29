@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 844 |
+| **Stars** | 846 |
 | **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 13 |
-| **Size** | 365,824 lines · 1112 |
+| **Size** | 376,633 lines · 1133 |
 | **Source** | <https://github.com/knostic/OpenAnt> |
 | **Scopes & traits** | `code` |
 

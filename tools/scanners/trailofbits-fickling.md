@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `scanner` |
 | **Stars** | 687 |
-| **Last updated** | 1d |
+| **Last updated** | 2d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 24 |
 | **Size** | 10,598 lines · 47 |

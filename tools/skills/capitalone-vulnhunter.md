@@ -8,8 +8,8 @@
 | **Stars** | 1.2k |
 | **Last updated** | 1d |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 15 |
-| **Size** | 54,919 lines · 187 |
+| **Maintainers** | 16 |
+| **Size** | 55,529 lines · 187 |
 | **Source** | <https://github.com/capitalone/VulnHunter> |
 | **Scopes & traits** | `code` |
 

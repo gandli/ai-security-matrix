@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 4.1k |
+| **Stars** | 4.2k |
 | **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 61 |
-| **Size** | 3,190,510 lines · 11062 |
+| **Size** | 3,213,894 lines · 11170 |
 | **Source** | <https://github.com/gadievron/raptor> |
 | **Scopes & traits** | `code` `binary` `webapp` |
 

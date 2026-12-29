@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **类别** | `agent` |
-| **Stars** | 248 |
-| **最近更新** | 4d |
+| **Stars** | 255 |
+| **最近更新** | today |
 | **许可证** | Apache-2.0 |
 | **维护者** | 12 |
-| **规模** | 133,662 lines · 675 |
+| **规模** | 134,634 lines · 684 |
 | **源码** | <https://github.com/fuzzingbrain/afc-crs-all-you-need-is-a-fuzzing-brain> |
 | **作用范围/特征** | `code`（源代码） |
 

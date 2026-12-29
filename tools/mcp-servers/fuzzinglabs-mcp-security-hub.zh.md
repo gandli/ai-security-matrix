@@ -7,7 +7,7 @@
 | **类别** | `mcp` |
 | **Stars** | — |
 | **最近更新** | gone |
-| **许可证** | 1.7y |
+| **许可证** | 1.8y |
 | **维护者** | — |
 | **规模** | — |
 | **源码** | <https://github.com/FuzzingLabs/mcp-security-hub> |

@@ -7,7 +7,7 @@
 | **Category** | `mcp` |
 | **Stars** | — |
 | **Last updated** | gone |
-| **Licence** | 1.7y |
+| **Licence** | 1.8y |
 | **Maintainers** | — |
 | **Size** | — |
 | **Source** | <https://github.com/FuzzingLabs/mcp-security-hub> |
