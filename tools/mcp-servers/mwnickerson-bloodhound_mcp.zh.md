@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **类别** | `mcp` |
-| **Stars** | 154 |
-| **最近更新** | 132d |
+| **Stars** | 155 |
+| **最近更新** | 1d |
 | **许可证** | GPL-3.0 |
 | **维护者** | 5 |
-| **规模** | 11,092 lines · 9 |
+| **规模** | 11,487 lines · 10 |
 | **源码** | <https://github.com/mwnickerson/bloodhound_mcp> |
 | **作用范围/特征** | `ad`（Active Directory 域） |
 

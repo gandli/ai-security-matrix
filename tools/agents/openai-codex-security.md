@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 15k |
-| **Last updated** | 1d |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
 | **Maintainers** | 100 |
-| **Size** | 508,881 lines · 1364 |
+| **Size** | 510,111 lines · 1366 |
 | **Source** | <https://github.com/openai/codex-security> |
 | **Scopes & traits** | `code` |
 

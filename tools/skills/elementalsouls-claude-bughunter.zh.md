@@ -7,7 +7,7 @@
 | **类别** | `skill` |
 | **Stars** | 41k |
 | **最近更新** | 1d |
-| **许可证** | GitHub lists MIT. |
+| **许可证** | MIT |
 | **维护者** | 32 |
 | **规模** | 27,663 lines · 203 |
 | **源码** | <https://github.com/elementalsouls/Claude-BugHunter> |

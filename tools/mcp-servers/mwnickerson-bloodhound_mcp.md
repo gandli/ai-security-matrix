@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 154 |
-| **Last updated** | 132d |
+| **Stars** | 155 |
+| **Last updated** | 1d |
 | **Licence** | GPL-3.0 |
 | **Maintainers** | 5 |
-| **Size** | 11,092 lines · 9 |
+| **Size** | 11,487 lines · 10 |
 | **Source** | <https://github.com/mwnickerson/bloodhound_mcp> |
 | **Scopes & traits** | `ad` |
 

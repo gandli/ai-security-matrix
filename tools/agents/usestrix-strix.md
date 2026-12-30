@@ -8,8 +8,8 @@
 | **Stars** | 83k |
 | **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 85 |
-| **Size** | 116,809 lines · 408 |
+| **Maintainers** | 84 |
+| **Size** | 117,331 lines · 410 |
 | **Source** | <https://github.com/usestrix/strix> |
 | **Scopes & traits** | `webapp` `api` `code` `recon` _installation_ |
 

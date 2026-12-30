@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 3.0k |
-| **Last updated** | 3d |
+| **Stars** | 3.1k |
+| **Last updated** | today |
 | **Licence** | Apache-2.0 |
-| **Maintainers** | 11 |
-| **Size** | 148,804 lines · 213 |
+| **Maintainers** | 13 |
+| **Size** | 154,377 lines · 215 |
 | **Source** | <https://github.com/google/mantis> |
 | **Scopes & traits** | `code` |
 

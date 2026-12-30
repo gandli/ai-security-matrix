@@ -9,7 +9,7 @@
 | **Last updated** | today |
 | **Licence** | MIT |
 | **Maintainers** | 32 |
-| **Size** | 1,534,746 lines · 6788 |
+| **Size** | 1,571,865 lines · 7119 |
 | **Source** | <https://github.com/samugit83/redamon> |
 | **Scopes & traits** | `redteam` `ad` `network` `recon` _host access_ |
 
