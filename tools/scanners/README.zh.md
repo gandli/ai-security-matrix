@@ -12,23 +12,23 @@ _基于规则或 LLM 的检测与评估工具 · 31 个_
 - [agent-scan](snyk-agent-scan.zh.md) — 3.4k · 面向 AI 智能体、MCP 服务器与智能体技能的安全扫描器。
 - [visa-vulnerability-agentic-harness](visa-visa-vulnerability-agentic-harness.zh.md) — 3.3k · Takes a repository through a fixed staged pipeline that finds vulnerabilities, has a separate model argue against each one, then writes and validates a…
 - [deepteam](confident-ai-deepteam.zh.md) — 3.2k · DeepTeam 是一个对 LLM 与 AI 智能体进行红队的框架。
+- [skill-scanner](cisco-ai-defense-skill-scanner.zh.md) — 3.0k · Rules on whether an agent skill is malicious, with a model judge whose catch and false-positive rates are published against a labelled test set. A team…
 - [vulnhuntr](protectai-vulnhuntr.zh.md) — 2.9k · 使用大语言模型进行零样本漏洞发现。
-- [skill-scanner](cisco-ai-defense-skill-scanner.zh.md) — 2.9k · Rules on whether an agent skill is malicious, with a model judge whose catch and false-positive rates are published against a labelled test set. A team…
 - [agentic_security](msoedov-agentic_security.zh.md) — 2.1k · 智能体化 LLM 漏洞扫描器 / AI 红队工具包 🧪
 - [FuzzyAI](cyberark-fuzzyai.zh.md) — 1.7k · 强大的自动化 LLM 模糊测试工具，帮助开发者与安全研究者识别并缓解其 LLM API 中的潜在越狱。
 - [promptmap](utkusen-promptmap.zh.md) — 1.3k · 面向自定义 LLM 应用的安全扫描器。
 - [power-pwn](mbrg-power-pwn.zh.md) — 1.3k · 用于发现、侦察与道德评估 AI 智能体的攻防安全工具集。
 - [mcp-scanner](cisco-ai-defense-mcp-scanner.zh.md) — 1.2k · 扫描 MCP 服务器的潜在威胁与安全发现。
 - [agentic-radar](splx-ai-agentic-radar.zh.md) — 1.1k · 面向你的 LLM 智能体工作流的安全扫描器。
-- [counterfit](azure-counterfit.zh.md) — 943 · 提供通用自动化层以评估机器学习模型安全性的 CLI。
+- [counterfit](azure-counterfit.zh.md) — 942 · 提供通用自动化层以评估机器学习模型安全性的 CLI。
 - [modelscan](protectai-modelscan.zh.md) — 824 · 防范模型序列化攻击。
 - [DAILA](mahaloz-daila.zh.md) — 713 · Adds a menu to IDA, Ghidra, Binary Ninja or angr-management that sends the function on screen to a model to summarise it, rename its variables or point…
-- [fickling](trailofbits-fickling.zh.md) — 687 · Python pickle 反编译与静态分析工具。
-- [AgentHound](adithyan-ak-agenthound.zh.md) — 477 · 面向 AI 智能体基础设施的进攻性安全框架——跨 MCP、A2A、网关与 AI 服务进行侦察、凭据掠夺、模型外泄、投毒与攻击路径分析。智能体技术栈版的 BloodHound。
+- [fickling](trailofbits-fickling.zh.md) — 689 · Python pickle 反编译与静态分析工具。
+- [AgentHound](adithyan-ak-agenthound.zh.md) — 476 · 面向 AI 智能体基础设施的进攻性安全框架——跨 MCP、A2A、网关与 AI 服务进行侦察、凭据掠夺、模型外泄、投毒与攻击路径分析。智能体技术栈版的 BloodHound。
 - [picklescan](mmaitre314-picklescan.zh.md) — 442 · 检测执行可疑行为的 Python Pickle 文件的安全扫描器。
 - [ChatAFL](chataflndss-chatafl.zh.md) — 403 · Fuzzes a network protocol server, with a model reading the protocol's specification to write the message grammar, enrich the seed inputs and suggest new…
 - [fuzz4all](fuzz4all-fuzz4all.zh.md) — 344 · Fuzzes compilers, toolchains and solvers by having a model write the test programs, refining its own prompt from the target's documentation. Adding a…
-- [modelaudit](promptfoo-modelaudit.zh.md) — 151 · 面向 AI/ML 模型文件的安全扫描器，在部署前检测恶意代码、后门与漏洞。
+- [modelaudit](promptfoo-modelaudit.zh.md) — 152 · 面向 AI/ML 模型文件的安全扫描器，在部署前检测恶意代码、后门与漏洞。
 - [http-terminator](portswigger-http-terminator.zh.md) — 140 · Hunts HTTP request smuggling: a model mines the RFCs for parsing techniques, a generator turns them into malformed requests, and a Burp extension fires…
 - [FirmAgent](vul337-firmagent.zh.md) — 101 · Finds bugs in the web server inside IoT firmware: IDA locates the request handlers and dangerous sinks, the re-hosted server runs under QEMU while a…
 - [aisbom](lab700xorg-aisbom.zh.md) — 86 · 面向 ML 模型文件的静态安全扫描器——检测 pickle 炸弹、Keras Lambda RCE 与 GGUF 模板注入，并生成 CycloneDX / SPDX 的 AI-BOM（AIBOM），作为 EU AI Act、CRA 与 FDA §524B 的合规证据。

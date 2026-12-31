@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 56k |
-| **Last updated** | 9d |
+| **Last updated** | 1d |
 | **Licence** | AGPL-3.0 |
 | **Maintainers** | 8 |
-| **Size** | 53,790 lines · 222 |
+| **Size** | 53,791 lines · 222 |
 | **Source** | <https://github.com/KeygraphHQ/shannon> |
 | **Scopes & traits** | `webapp` `api` `code` |
 

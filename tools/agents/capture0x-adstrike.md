@@ -6,8 +6,8 @@
 |---|---|
 | **Category** | `agent` |
 | **Stars** | 528 |
-| **Last updated** | 74d |
-| **Licence** | Matrix checked 2026-12-30 UTC |
+| **Last updated** | 75d |
+| **Licence** | Matrix checked 2026-12-31 UTC |
 | **Maintainers** | 1 |
 | **Size** | 34,602 lines · 79 |
 | **Source** | <https://github.com/capture0x/AdStrike> |
