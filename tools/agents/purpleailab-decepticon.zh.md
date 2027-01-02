@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **类别** | `agent` |
-| **Stars** | 32k |
+| **Stars** | 34k |
 | **最近更新** | today |
 | **许可证** | Apache-2.0 |
 | **维护者** | 43 |
-| **规模** | 494,174 lines · 1877 |
+| **规模** | 500,518 lines · 1872 |
 | **源码** | <https://github.com/PurpleAILAB/Decepticon> |
 | **作用范围/特征** | `redteam`（攻击模拟） / `network`（主机/端口/流量） / `webapp`（浏览器应用） |
 

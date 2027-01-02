@@ -5,11 +5,11 @@
 | | |
 |---|---|
 | **Category** | `agent` |
-| **Stars** | 409 |
-| **Last updated** | 1d |
+| **Stars** | 413 |
+| **Last updated** | 2d |
 | **Licence** | MIT |
 | **Maintainers** | 8 |
-| **Size** | 32,613 lines · 127 |
+| **Size** | 37,403 lines · 131 |
 | **Source** | <https://github.com/irraz/vulnerator-ai> |
 | **Scopes & traits** | `webapp` `network` `cloud` `recon` _host access_ |
 

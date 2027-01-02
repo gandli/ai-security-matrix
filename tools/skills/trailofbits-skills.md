@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `skill` |
-| **Stars** | 9.2k |
-| **Last updated** | 1d |
+| **Stars** | 9.3k |
+| **Last updated** | 3d |
 | **Licence** | GitHub lists CC-BY-SA-4.0. |
 | **Maintainers** | 66 |
 | **Size** | 111,296 lines · 334 |

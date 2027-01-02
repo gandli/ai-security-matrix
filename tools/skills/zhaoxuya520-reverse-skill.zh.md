@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `skill` |
 | **Stars** | 47k |
-| **最近更新** | 11d |
+| **最近更新** | 2d |
 | **许可证** | MIT |
 | **维护者** | 31 |
-| **规模** | 18,859 lines · 82 |
+| **规模** | 21,313 lines · 95 |
 | **源码** | <https://github.com/zhaoxuya520/reverse-skill> |
 | **作用范围/特征** | `ad`（Active Directory 域） / `binary`（二进制/固件） / `mobile`（iOS/Android 应用） / `webapp`（浏览器应用） |
 

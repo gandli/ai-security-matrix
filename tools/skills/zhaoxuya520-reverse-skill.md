@@ -6,10 +6,10 @@
 |---|---|
 | **Category** | `skill` |
 | **Stars** | 47k |
-| **Last updated** | 11d |
+| **Last updated** | 2d |
 | **Licence** | MIT |
 | **Maintainers** | 31 |
-| **Size** | 18,859 lines · 82 |
+| **Size** | 21,313 lines · 95 |
 | **Source** | <https://github.com/zhaoxuya520/reverse-skill> |
 | **Scopes & traits** | `ad` `binary` `mobile` `webapp` ~opaque files~ |
 

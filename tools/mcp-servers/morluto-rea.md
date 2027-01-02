@@ -5,8 +5,8 @@
 | | |
 |---|---|
 | **Category** | `mcp` |
-| **Stars** | 517k |
-| **Last updated** | 1d |
+| **Stars** | 520k |
+| **Last updated** | 3d |
 | **Licence** | MIT |
 | **Maintainers** | 100 |
 | **Size** | 2,750,959 lines · 9682 |

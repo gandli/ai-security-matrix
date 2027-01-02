@@ -6,10 +6,10 @@
 |---|---|
 | **类别** | `agent` |
 | **Stars** | 4.0k |
-| **最近更新** | 1d |
+| **最近更新** | today |
 | **许可证** | MIT |
 | **维护者** | 33 |
-| **规模** | 1,572,402 lines · 7120 |
+| **规模** | 1,669,226 lines · 7518 |
 | **源码** | <https://github.com/samugit83/redamon> |
 | **作用范围/特征** | `redteam`（攻击模拟） / `ad`（Active Directory 域） / `network`（主机/端口/流量） / `recon`（信息收集） |
 

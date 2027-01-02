@@ -6,7 +6,7 @@
 |---|---|
 | **Category** | `mcp` |
 | **Stars** | 3 |
-| **Last updated** | 5d |
+| **Last updated** | 7d |
 | **Licence** | MIT |
 | **Maintainers** | 2 |
 | **Size** | 388,322 lines · 1191 |
